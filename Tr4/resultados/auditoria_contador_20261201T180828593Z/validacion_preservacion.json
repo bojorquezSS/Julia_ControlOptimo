@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "preexisting_files_checked": 542,
+  "all_preexisting_files_unchanged": true,
+  "new_figures_or_experiment_files": [],
+  "baseline_sha256": "b8ba5b37d25b846a43a4787354879a4fbeeb3b05579fdcc57bfbbf1fdf455b05",
+  "verification_code_sha256": "9ea209fb960cd3210a18dd11803b42c9bcdbeef57c3189a903ccfcfcbbd03488",
+  "experiments": {
+    "E1": {
+      "all_checks_passed": true,
+      "checks_count": 19,
+      "sources_and_outputs_sha256_verified": true,
+      "counter_csv_identical_to_figure_source": true,
+      "normalized_total": 0.07990678247411735,
+      "total_per_100000": 7990.678247411735,
+      "max_independent_integral_error": 2.8657631823136853e-15
+    },
+    "E2": {
+      "all_checks_passed": true,
+      "checks_count": 19,
+      "sources_and_outputs_sha256_verified": true,
+      "counter_csv_identical_to_figure_source": true,
+      "normalized_total": 0.5788237152682234,
+      "total_per_100000": 57882.37152682234,
+      "max_independent_integral_error": 1.89306903486397e-13
+    }
+  },
+  "report_sha256": "3c0dac43d8a36361e702350b50ac8245221390b423f730c0d4c194e5f259b73e"
+}

@@ -1,0 +1,29 @@
+balance_atol = 1.0e-13
+cases = 816
+comparison_atol = 1.0e-14
+comparison_rtol = 1.0e-12
+compartments = ["Sf", "Vf", "If", "L", "H", "Cf", "Sm", "Im"]
+fixtures_sha256 = "83b668faf87bf0c9d8589de41596e84cfdd441e12820461d4d8ca95129444d78"
+julia_version = "1.13.4"
+max_abs_error_F0_by_compartment = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+max_abs_error_by_compartment = [8.326672684688674e-17, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+max_abs_female_balance = 1.1102230246251565e-16
+max_abs_male_balance = 7.105427357601002e-15
+max_abs_parameter_error = 0.0
+module_sha256 = "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99"
+numpy_version = "2.5.4"
+passed = true
+python_version = "3.13.16"
+reference_sources_unchanged = true
+
+[configurations.F1]
+cases = 408
+demography_mode = "constant_population_differentiated"
+max_abs_error_by_compartment = [5.551115123125783e-17, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+vaccination_formulation = "weighted_coverage"
+
+[configurations.G]
+cases = 408
+demography_mode = "constant_population_differentiated"
+max_abs_error_by_compartment = [8.326672684688674e-17, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+vaccination_formulation = "weighted_coverage"

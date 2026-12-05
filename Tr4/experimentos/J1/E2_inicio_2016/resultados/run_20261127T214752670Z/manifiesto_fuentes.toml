@@ -1,0 +1,10 @@
+CTDirect_version = "0.17.4"
+code_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\f0_f1.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\configuracion_control.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\tr4_control_directo.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\graficar_control.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\validar_solucion_control.jl"]
+code_sha256 = ["47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99", "67822876fdd5bb282108aa7b430203b76fe2b026d2870f4aa2c3a80057c9a7f5", "5065d9e1256fc1d3892969958d5091f551a065272e07d2bd7a9c54498424ee23", "6e28f081144d0051554e12481c0dba4469a58e0d9e4d5b6452af20af2366bd55", "291354cefc470ff22ecf1553e1aa2d13cb95787b7a4f97d577a0baead02974bf"]
+independent_atol = 1.0e-13
+independent_integrator = "Vern9(lazy=false)"
+independent_rtol = 1.0e-11
+initial_control_fraction = 0.25
+input_snapshot_sha256 = "8b8c44e5ad3a7c64f5a2026477c69735845e1d2ced00d64d59b721aa65eb1b26"
+original_sources_unchanged = true
+simpson_subintervals_per_year = 200

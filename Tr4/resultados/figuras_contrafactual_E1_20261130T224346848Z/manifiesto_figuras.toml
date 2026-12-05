@@ -1,0 +1,18 @@
+added_to_existing_run = true
+counterfactual_manifest = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\manifiesto_contrafactual.toml"
+counterfactual_reused = false
+curve_styles = ["optimal: solid", "no vaccination: dashed"]
+experiment = "E1"
+figure = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T221727970Z\\estados_epidemiologicos_contrafactual.png"
+graphic_code_sha256 = "1861ee78b635c32e215f679a5d28c302398afab14d643b33740ba4c7d79dbc34"
+image_sha256 = "d4803cfd96030636912aa67005e85198f032c1ac5789f5822a57feefe4d7f3df"
+initial_state = [0.4660384495641281, 0.5291278965731175, 0.000666221429801198, 0.003224940062179109, 0.0001770202521675523, 0.0007654721186061622, 0.9593820458494631, 0.04061795415053822]
+optimal_source = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+optimizer_used = false
+previous_manifest_sha256 = "5c1c45e76cc8f28077b28e99288f529b9a9990d675aadb7d5ffff419e83d2386"
+state_scale = 100000
+
+[previous_figure_hashes]
+"contribuciones_costo.png" = "afd8457c73990ed6de5075691c3fff3363820ae9c3b86badcf6c1c9c0123647f"
+"control_anual.png" = "11f591714904e18acec0cc379e72e5643b16458e21782a858017a58f7648625d"
+"estados_epidemiologicos.png" = "699850c5cec55902d054b9e34de56d6db7771bbe8d16d02f177d18028f98ce1a"

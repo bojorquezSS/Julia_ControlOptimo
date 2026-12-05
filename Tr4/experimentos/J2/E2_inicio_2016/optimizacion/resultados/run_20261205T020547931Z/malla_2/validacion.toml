@@ -1,0 +1,89 @@
+accepted_numerically = false
+cost_change_previous_mesh = 4.192202140984591e-13
+max_control_change_previous_mesh = 2.5733312500331174e-7
+mesh_converged = false
+
+[checks]
+NLP_feasible = true
+control_bounds = true
+cost_state_reintegration = false
+independent_policy = true
+ipopt_converged = true
+no_worse_than_E2_reference = true
+node_reintegration = true
+nodes_nonnegative = true
+stages_nonnegative = true
+stages_populations = true
+terminal_mayer = true
+terminal_quadrature = true
+twenty_five_annual_controls = true
+
+[independent_checks]
+accumulated_counters = true
+annual_continuity = true
+annual_controls = true
+annual_counters = true
+cost_sum = true
+counter_monotone = true
+differentiated_demography = true
+exact_penalty = true
+flow_definitions = true
+flows_nonnegative = true
+independent_cost = true
+independent_integration = true
+initial_F1_2016 = true
+initial_counters_zero = true
+populations_conserved = true
+quadrature_convergence = true
+quadrature_on_primary = true
+reproducibility = true
+single_population_weight = true
+state_integral_balances = true
+states_nonnegative = true
+vaccinated_integral_balance = true
+zero_new_vaccinations_when_u_minus1 = true
+
+[independent_metrics]
+annual_balance_error = 3.5676323006939015e-14
+annual_counter_quadrature_error = 1.3022916078853086e-13
+continuity_error = 0.0
+cost_components_error = 1.304512053934559e-15
+cost_independent_error = 1.2789769243681803e-13
+counter_monotonicity_violation = 0.0
+counter_quadrature_error = 1.2789769243681803e-13
+flow_formula_error = 8.326672684688674e-17
+independent_state_error = 8.198997036856781e-14
+minimum_flow = 5.0580028815454737e-20
+minimum_state = 0.0
+penalty_exact_error = 1.942890293094024e-16
+population_derivative_error = 3.371868756429919e-17
+population_f_error = 1.1102230246251565e-15
+population_m_error = 3.3306690738754696e-16
+quadrature_refinement_error = 5.1514348342607263e-14
+reproducibility_error = 0.0
+same_trajectory_quadrature_error = 1.5987211554602254e-14
+vaccinated_balance_error = 5.689893001203927e-16
+vaccination_direction_error = 2.7755575615628914e-17
+
+[metrics]
+collocation_objective = 10.640441617887527
+constraint_violation = 5.218048215738236e-15
+cost_acceptance_tolerance = 1.0e-7
+independent_cost = 10.640441572454863
+minimum_node_state = 6.280176112837425e-47
+minimum_stage_state = 5.014186478554759e-5
+node_cost_error = 1.83475215020934e-7
+node_state_error = 4.55165959367676e-8
+optimizer_dual_feasibility = 4.411049303598702e-11
+optimizer_iterations = 14
+optimizer_primal_feasibility = 5.218048215738236e-15
+optimizer_status = "first_order"
+reference_cost_E2 = 10.897610173031676
+reintegrated_cost = 10.640441572454991
+shared_control_error = 0.0
+stage_population_f_error = 5.551115123125783e-16
+stage_population_m_error = 2.220446049250313e-16
+state_acceptance_tolerance = 1.0e-7
+subintervals_per_year = 2
+terminal_quadrature_error = 4.5432663853262056e-8
+variable_bound_violation = 0.0

@@ -1,0 +1,7 @@
+input_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\resultados\\incidencias_comunes.csv", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\resultados\\costos_comunes.csv"]
+input_sha256 = ["2e7a9b7ff6f5d7e413d3138526d94f972a7bd5db766d316c1c2157d342f259b6", "dc6792e1163d177e1c6efa9ba76b0f3711c2ca4b4f94966d0385d456d77648b2"]
+numeric_data_changed = false
+output_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\incidencias_comunes_agrupadas.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\costos_comunes_agrupados.png"]
+output_sha256 = ["d596ace9f1debf819ac2da2c2bf505a797812233a894a622cd55e63243999e2d", "7a4e522e81869f76e8700b34889fe69de48bb6c9c7fe7bffef548d4e08f4254c"]
+script_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\graficas_comparacion_agrupadas.jl"
+script_sha256 = "e7af0d8f92e8141a5750c0e7af4b7d4fcf01da9f8dca520396f9f9262040c292"

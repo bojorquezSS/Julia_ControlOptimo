@@ -1,0 +1,23 @@
+{
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\control_anual.csv": "5840f8d2cb9dde1bd5679aef7d7abe8213ec070f6bf4b9b450d43933f73b98c0",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\trayectoria_controlada.csv": "6ae842e563f94bcbed31b8e3fa893c7a180bf29855227104a19e1ed9c17097a8",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\nodos_metodo_directo.csv": "45d3bd76d18967e37e99ef3a73ed20d4cee133daf4fd7a1aca41ccb769e50a7f",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\historico_original.csv": "1f3d4ebdffef86064e31eb04e55ca78dd43bde8a97d200ff584e446ad037830d",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\contribuciones_costo.csv": "a6f37a38a48fe6c6205fd9a730240e8d6d53e2789ccaf9c57e31e4ec0881a28e",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\configuracion.toml": "640fa87d402c91553524fc89b3c0214e4432c87d3352d95dfa9f580ac77cd0fc",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\validacion.toml": "d045c4578bd84390f5918b79c6b754098315cbeaaaf98d8efd04b4862c48127a",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\datos_control_f1.toml": "2ab6855a9a6b6ab192dc9c28990c469067838a87dbeb91262f235841c81238cc",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\manifiesto_fuentes.toml": "8dd52e1adc02efb27bc272fcdfc27b56e379c55f1b404f27af39f1a984d2c133",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\run_20261127T191411799Z\\control_anual.png": "47e0bdbfd9e7c3e350fdee3042a12944fa2bddbaf073b9648a52215e8f826be4",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\run_20261127T191411799Z\\estados_epidemiologicos.png": "90467b4bb776480d08773ca715c31ba162fbaaa9ff79529499e0ffc4798d658e",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\run_20261127T191411799Z\\contribuciones_costo.png": "cbc7aa9b23c13dd3d9cfe55e15de963dc0c1cd96419a6f3d6411b0b9168083f4",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\f0_f1.jl": "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl": "1d97e53d1b3d3dc280ea1659d82f4fdfee9f9289ac3341c698b7945cd26cfb1d",
+  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl": "dd4de04cdf42d0611d6565c8568bff5fe03278cf8cadfbbf734e42027a4b9fe7",
+  "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json": "11ce8080550d459ac4a9d775cfb86b3bca446a165036611d2f9e872ffd415ab6",
+  "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv": "1f3d4ebdffef86064e31eb04e55ca78dd43bde8a97d200ff584e446ad037830d",
+  "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv": "973391fed7441ad7f3efb64a18bba9774fb95e4bea1e57a88e980007005a0353",
+  "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv": "dd6647c9dcacf064387ef27ea33e1a1438143a7293c4eb586808e876200a3904",
+  "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv": "84b6032fa88060f2cc168a2f663a4f5f61d06364aefc38ad4267dfe419f0aaa4",
+  "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv": "2f5bb985d2f50f93b894e6c1ebec63656a6f95b6e150f6d3790ba14342f0bf51"
+}

@@ -1,0 +1,1990 @@
+[
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control.jl",
+        "sha256":  "a393cd0950c260bb8e732a31aae9089857f328e6ba30eb191b608e5b52096674"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\tr4_control_directo.jl",
+        "sha256":  "2f2b1ca1595dece2b8afb71645d13f174260a896386f38800da159c1735feeb0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\ejecutar_control.ps1",
+        "sha256":  "0620781D9B4885FD4A4D47286F605176AAE3FA1AC5E1E29A51294B4AA56EE144"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\discretizacion_control.jl",
+        "sha256":  "8EF91E3EC2EAD180AB149969BC76074DB46ED6A2C4E6B0AD039EA71201739109"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\validacion_control.jl",
+        "sha256":  "52F8B02DC8C3DB2DC9FBB5497523E15A0484ADD5F9473A1094148561E3B1C69B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados_control.jl",
+        "sha256":  "1CB953660775A782A80D88533743DD2843C835EC30CF8170B8B99ADC43EAA8BB"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\runtests.jl",
+        "sha256":  "F301A88F35CA33E03FDD6DCD96CD9D2F717FF5585AA0B2948AE5B2A6FE61A4F6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "52ED24952F912688E4169CA74B3580E3A4062302CA96AAC1D4E96FC6D2D3A5A1"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\referencia_python.toml",
+        "sha256":  "83B668FAF87BF0C9D8589DE41596E84CFDD441E12820461D4D8CA95129444D78"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\comparaciones_python_julia.csv",
+        "sha256":  "F81D8E49FF70EDE141EF639BFAE2979EB37625089BC1641FAF61296C5447C098"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\resumen_validacion.toml",
+        "sha256":  "4790D5A8CFFE92CD11273ACBE85EACAA58335DBF91A01AD56E510F191D67E3CE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "19D6951F262ABA236B1768ED870675237B1F2498D41DECB57A7E255887CD1CA4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\regresion_reorganizacion.jl",
+        "sha256":  "a9dd043424a17fa814acc21c21ccc922cf011dd1bddec5ead53a69dd5871baa5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\control_anual.csv",
+        "sha256":  "5840F8D2CB9DDE1BD5679AEF7D7ABE8213EC070F6BF4B9B450D43933F73B98C0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\trayectoria_controlada.csv",
+        "sha256":  "6AE842E563F94BCBED31B8E3FA893C7A180BF29855227104A19E1ED9C17097A8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\nodos_metodo_directo.csv",
+        "sha256":  "45D3BD76D18967E37E99EF3A73ED20D4CEE133DAF4FD7A1ACA41CCB769E50A7F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\historico_original.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\contribuciones_costo.csv",
+        "sha256":  "A6F37A38A48FE6C6205FD9A730240E8D6D53E2789CCAF9C57E31E4EC0881A28E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\configuracion.toml",
+        "sha256":  "640FA87D402C91553524FC89B3C0214E4432C87D3352D95DFA9F580AC77CD0FC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\validacion.toml",
+        "sha256":  "D045C4578BD84390F5918B79C6B754098315CBEAAAF98D8EFD04B4862C48127A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\datos_control_f1.toml",
+        "sha256":  "2AB6855A9A6B6AB192DC9C28990C469067838A87DBEB91262F235841C81238CC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\run_20261127T191411799Z\\manifiesto_fuentes.toml",
+        "sha256":  "8DD52E1ADC02EFB27BC272FCDFC27B56E379C55F1B404F27AF39F1A984D2C133"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\protegidos_antes.json",
+        "sha256":  "81ae65c2f0dfd1d3125c49fcd8f1525816172ed294d6aeb10656b0710c91da0c"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\reorganizar.py",
+        "sha256":  "c0d6194e2e1b7b37ca6fd0cfdc70df087d384a631859bdf13987f7153974b819"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\comprobar_carga.jl",
+        "sha256":  "960415EE9116E8F91EC382ED927012AC841B679AE67C22175160B34875D9CBDB"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion.log",
+        "sha256":  "F5908A2B77EFBD345F7D1DB55D413CFF29FCC63A5D4104B06E220DE1EE8403D1"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final.log",
+        "sha256":  "574C2FAE82FEF19D9840C0BB4BC1D64CE74CE0F37B7D73BDDD13AAA7EDD579A3"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\entrada_E2.log",
+        "sha256":  "0FCD7998D10259391853B137BFA5FBA2BE5214FD6C862F7E3C7C6AB2E9CFDC1A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\entrada_E1.log",
+        "sha256":  "1D0C9F642CCC45C0876455A826F760F5080B7A9226F297BC4E233CDB88C5819E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\cerrar_auditoria.py",
+        "sha256":  "9F8AE69B6F793B8BBFBEEBB670AC0C37E2E74658984EE9F8731573EE9417A72A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\integridad_y_entrega.json",
+        "sha256":  "40e96b0e943b9e9aa5c619fdb54dd588c7042cc29a24e499734407115596b521"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\huellas.json",
+        "sha256":  "D3A9D1409CC2C95E3D02B25429342B52E1C0167EF4AECB7AEB989448E2EAE74B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\configuracion_control.jl",
+        "sha256":  "67822876FDD5BB282108AA7B430203B76FE2B026D2870F4AA2C3A80057C9A7F5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\tr4_control_directo.jl",
+        "sha256":  "5065D9E1256FC1D3892969958D5091F551A065272E07D2BD7A9C54498424EE23"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\referencia_python.toml",
+        "sha256":  "83B668FAF87BF0C9D8589DE41596E84CFDD441E12820461D4D8CA95129444D78"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\comparaciones_python_julia.csv",
+        "sha256":  "F81D8E49FF70EDE141EF639BFAE2979EB37625089BC1641FAF61296C5447C098"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\resumen_validacion.toml",
+        "sha256":  "4790D5A8CFFE92CD11273ACBE85EACAA58335DBF91A01AD56E510F191D67E3CE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\instantanea_previa\\Tr4\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\regresion_reorganizacion.toml",
+        "sha256":  "1360631f3a045fe3408839f758a966329e3db53e3491d2b48ac0e1baeeaf9e32"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\campo_vectorial\\comparaciones_python_julia.csv",
+        "sha256":  "F81D8E49FF70EDE141EF639BFAE2979EB37625089BC1641FAF61296C5447C098"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\campo_vectorial\\resumen_validacion.toml",
+        "sha256":  "4790D5A8CFFE92CD11273ACBE85EACAA58335DBF91A01AD56E510F191D67E3CE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\entrada_runtime.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\datos_control_f1.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\manifiesto_fuentes.toml",
+        "sha256":  "a5b3c580ddf0d725ee3c8d051e91ae674472849fc6668d98f02df06a81a71783"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "6ae3fef9fc7b128b54c765d24f873b3641458d04209f1d2af15b13f5b0cb32e2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\validacion_referencia.toml",
+        "sha256":  "9ee528f4c1e54e4b4091a90d60aef2a820e0af4110c87313ba86f75644ed74b8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\trayectoria_reintegrada.csv",
+        "sha256":  "6AE842E563F94BCBED31B8E3FA893C7A180BF29855227104A19E1ED9C17097A8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E1\\transcripcion_y_derivadas.toml",
+        "sha256":  "3B4CBDA12528DA1456CFA5EB80A673F2A2CC64F33C80C35CA7D44593D0DBBB74"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\entrada_runtime.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\datos_control_f1.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\manifiesto_fuentes.toml",
+        "sha256":  "7b4cef02bf08b0145ef989f706b632daa4247472559aa9033685df765aa24de7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "25ed849c78703ed33b578661231cb2e2f6c2b5c5b364e76c64aaf13235daecc5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\validacion_referencia.toml",
+        "sha256":  "0f6e2bee9b21590d624a7eb0138b23c47967e2e222dab8bcf619be2951a4e343"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\trayectoria_reintegrada.csv",
+        "sha256":  "A1114E01E2C0EC666163A467DFE7A2D90ABD6F17ABF452161CE6F0F5C8802FDF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion\\E2\\transcripcion_y_derivadas.toml",
+        "sha256":  "7B1A9387E79B7C33744A7FC5D017AC42412DE58E14144EBFF07C70283AAD8C4F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\regresion_reorganizacion.toml",
+        "sha256":  "61653dc32596099889ce2576c3289f94ac58969832a0dc0b37c2086cc4f4c86f"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\campo_vectorial\\comparaciones_python_julia.csv",
+        "sha256":  "F81D8E49FF70EDE141EF639BFAE2979EB37625089BC1641FAF61296C5447C098"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\campo_vectorial\\resumen_validacion.toml",
+        "sha256":  "4790D5A8CFFE92CD11273ACBE85EACAA58335DBF91A01AD56E510F191D67E3CE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\entrada_runtime.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\datos_control_f1.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\manifiesto_fuentes.toml",
+        "sha256":  "cafbb2cb5d1ce4ab66822113a2214d0328d33229c474f952275c16a7c49cd3c7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "6ae3fef9fc7b128b54c765d24f873b3641458d04209f1d2af15b13f5b0cb32e2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\validacion_referencia.toml",
+        "sha256":  "9ee528f4c1e54e4b4091a90d60aef2a820e0af4110c87313ba86f75644ed74b8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\trayectoria_reintegrada.csv",
+        "sha256":  "6AE842E563F94BCBED31B8E3FA893C7A180BF29855227104A19E1ED9C17097A8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E1\\transcripcion_y_derivadas.toml",
+        "sha256":  "3B4CBDA12528DA1456CFA5EB80A673F2A2CC64F33C80C35CA7D44593D0DBBB74"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\entrada_runtime.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\datos_control_f1.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\manifiesto_fuentes.toml",
+        "sha256":  "89393b2bd42fb8a3565d673276a5bd715185a586cc90ccd2b9cea902511dc4fa"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "25ed849c78703ed33b578661231cb2e2f6c2b5c5b364e76c64aaf13235daecc5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\validacion_referencia.toml",
+        "sha256":  "0f6e2bee9b21590d624a7eb0138b23c47967e2e222dab8bcf619be2951a4e343"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\trayectoria_reintegrada.csv",
+        "sha256":  "A1114E01E2C0EC666163A467DFE7A2D90ABD6F17ABF452161CE6F0F5C8802FDF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\reorganizacion_20261130T192350011Z\\regresion_final\\E2\\transcripcion_y_derivadas.toml",
+        "sha256":  "7B1A9387E79B7C33744A7FC5D017AC42412DE58E14144EBFF07C70283AAD8C4F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E2_20261130T200317134Z\\entrada_runtime.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E2_20261130T200317134Z\\datos_control_f1.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E2_20261130T200317134Z\\manifiesto_fuentes.toml",
+        "sha256":  "89393b2bd42fb8a3565d673276a5bd715185a586cc90ccd2b9cea902511dc4fa"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E2_20261130T200317134Z\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "25ed849c78703ed33b578661231cb2e2f6c2b5c5b364e76c64aaf13235daecc5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E2_20261130T200317134Z\\validacion_referencia.toml",
+        "sha256":  "0f6e2bee9b21590d624a7eb0138b23c47967e2e222dab8bcf619be2951a4e343"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E2_20261130T200317134Z\\trayectoria_reintegrada.csv",
+        "sha256":  "A1114E01E2C0EC666163A467DFE7A2D90ABD6F17ABF452161CE6F0F5C8802FDF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E1_20261130T201325097Z\\entrada_runtime.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E1_20261130T201325097Z\\datos_control_f1.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E1_20261130T201325097Z\\manifiesto_fuentes.toml",
+        "sha256":  "cafbb2cb5d1ce4ab66822113a2214d0328d33229c474f952275c16a7c49cd3c7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E1_20261130T201325097Z\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "6ae3fef9fc7b128b54c765d24f873b3641458d04209f1d2af15b13f5b0cb32e2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E1_20261130T201325097Z\\validacion_referencia.toml",
+        "sha256":  "9ee528f4c1e54e4b4091a90d60aef2a820e0af4110c87313ba86f75644ed74b8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\verificacion_E1_20261130T201325097Z\\trayectoria_reintegrada.csv",
+        "sha256":  "6AE842E563F94BCBED31B8E3FA893C7A180BF29855227104A19E1ED9C17097A8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\graficar_control_previo.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\protegidos_antes.json",
+        "sha256":  "dfcdd1cb502383d816a79440aedaf43918096f3f346e73b481f8d7e637be03ea"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\generacion_E1.log",
+        "sha256":  "C4090A96CFE5DBF056F82D589507F99CDEB42DB17C93BC9F64E2365F614C5DFE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\generacion_E2.log",
+        "sha256":  "62C8FBFA81A8A983199D2E336CCEE1D89CACCDF2E874C539570AA2EE59C5018F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\comprobar_presentacion.jl",
+        "sha256":  "6C0EE6EDC0F76B0BFD8E96B2AB1E73B39D866EF210971765B79B7BC3DE7B5C63"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\generacion_final_E1.log",
+        "sha256":  "65EF44E5821F9B66047D400E4020A49560BA47AFA021884BF911E46A797771AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\comprobacion_presentacion.log",
+        "sha256":  "7D62DC48A74A0840E3BD99A7284B4B880E725BFC58CBE3DD390A4F92BBB6862B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\generacion_final_E2.log",
+        "sha256":  "8932AD616840C3EB1B7CE47EF4921220B3F51B6332441C52E4E808769512D701"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\comprobacion_presentacion.toml",
+        "sha256":  "49e403442c8a51fffaa9dd4522b6b06d28e3c602971228e2c8f3c7a3c5725e60"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\verificar_entrega.py",
+        "sha256":  "1E4F5FB73B085F68DED554625BDA29B64A977DEF569CE1D3E0038F59F7F1CC23"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\exportacion_E1.log",
+        "sha256":  "48914A858497E19CFC21E2A8C0F436A0135C9B70CBCA9E7C68B40A505D90B9AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\pruebas_finales.log",
+        "sha256":  "FA52ABEB04CEC7A99CC50755B04B06D558AD2A87B26CB8F8D21F7911EEED55FB"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\exportacion_E2.log",
+        "sha256":  "95F392D4E4A38AFEE7FB4E01B3C16E2F3F19CB00B984D94C598E9E519E73428F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\generacion_figuras_20261130T213947649Z\\verificacion_final.json",
+        "sha256":  "9c1f63ae2db7ffbee0a054e850f20cc752604c2779489c779ad703a9783d3062"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E1_20261130T214626207Z\\manifiesto_figuras.toml",
+        "sha256":  "35de19b00560ad918fd1a8c3143585c460150d4522c1f0ee1e806f7a64c80eda"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E2_20261130T214658977Z\\manifiesto_figuras.toml",
+        "sha256":  "d1bbbf42bc2604cd7025b4db010a0b8adffbcc9f796df0fcb4d37a3c020ddf44"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E1_20261130T214937639Z\\manifiesto_figuras.toml",
+        "sha256":  "1f85801381bcfa195dd451ad1849e13eadc1f872d1fd71555bc7af55112cad51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E2_20261130T214939464Z\\manifiesto_figuras.toml",
+        "sha256":  "195a51b60811d9512c7f997ea5b2be2800af19f2b01190c560bd966fc55b408b"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E1_20261130T215631187Z\\manifiesto_figuras.toml",
+        "sha256":  "d95affe87d3685adc38d0c3b3bc2d6eb5a6c868cee535b385b4c653b9c85e851"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E2_20261130T215631921Z\\manifiesto_figuras.toml",
+        "sha256":  "fc85e4e03b4d7010eb2ef6dfc7d1fedd0e043414cbab84c624b9d44aa5673ee9"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\run_20261127T191411799Z\\control_anual.png",
+        "sha256":  "47E0BDBFD9E7C3E350FDEE3042A12944FA2BDDBAF073B9648A52215E8F826BE4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\run_20261127T191411799Z\\estados_epidemiologicos.png",
+        "sha256":  "90467B4BB776480D08773CA715C31BA162FBAAA9FF79529499E0FFC4798D658E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\run_20261127T191411799Z\\contribuciones_costo.png",
+        "sha256":  "CBC7AA9B23C13DD3D9CFE55E15DE963DC0C1CD96419A6F3D6411B0B9168083F4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T214626207Z\\estados_epidemiologicos.png",
+        "sha256":  "E4EE96CFEA1F18B6980F7CB0A33AB1F0B769C7BF5767D3299B5E2867E64A1721"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T214626207Z\\control_anual.png",
+        "sha256":  "9E6921B8A130C45D7FBF1950DA76CBB892C9DD568C73CE6EE998B102B28F37F3"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T214626207Z\\contribuciones_costo.png",
+        "sha256":  "8DDF791279C0E9B6265AB927EAF1C3A27DCF80917510D895D09C39B998F672ED"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T214937639Z\\estados_epidemiologicos.png",
+        "sha256":  "2C4AD720E1A844EC602EC3C64ACE3ED8629E904E4DE6EC8EEB037E5147D7D94C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T214937639Z\\control_anual.png",
+        "sha256":  "8309289E8D65255CA201D7D7C75C212C974D2B4567F946148C13D5D75271C8CF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T214937639Z\\contribuciones_costo.png",
+        "sha256":  "AFD8457C73990ED6DE5075691C3FFF3363820AE9C3B86BADCF6C1C9C0123647F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T215631187Z\\estados_epidemiologicos.png",
+        "sha256":  "DAE39E774568A893217384160059032974EF8D94B37B9293FC8108DCF0EDFBC2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T215631187Z\\control_anual.png",
+        "sha256":  "4C4DC44A771F06AB5321F7F55BEAE3DB84FD5E081F9F7B908B754AA9C1CC4CC6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T215631187Z\\contribuciones_costo.png",
+        "sha256":  "AFD8457C73990ED6DE5075691C3FFF3363820AE9C3B86BADCF6C1C9C0123647F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T214658977Z\\estados_epidemiologicos.png",
+        "sha256":  "952AD539C85622426DDA6E8C1AD464ACE0B4D69C27128C6763A60E78FBD3030C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T214658977Z\\control_anual.png",
+        "sha256":  "B1F31DFB95CD4546CF96E7003CDD2357861103964A58064EDF70DEA0CA5925A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T214658977Z\\contribuciones_costo.png",
+        "sha256":  "2609E92589650A49AD9DC02488DC4363884FBC555572CAAE7F7CB5CAF620D2D1"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T214939464Z\\estados_epidemiologicos.png",
+        "sha256":  "F8D312A7057F0B45FCA661E6A5293B835793CEB796B2C8088C03ACED6AE0CCF4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T214939464Z\\control_anual.png",
+        "sha256":  "AB84F95DE59CB15AB193AA2C481C8E4BEF5AE33E802175CFB4E3FC55FCE175FE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T214939464Z\\contribuciones_costo.png",
+        "sha256":  "764AE124CF34F1689820AFC01B6FC507E9298F2A1A54509A03D5EE5DCFDF75A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T215631921Z\\estados_epidemiologicos.png",
+        "sha256":  "E9C64EC8A0CBF62171BF624FE4632D7B9C89C1577CF7674A08329454B7576A4F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T215631921Z\\control_anual.png",
+        "sha256":  "4345D481ABBCBB8F252007E8AAAE1CDD66048AB6835B32794BF273C8AFEA34B5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T215631921Z\\contribuciones_costo.png",
+        "sha256":  "764AE124CF34F1689820AFC01B6FC507E9298F2A1A54509A03D5EE5DCFDF75A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\preservar_experimentos.py",
+        "sha256":  "208260298023062678ad75d223a7133343d8ffd2231a214f1ee9f802ef39bdc2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\proteccion_originales.json",
+        "sha256":  "2A337998E99C420BE4B60A25D371C5A60590BF10A7A5FF5FF0E88FE73C89F516"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\preparar_e2.py",
+        "sha256":  "206edeffb8e3e55ed0ced8ef4964bac5c268aea71a7b7c89b85683647b2f8619"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\lanzador_experimento.jl",
+        "sha256":  "2D43D7DFE940A5338848F0216260207CBA2D1BF07DA7ABCBAB8CC0BE9BADFC79"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\instalar_reproduccion.py",
+        "sha256":  "022ebba1c6868439535a041fa1bcf7d710ef8ee73f02fa20f3692020bcb79bb0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\comparar_experimentos.jl",
+        "sha256":  "861db052cc2462b629ca60fd8a37997a5a88d9088a826692eaeec39c2009891d"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\auditar_e2_sin_optimizar.jl",
+        "sha256":  "202d9a4d9e366b6c80c2fb3a9e4c26e40871bf8e2bb4164fb1f831a1c4fa77a4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\graficas_comparacion_agrupadas.jl",
+        "sha256":  "E7AF0D8F92E8141A5750C0E7AF4B7D4FCF01DA9F8DCA520396F9F9262040C292"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\resumir_resultados.py",
+        "sha256":  "f5c757f401c5388e17ea1e3f9e88ed85fb53cfdc2cf53b6fc00eb79e1b9cc33d"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\verificacion_final.py",
+        "sha256":  "917960821683ea7637bd5c2997eff636975c10e17b392e6f55ea37f9d8ea1799"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\manifiesto_entrega_E1_E2.json",
+        "sha256":  "41e9f534ed86f3565e5d2ac8b5d3ff3d3a6fa5c0a7d957bd1dbb13021763af68"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\manifiesto_ejecucion.json",
+        "sha256":  "423bd6dd3f60249dafbd881c31394e78dda8abf3b6723c991cad4d94cde343be"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\reproducir.ps1",
+        "sha256":  "BD0C190A754471A1472856DCDADFEC5C9C7CBE618D049FA4854929EFB9B32159"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\manifiesto_reproduccion.json",
+        "sha256":  "bcaf88a6be82975db164d4bce2c0cb24735cdf485a07bbe6b77ffb32be177059"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\configuracion_control.jl",
+        "sha256":  "F0953F027F4503BDEE6F897EDF14D3941CFDBD546DF1FFBA65ED9F9A9D210753"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\tr4_control_directo.jl",
+        "sha256":  "52302F85C894E810C566073FF818A3FF91987140BD623EFE8F52C29F4D9FFE54"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\lanzador_experimento.jl",
+        "sha256":  "2D43D7DFE940A5338848F0216260207CBA2D1BF07DA7ABCBAB8CC0BE9BADFC79"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\preparar_datos_control.py",
+        "sha256":  "c0647d5130deed70501291027846394f7383c7339cf2ec5037ce78f98c41e551"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\codigo\\pruebas\\datos_control_f1.toml",
+        "sha256":  "2AB6855A9A6B6AB192DC9C28990C469067838A87DBEB91262F235841C81238CC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\datos_control_f1_original.toml",
+        "sha256":  "2AB6855A9A6B6AB192DC9C28990C469067838A87DBEB91262F235841C81238CC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\rutas_fuentes.json",
+        "sha256":  "CC43B030C3D006E0BA3A3FB112022B6ED3A0D0C71B431B27423EDFC529BD44AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\perfil.json",
+        "sha256":  "36628CA2859B44024A2AB24CF262CEC9031B2654FDD4882893A671D31657B8FB"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\perfil.toml",
+        "sha256":  "72C76D958752B8AFBB48D6128BBFBF44F9B3CA05D90E97C60568467185C27944"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\rutas_fuentes.toml",
+        "sha256":  "EC475DECD344FD8F15A54E2F9492FC9161FB7DC2D1EFBDCB7D46EA82F21E5054"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\huellas_archivo.toml",
+        "sha256":  "eb8fda549afdcbe6ceb8bc10b667a26d0423159b055ab4d8d563dfdf8bc93499"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json",
+        "sha256":  "11CE8080550D459AC4A9D775CFB86B3BCA446A165036611D2F9E872FFD415AB6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv",
+        "sha256":  "973391FED7441AD7F3EFB64A18BBA9774FB95E4BEA1E57A88E980007005A0353"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv",
+        "sha256":  "DD6647C9DCACF064387EF27EA33E1A1438143A7293C4EB586808E876200A3904"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv",
+        "sha256":  "84B6032FA88060F2CC168A2F663A4F5F61D06364AEFC38AD4267DFE419F0AAA4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv",
+        "sha256":  "2F5BB985D2F50F93B894E6C1EBEC63656A6F95B6E150F6D3790BA14342F0BF51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\src\\hpv\\parameters\\demography.py",
+        "sha256":  "E96B76E3C60FC6AB87471792F53C62FD319438D562AC3E857C2F590758DB087E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\demography.py",
+        "sha256":  "39AC187A747B13F681EADF2658680DAA5EC625A1F788092A62900A792BF9B85E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\tr4\\equations.py",
+        "sha256":  "E6EEB48AB0482372A7BFF2B1C6173980C9DBA51AE7F9E08E23B343D4577CA0BC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Julia_ControlOptimo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Julia_ControlOptimo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Julia_ControlOptimo\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl",
+        "sha256":  "1D97E53D1B3D3DC280EA1659D82F4FDFEE9F9289AC3341C698B7945CD26CFB1D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl",
+        "sha256":  "DD4DE04CDF42D0611D6565C8568BFF5FE03278CF8CADFBBF734E42027A4B9FE7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\control_anual.csv",
+        "sha256":  "5840F8D2CB9DDE1BD5679AEF7D7ABE8213EC070F6BF4B9B450D43933F73B98C0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\trayectoria_controlada.csv",
+        "sha256":  "6AE842E563F94BCBED31B8E3FA893C7A180BF29855227104A19E1ED9C17097A8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\nodos_metodo_directo.csv",
+        "sha256":  "45D3BD76D18967E37E99EF3A73ED20D4CEE133DAF4FD7A1ACA41CCB769E50A7F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\historico_original.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\contribuciones_costo.csv",
+        "sha256":  "A6F37A38A48FE6C6205FD9A730240E8D6D53E2789CCAF9C57E31E4EC0881A28E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\configuracion.toml",
+        "sha256":  "640FA87D402C91553524FC89B3C0214E4432C87D3352D95DFA9F580AC77CD0FC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\validacion.toml",
+        "sha256":  "D045C4578BD84390F5918B79C6B754098315CBEAAAF98D8EFD04B4862C48127A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\datos_control_f1.toml",
+        "sha256":  "2AB6855A9A6B6AB192DC9C28990C469067838A87DBEB91262F235841C81238CC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\manifiesto_fuentes.toml",
+        "sha256":  "8DD52E1ADC02EFB27BC272FCDFC27B56E379C55F1B404F27AF39F1A984D2C133"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\revision_20261127T215626049Z\\entrada_runtime.toml",
+        "sha256":  "2ceb64acd382db0fccc4ff2c602218e79f1a7579bb6abbc53955c7b21c7358eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\revision_20261127T215626049Z\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "b595bdf7051cf035e3326a7c98f96dcfb1c59034860290740deb1cae2939bbb3"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\revision_20261127T215626049Z\\manifiesto_ejecucion.toml",
+        "sha256":  "8f29f6ae489774fea00e7dca390f96528ff4717621a47a835e115e3840666cb5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\figuras\\run_20261127T191411799Z\\control_anual.png",
+        "sha256":  "47E0BDBFD9E7C3E350FDEE3042A12944FA2BDDBAF073B9648A52215E8F826BE4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\figuras\\run_20261127T191411799Z\\estados_epidemiologicos.png",
+        "sha256":  "90467B4BB776480D08773CA715C31BA162FBAAA9FF79529499E0FFC4798D658E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\figuras\\run_20261127T191411799Z\\contribuciones_costo.png",
+        "sha256":  "CBC7AA9B23C13DD3D9CFE55E15DE963DC0C1CD96419A6F3D6411B0B9168083F4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\manifiesto_pre_ejecucion.json",
+        "sha256":  "abb11070c23e8fbc843f84dac752438c2cf03646ae347d68b6ba19a781884f15"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\reproducir.ps1",
+        "sha256":  "BD0C190A754471A1472856DCDADFEC5C9C7CBE618D049FA4854929EFB9B32159"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\manifiesto_reproduccion.json",
+        "sha256":  "B5E95B2EDCBC1D4E81B3D8B545E4A82C90E1D3308B812893A4FB6850BFD59FEC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\nueva_ejecucion_aceptada_E2.json",
+        "sha256":  "f93f5d94457bec688f291e8f95ba4fe412e15bb76d9be96d1101fece84ecac40"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\configuracion_control.jl",
+        "sha256":  "67822876FDD5BB282108AA7B430203B76FE2B026D2870F4AA2C3A80057C9A7F5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\tr4_control_directo.jl",
+        "sha256":  "5065D9E1256FC1D3892969958D5091F551A065272E07D2BD7A9C54498424EE23"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\lanzador_experimento.jl",
+        "sha256":  "2D43D7DFE940A5338848F0216260207CBA2D1BF07DA7ABCBAB8CC0BE9BADFC79"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\codigo\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\datos_control_f1_original.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\rutas_fuentes.json",
+        "sha256":  "CC43B030C3D006E0BA3A3FB112022B6ED3A0D0C71B431B27423EDFC529BD44AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\perfil.json",
+        "sha256":  "0F2B80AB4F3E74A102B7FD20B030BCE6EA4C814314036BAC188AAD404B9F145C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\perfil.toml",
+        "sha256":  "DF87EA6147B2942517732BF2B2CB65C20D0F96DD73A8BEF343279B204C5C701E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\rutas_fuentes.toml",
+        "sha256":  "EC475DECD344FD8F15A54E2F9492FC9161FB7DC2D1EFBDCB7D46EA82F21E5054"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\huellas_archivo.toml",
+        "sha256":  "06CD22C069AE7F8CC154BAAAED8D163AE713AE33AF845EF4370B7F1008E17AE2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json",
+        "sha256":  "11CE8080550D459AC4A9D775CFB86B3BCA446A165036611D2F9E872FFD415AB6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv",
+        "sha256":  "973391FED7441AD7F3EFB64A18BBA9774FB95E4BEA1E57A88E980007005A0353"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv",
+        "sha256":  "DD6647C9DCACF064387EF27EA33E1A1438143A7293C4EB586808E876200A3904"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv",
+        "sha256":  "84B6032FA88060F2CC168A2F663A4F5F61D06364AEFC38AD4267DFE419F0AAA4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv",
+        "sha256":  "2F5BB985D2F50F93B894E6C1EBEC63656A6F95B6E150F6D3790BA14342F0BF51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\src\\hpv\\parameters\\demography.py",
+        "sha256":  "E96B76E3C60FC6AB87471792F53C62FD319438D562AC3E857C2F590758DB087E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\demography.py",
+        "sha256":  "39AC187A747B13F681EADF2658680DAA5EC625A1F788092A62900A792BF9B85E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\tr4\\equations.py",
+        "sha256":  "E6EEB48AB0482372A7BFF2B1C6173980C9DBA51AE7F9E08E23B343D4577CA0BC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Julia_ControlOptimo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Julia_ControlOptimo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Julia_ControlOptimo\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl",
+        "sha256":  "1D97E53D1B3D3DC280EA1659D82F4FDFEE9F9289AC3341C698B7945CD26CFB1D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl",
+        "sha256":  "DD4DE04CDF42D0611D6565C8568BFF5FE03278CF8CADFBBF734E42027A4B9FE7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\revision_20261127T214650054Z\\entrada_runtime.toml",
+        "sha256":  "8b8c44e5ad3a7c64f5a2026477c69735845e1d2ced00d64d59b721aa65eb1b26"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\revision_20261127T214650054Z\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "43a6a97bacc0e8e4341d236cd8bf5bf1e82f689b3081c31c0ed2ef9564e21067"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\revision_20261127T214650054Z\\manifiesto_ejecucion.toml",
+        "sha256":  "cd1a9c49ea18b4fb0ec28fa72c04388ba45dc1588f6123a8cebd765261deeb88"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\entrada_runtime.toml",
+        "sha256":  "8b8c44e5ad3a7c64f5a2026477c69735845e1d2ced00d64d59b721aa65eb1b26"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "9e1142bdc6fc85fc84ca72e0ea46e97e4c1fce9c7a43b0ae1a24fa99dedc1ea6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\ipopt.log",
+        "sha256":  "61C061B1C773C8D37EE897AC292E6F0C0B270425960CD590A417099BA7DC8FD3"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\control_anual.csv",
+        "sha256":  "9F0FCC356ACE6D21486B40160BB6C3A2A98813A442A3F0B6DA44D35C2FA11D1C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\trayectoria_controlada.csv",
+        "sha256":  "46072CB31896D6529C1000D83E1CC48609CFFCA353C3ABF0F51390347F832198"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\nodos_metodo_directo.csv",
+        "sha256":  "4702979989053F3A792191FD2FCDEDB5AD5882DC63EC8CF39B76C8669BF96AED"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\historico_original.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\contribuciones_costo.csv",
+        "sha256":  "3EBB02249E9098A91137CEE0624B88D5DD01908F9AB8C43483D111ECECD29398"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\incidencias_acumuladas.csv",
+        "sha256":  "A26E364689DEF04CD354ECD0636E3E78126D9A6900DBE6CF9D5364CCFA39408A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\configuracion.toml",
+        "sha256":  "4e06fcd2ee69553cb89f4e8a4b8aee03d6b08df6efdbef6237e88ef9de5021bd"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\validacion.toml",
+        "sha256":  "B3ACF8B5CF48DD4DCBBF5015B0F67511169C1A445D8D2C856BDAD1B9EC438BA0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\datos_control_f1.toml",
+        "sha256":  "8b8c44e5ad3a7c64f5a2026477c69735845e1d2ced00d64d59b721aa65eb1b26"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\manifiesto_fuentes.toml",
+        "sha256":  "0fba49a8025968ea4df4e8f6155a371f5c29f80763d9c34f653b54997e2a0498"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\manifiesto_ejecucion.toml",
+        "sha256":  "aacec8a8013b886de26c6e992b88f5b506dc96a5cdbcafa3b884ad46eeb0e682"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\auditoria_error_estados.csv",
+        "sha256":  "B22E706D4A13A8BD5A66D7549F9E9FB3ECC622B593FAD8FB935FCF38FA96A530"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\auditoria_adicional.toml",
+        "sha256":  "5bf2e02d2bf2a6e5ca7951abe224fa28d8577e6808531f01e9b52dad391a5a65"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\figuras\\run_20261127T214752670Z\\control_anual.png",
+        "sha256":  "83CCB70019C0803EFFB4537350C9117AAB2CB107517C0437373111A28F2BA511"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\figuras\\run_20261127T214752670Z\\estados_epidemiologicos.png",
+        "sha256":  "E515F62688C9E3F858971C082E36A71ED2DC3C630472BACA9140124B34FA7B0B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\figuras\\run_20261127T214752670Z\\contribuciones_costo.png",
+        "sha256":  "48ED8FC5C9E91CEC26720710E8F945A55DA0B12A1FB5D0FB4C00C75E96757FA6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\reproducir.ps1",
+        "sha256":  "BD0C190A754471A1472856DCDADFEC5C9C7CBE618D049FA4854929EFB9B32159"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\reproducir_refinamiento.ps1",
+        "sha256":  "B3FDB77D8E0267D72157CC8CD708C8A4138DA38BC2E8EA92C6B2278613C562F7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\manifiesto_ejecucion.toml",
+        "sha256":  "3a5bf75fa3101aa52f3af6b956ffef5015082dfa514ae6c5d2fdd350db2a255e"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\configuracion_control.jl",
+        "sha256":  "67822876FDD5BB282108AA7B430203B76FE2B026D2870F4AA2C3A80057C9A7F5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\tr4_control_directo.jl",
+        "sha256":  "5065D9E1256FC1D3892969958D5091F551A065272E07D2BD7A9C54498424EE23"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\lanzador_experimento.jl",
+        "sha256":  "2D43D7DFE940A5338848F0216260207CBA2D1BF07DA7ABCBAB8CC0BE9BADFC79"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\refinar_e2.jl",
+        "sha256":  "35EA983579842DC1A40D70F242154CE44E23578ED3F544CAE769CCC1BAE2BDEA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\codigo\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\datos_control_f1_original.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\rutas_fuentes.json",
+        "sha256":  "CC43B030C3D006E0BA3A3FB112022B6ED3A0D0C71B431B27423EDFC529BD44AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\perfil.json",
+        "sha256":  "0F2B80AB4F3E74A102B7FD20B030BCE6EA4C814314036BAC188AAD404B9F145C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\perfil.toml",
+        "sha256":  "DF87EA6147B2942517732BF2B2CB65C20D0F96DD73A8BEF343279B204C5C701E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\rutas_fuentes.toml",
+        "sha256":  "EC475DECD344FD8F15A54E2F9492FC9161FB7DC2D1EFBDCB7D46EA82F21E5054"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\huellas_archivo.toml",
+        "sha256":  "06CD22C069AE7F8CC154BAAAED8D163AE713AE33AF845EF4370B7F1008E17AE2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\refinamiento.toml",
+        "sha256":  "6aa11846bb3dd9acdcb128d313beddfe337650e7a08b45b8ff86e4bade2b1cdb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Julia_ControlOptimo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Julia_ControlOptimo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Julia_ControlOptimo\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl",
+        "sha256":  "1D97E53D1B3D3DC280EA1659D82F4FDFEE9F9289AC3341C698B7945CD26CFB1D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl",
+        "sha256":  "DD4DE04CDF42D0611D6565C8568BFF5FE03278CF8CADFBBF734E42027A4B9FE7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\parameters\\demography.py",
+        "sha256":  "E96B76E3C60FC6AB87471792F53C62FD319438D562AC3E857C2F590758DB087E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\demography.py",
+        "sha256":  "39AC187A747B13F681EADF2658680DAA5EC625A1F788092A62900A792BF9B85E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\tr4\\equations.py",
+        "sha256":  "E6EEB48AB0482372A7BFF2B1C6173980C9DBA51AE7F9E08E23B343D4577CA0BC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json",
+        "sha256":  "11CE8080550D459AC4A9D775CFB86B3BCA446A165036611D2F9E872FFD415AB6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv",
+        "sha256":  "973391FED7441AD7F3EFB64A18BBA9774FB95E4BEA1E57A88E980007005A0353"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv",
+        "sha256":  "DD6647C9DCACF064387EF27EA33E1A1438143A7293C4EB586808E876200A3904"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv",
+        "sha256":  "84B6032FA88060F2CC168A2F663A4F5F61D06364AEFC38AD4267DFE419F0AAA4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv",
+        "sha256":  "2F5BB985D2F50F93B894E6C1EBEC63656A6F95B6E150F6D3790BA14342F0BF51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\inicializacion\\control_anual.csv",
+        "sha256":  "9F0FCC356ACE6D21486B40160BB6C3A2A98813A442A3F0B6DA44D35C2FA11D1C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\configuracion\\inicializacion\\validacion.toml",
+        "sha256":  "B3ACF8B5CF48DD4DCBBF5015B0F67511169C1A445D8D2C856BDAD1B9EC438BA0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\entrada_runtime.toml",
+        "sha256":  "d3b5c862cf01fc439c4d2c65ebd9d995c7bffa2e2d452a36197c614f2187667e"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "8d34b8ffa1c4a37c1a1efec0a60c3e67da315e17cbee3378c53acf383e57b65e"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\ipopt.log",
+        "sha256":  "0642ABB1F71C87A138B8823037F7311242E6DAB62B9C53713D8DC2D8FC0E20AA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\validacion_criterio_original.toml",
+        "sha256":  "62A915996A81CB22E87A015E0DD7E7FBAC8184A334C2A9472EAD835D6F148EB5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\control_anual.csv",
+        "sha256":  "855179EDAEEC906F37334D43A485BEF89E0D47F7E742216BDF01490F853C1162"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\trayectoria_controlada.csv",
+        "sha256":  "BC4FDE88A1E8FB6F9F3355991BF134956B442A05D85F9027A81FFD5210221A91"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\nodos_metodo_directo.csv",
+        "sha256":  "E55F0BAD92F4CEC5A6F2B3DAB755BAED980AE3DC1A92787225D8F11E17AA35FC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\historico_original.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\contribuciones_costo.csv",
+        "sha256":  "2614F5BA47E92AFA41F5DB4C472145FB63B2B5647E7B8C1D4CC7B3C451B8E91C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\incidencias_acumuladas.csv",
+        "sha256":  "BC9BE875463C2D3FE69786F73C5AD05814BC515A23A1CFCCB7EFC5236574F5E6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\configuracion.toml",
+        "sha256":  "0fbe4e4fc5a43c81b3e85f030d68cadfeb749ba12453b80a08aa693a9509a7a0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\validacion.toml",
+        "sha256":  "E64D191BBDB29BF3F274C7EB9601E542AE344366BA7A9095ECC121E6F0542108"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\datos_control_f1.toml",
+        "sha256":  "d3b5c862cf01fc439c4d2c65ebd9d995c7bffa2e2d452a36197c614f2187667e"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\manifiesto_fuentes.toml",
+        "sha256":  "431258faf7f18861b27a66e16cebaeae73cf1e67508d3bf4eb9d4d7b872680eb"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\nodos_malla.csv",
+        "sha256":  "5A5E50FE15D69FA46ED626D3951D47695D842FB5BD23CB5268282C25335E5157"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\errores_por_nodo.csv",
+        "sha256":  "0696DDBCC08149E310275F66D2EE5F5B0D87209CA17FE0765CBD49E4BF89E6D1"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\diferencias_control.csv",
+        "sha256":  "52F47755DEFEC38F80C06DAD140079287BDD32BD431C03494C0B7716EDC624E0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\variables_nlp_reducido.csv",
+        "sha256":  "7B532D8F1627738EFB4F0C7015C1D4CB48A5BBD8D407EE1F52AA4DC5ACE7393C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\multiplicadores_restricciones.csv",
+        "sha256":  "C406690F692B5CF5E211D89D209CDA567F07F4EFD0A758FC6663E5429847BDC4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados\\mapa_variables.csv",
+        "sha256":  "58C56DC90732554188D0F6A53900D135346D96FA1B80FCCC4AAA0ADE376ED1FF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\figuras\\control_anual.png",
+        "sha256":  "62370C7FAB3609FDACBE4C383473CF722691264EB1599975BD93A7D3C81B7E71"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\figuras\\estados_epidemiologicos.png",
+        "sha256":  "62DDB80066E3A9527BDA7184D696F4F8257EDCEEC62801A3FEBDD764124ADB4A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\figuras\\contribuciones_costo.png",
+        "sha256":  "9E39F8F0A9F7AA25A5CA21EC97456F0EE584A02FBDA6F22A4719E081820963CC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\reproduccion\\reproducir_malla.py",
+        "sha256":  "02C3B4F74DC277CCA51835B9C3FC6E3EF9DD70AA8AB81EE9E63C93CF9FAD5337"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\reproduccion\\reproducir.ps1",
+        "sha256":  "BB2F096DED5B09AB73274327A0F08DF9EEF563F44461E29CAF23A54A6F964415"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\reproduccion\\manifiesto_reproduccion.json",
+        "sha256":  "d08aaf1fc97e3efa7d4186094ec1293085084c2557a0bbcfc9178b375b19ff95"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\reproducir.ps1",
+        "sha256":  "BD0C190A754471A1472856DCDADFEC5C9C7CBE618D049FA4854929EFB9B32159"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\reproducir_refinamiento.ps1",
+        "sha256":  "B3FDB77D8E0267D72157CC8CD708C8A4138DA38BC2E8EA92C6B2278613C562F7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\manifiesto_ejecucion.toml",
+        "sha256":  "f6f7dac6944c52ac89a8ebba119bcba2cf656dd9a12f20a72f0890a5c2a1a1b3"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\configuracion_control.jl",
+        "sha256":  "67822876FDD5BB282108AA7B430203B76FE2B026D2870F4AA2C3A80057C9A7F5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\tr4_control_directo.jl",
+        "sha256":  "5065D9E1256FC1D3892969958D5091F551A065272E07D2BD7A9C54498424EE23"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\lanzador_experimento.jl",
+        "sha256":  "2D43D7DFE940A5338848F0216260207CBA2D1BF07DA7ABCBAB8CC0BE9BADFC79"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\refinar_e2.jl",
+        "sha256":  "35EA983579842DC1A40D70F242154CE44E23578ED3F544CAE769CCC1BAE2BDEA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\codigo\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\datos_control_f1_original.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\rutas_fuentes.json",
+        "sha256":  "CC43B030C3D006E0BA3A3FB112022B6ED3A0D0C71B431B27423EDFC529BD44AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\perfil.json",
+        "sha256":  "0F2B80AB4F3E74A102B7FD20B030BCE6EA4C814314036BAC188AAD404B9F145C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\perfil.toml",
+        "sha256":  "DF87EA6147B2942517732BF2B2CB65C20D0F96DD73A8BEF343279B204C5C701E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\rutas_fuentes.toml",
+        "sha256":  "EC475DECD344FD8F15A54E2F9492FC9161FB7DC2D1EFBDCB7D46EA82F21E5054"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\huellas_archivo.toml",
+        "sha256":  "06CD22C069AE7F8CC154BAAAED8D163AE713AE33AF845EF4370B7F1008E17AE2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\refinamiento.toml",
+        "sha256":  "7c4a4f050a5ac218ebbb11ea27ea42bfcbf5efbbef1f15d3d3032a97de818dd1"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Julia_ControlOptimo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Julia_ControlOptimo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Julia_ControlOptimo\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl",
+        "sha256":  "1D97E53D1B3D3DC280EA1659D82F4FDFEE9F9289AC3341C698B7945CD26CFB1D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl",
+        "sha256":  "DD4DE04CDF42D0611D6565C8568BFF5FE03278CF8CADFBBF734E42027A4B9FE7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\parameters\\demography.py",
+        "sha256":  "E96B76E3C60FC6AB87471792F53C62FD319438D562AC3E857C2F590758DB087E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\demography.py",
+        "sha256":  "39AC187A747B13F681EADF2658680DAA5EC625A1F788092A62900A792BF9B85E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\tr4\\equations.py",
+        "sha256":  "E6EEB48AB0482372A7BFF2B1C6173980C9DBA51AE7F9E08E23B343D4577CA0BC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json",
+        "sha256":  "11CE8080550D459AC4A9D775CFB86B3BCA446A165036611D2F9E872FFD415AB6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv",
+        "sha256":  "973391FED7441AD7F3EFB64A18BBA9774FB95E4BEA1E57A88E980007005A0353"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv",
+        "sha256":  "DD6647C9DCACF064387EF27EA33E1A1438143A7293C4EB586808E876200A3904"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv",
+        "sha256":  "84B6032FA88060F2CC168A2F663A4F5F61D06364AEFC38AD4267DFE419F0AAA4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv",
+        "sha256":  "2F5BB985D2F50F93B894E6C1EBEC63656A6F95B6E150F6D3790BA14342F0BF51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\inicializacion\\control_anual.csv",
+        "sha256":  "855179EDAEEC906F37334D43A485BEF89E0D47F7E742216BDF01490F853C1162"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\inicializacion\\validacion.toml",
+        "sha256":  "E64D191BBDB29BF3F274C7EB9601E542AE344366BA7A9095ECC121E6F0542108"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\entrada_runtime.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\manifiesto_pre_ejecucion.toml",
+        "sha256":  "8f99d7867f2f1d0da63fe3eef0ce5fa89c6de3c39965d6c6fdcbbe4b9d7eb3d8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\ipopt.log",
+        "sha256":  "E30E3FCFC941CB10A83DEBA32D1358D5F2FF8081CFC76B9E40A74B0F6990D011"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\validacion_criterio_original.toml",
+        "sha256":  "45E76E5545EA042FF8CC50E6F61225FA05578AEBE81104714A3F60A27D8C67AA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\control_anual.csv",
+        "sha256":  "6C42437835ACDBCB6FD31AC69D4FF4C03091E33D912E341F64BA5E762291EC68"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\trayectoria_controlada.csv",
+        "sha256":  "A1114E01E2C0EC666163A467DFE7A2D90ABD6F17ABF452161CE6F0F5C8802FDF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\nodos_metodo_directo.csv",
+        "sha256":  "CEAEF23ABA28B209544B55548E9165672941634624494A9514BE74EEB5CDE13E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\historico_original.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\contribuciones_costo.csv",
+        "sha256":  "D73F9EACC046ED7ADF7C93B8EDB0CE59612C0BDD1D633B2F71AA59333DB77B56"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\incidencias_acumuladas.csv",
+        "sha256":  "A0198D4BCD42DBA1FDC3CA8C9E1DEE5C8BF24A2A565F8E0D9A4B969FFD5A4437"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\configuracion.toml",
+        "sha256":  "490b83ffbaf43d810f0ecbded25547340275461c5701b647c37a9271f43059fe"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\validacion.toml",
+        "sha256":  "E8671CB4CB2110B19744A29B8A3DE2A90F6A69B3881609D6082DD1DFFFF3B950"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\datos_control_f1.toml",
+        "sha256":  "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\manifiesto_fuentes.toml",
+        "sha256":  "907a0ea466efc105718164858eee9928915bec6b5762f608c2416718edef40cf"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\nodos_malla.csv",
+        "sha256":  "3C6B202FE0A799DE5F3567933D4EDC24346B4CCDB004527F0EE7D2142F10DAE0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\errores_por_nodo.csv",
+        "sha256":  "2ADEA4E966E7016AAD46E83B67794358A23B35FE6BA9AAD644E983A1C9C9B23E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\diferencias_control.csv",
+        "sha256":  "4C3B5FEFEB63E63DF127382C7E527CEE091FF4B8FE3E93A191EE88BC00A08C3C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\variables_nlp_reducido.csv",
+        "sha256":  "BE33BF65D0984A316D69E3342E77A63BEC6D33AE8611AAC44F457A203A1E52BE"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\multiplicadores_restricciones.csv",
+        "sha256":  "B1CA8D7F17FCD8F05D4E2F05663D9F628A4E71DFDF07A05DCDE6EDC40D88A30B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\mapa_variables.csv",
+        "sha256":  "5AA58C6218EBA379F989D1304492910C1552F637C75DCBD61C10E62D1342976F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\figuras\\control_anual.png",
+        "sha256":  "62370C7FAB3609FDACBE4C383473CF722691264EB1599975BD93A7D3C81B7E71"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\figuras\\estados_epidemiologicos.png",
+        "sha256":  "BBA8AB9CE249C87BE8AEB225D9B49F673824461399EBC2005BFF882F6C5932A5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\figuras\\contribuciones_costo.png",
+        "sha256":  "9E39F8F0A9F7AA25A5CA21EC97456F0EE584A02FBDA6F22A4719E081820963CC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\reproduccion\\reproducir_malla.py",
+        "sha256":  "02C3B4F74DC277CCA51835B9C3FC6E3EF9DD70AA8AB81EE9E63C93CF9FAD5337"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\reproduccion\\reproducir.ps1",
+        "sha256":  "BB2F096DED5B09AB73274327A0F08DF9EEF563F44461E29CAF23A54A6F964415"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\reproduccion\\manifiesto_reproduccion.json",
+        "sha256":  "6bada862d65771bb7ed9fb50220a2a196724e9beb7603c2c11a528fdba5c4cc5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\reproducir.ps1",
+        "sha256":  "BD0C190A754471A1472856DCDADFEC5C9C7CBE618D049FA4854929EFB9B32159"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\configuracion_control.jl",
+        "sha256":  "67822876FDD5BB282108AA7B430203B76FE2B026D2870F4AA2C3A80057C9A7F5"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\tr4_control_directo.jl",
+        "sha256":  "5065D9E1256FC1D3892969958D5091F551A065272E07D2BD7A9C54498424EE23"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\lanzador_experimento.jl",
+        "sha256":  "2D43D7DFE940A5338848F0216260207CBA2D1BF07DA7ABCBAB8CC0BE9BADFC79"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\refinar_e2.jl",
+        "sha256":  "35EA983579842DC1A40D70F242154CE44E23578ED3F544CAE769CCC1BAE2BDEA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\codigo\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\datos_control_f1_original.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\rutas_fuentes.json",
+        "sha256":  "CC43B030C3D006E0BA3A3FB112022B6ED3A0D0C71B431B27423EDFC529BD44AC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\perfil.json",
+        "sha256":  "0F2B80AB4F3E74A102B7FD20B030BCE6EA4C814314036BAC188AAD404B9F145C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\perfil.toml",
+        "sha256":  "DF87EA6147B2942517732BF2B2CB65C20D0F96DD73A8BEF343279B204C5C701E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\rutas_fuentes.toml",
+        "sha256":  "EC475DECD344FD8F15A54E2F9492FC9161FB7DC2D1EFBDCB7D46EA82F21E5054"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\huellas_archivo.toml",
+        "sha256":  "06CD22C069AE7F8CC154BAAAED8D163AE713AE33AF845EF4370B7F1008E17AE2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\refinamiento.toml",
+        "sha256":  "7c4a4f050a5ac218ebbb11ea27ea42bfcbf5efbbef1f15d3d3032a97de818dd1"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\origen_reproduccion.toml",
+        "sha256":  "567ab92e1a95315517007f70fd6fa05b4bc55738b3a7c96bf0fdd790f92f46c0"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\inicializacion\\control_anual.csv",
+        "sha256":  "855179EDAEEC906F37334D43A485BEF89E0D47F7E742216BDF01490F853C1162"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\inicializacion\\validacion.toml",
+        "sha256":  "E64D191BBDB29BF3F274C7EB9601E542AE344366BA7A9095ECC121E6F0542108"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Julia_ControlOptimo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Julia_ControlOptimo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Julia_ControlOptimo\\Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl",
+        "sha256":  "1D97E53D1B3D3DC280EA1659D82F4FDFEE9F9289AC3341C698B7945CD26CFB1D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl",
+        "sha256":  "DD4DE04CDF42D0611D6565C8568BFF5FE03278CF8CADFBBF734E42027A4B9FE7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json",
+        "sha256":  "11CE8080550D459AC4A9D775CFB86B3BCA446A165036611D2F9E872FFD415AB6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv",
+        "sha256":  "1F3D4EBDFFEF86064E31EB04E55CA78DD43BDE8A97D200FF584E446AD037830D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv",
+        "sha256":  "973391FED7441AD7F3EFB64A18BBA9774FB95E4BEA1E57A88E980007005A0353"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv",
+        "sha256":  "DD6647C9DCACF064387EF27EA33E1A1438143A7293C4EB586808E876200A3904"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv",
+        "sha256":  "84B6032FA88060F2CC168A2F663A4F5F61D06364AEFC38AD4267DFE419F0AAA4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv",
+        "sha256":  "2F5BB985D2F50F93B894E6C1EBEC63656A6F95B6E150F6D3790BA14342F0BF51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\parameters\\demography.py",
+        "sha256":  "E96B76E3C60FC6AB87471792F53C62FD319438D562AC3E857C2F590758DB087E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\demography.py",
+        "sha256":  "39AC187A747B13F681EADF2658680DAA5EC625A1F788092A62900A792BF9B85E"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\tr4\\equations.py",
+        "sha256":  "E6EEB48AB0482372A7BFF2B1C6173980C9DBA51AE7F9E08E23B343D4577CA0BC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\reproduccion\\reproducir_malla.py",
+        "sha256":  "02C3B4F74DC277CCA51835B9C3FC6E3EF9DD70AA8AB81EE9E63C93CF9FAD5337"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\verificacion_entrada\\entrada_runtime.toml",
+        "sha256":  "c628703b67007c1160fcbd2eebef332294f7448141fd3b41f2b902e86429ff93"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z\\verificacion_entrada\\verificacion.toml",
+        "sha256":  "ad9ef78472513029da5bc431b833432519f9eb8e4997333457c5f931c2fada05"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\manifiesto_comparacion.toml",
+        "sha256":  "1af085920a99168dcc303d16fd45c8e8d20589b3602d1e324dc053f9e5edd122"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\manifiesto_figuras_agrupadas.toml",
+        "sha256":  "98587b6d30b8ac9bde99363dcc164ee2638d805384cd3b2c546de662f2d87bcc"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\resultados\\controles_comunes.csv",
+        "sha256":  "FEACEB9F3C756AB3385597C7D39DBDFC524D0584DB8BA7EED4B1FF6B109134BF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\resultados\\incidencias_comunes.csv",
+        "sha256":  "2E7A9B7FF6F5D7E413D3138526D94F972A7BD5DB766D316C1C2157D342F259B6"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\resultados\\costos_comunes.csv",
+        "sha256":  "DC6792E1163D177E1C6EFA9BA76B0F3711C2CA4B4F94966D0385D456D77648B2"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\resultados\\estados_inicio_2024.csv",
+        "sha256":  "06956075CA9C3A54836EEB1FC2E83259DA02D189A73DA8D95B56ACDA95D12FEA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\controles_comunes.png",
+        "sha256":  "2B3622F7A5A8345BCAEFE1B46BB503DA49475CDCA143E762F7E442E52FC413BB"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\estados_comunes.png",
+        "sha256":  "A48BE5057FC02E300ADEF0B67B90764ED1451A76164472E478636F5ED4E1C6D4"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\incidencias_comunes.png",
+        "sha256":  "0644F663573E0CE59DC9AFEDC10D69FD1464EC707FB50CA60C6BE57EEA60AB5A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\costos_comunes.png",
+        "sha256":  "6731D59C7D57AFB529884C9C4E3FA1DD13D342280A763BB0C38BA83466BE9EBF"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\incidencias_comunes_agrupadas.png",
+        "sha256":  "D596ACE9F1DEBF819AC2DA2C2BF505A797812233A894A622CD55E63243999E2D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras\\costos_comunes_agrupados.png",
+        "sha256":  "7A4E522E81869F76E8700B34889FE69DE48BB6C9C7FE7BFFEF548D4E08F4254C"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\refinar_e2.jl",
+        "sha256":  "35EA983579842DC1A40D70F242154CE44E23578ED3F544CAE769CCC1BAE2BDEA"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\preparar_refinamiento.py",
+        "sha256":  "77d187f222025fa75e022ab9ff66daec02f9011513af886834ff223e51aa0a31"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\proteccion_previa.json",
+        "sha256":  "63d869dd399dc8f64a7ae5d65f31ad351ad5f4c701043f21c5935b2cc000731a"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_malla.jl",
+        "sha256":  "CE2DEB007B7EECA79408BF8D2B672317DD0AB8D20529A561F7FD98C3AB24561B"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\reproducir_malla.py",
+        "sha256":  "02C3B4F74DC277CCA51835B9C3FC6E3EF9DD70AA8AB81EE9E63C93CF9FAD5337"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\consolidar_refinamientos.py",
+        "sha256":  "97D98FCE9AB4EDDA16669E8B560B48EC5961560B0CA1BE1B3AEDF40104B994AB"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\graficar_convergencia.jl",
+        "sha256":  "71B003E383816C915BDE0F5D6C1A3CDA3B63D50B6C5AA2FD114F89401F2F3888"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comprobar_reproduccion.jl",
+        "sha256":  "E77961196F69C768BC9BDD4C47A43383DCF13E07A974324AE169A6CA92B75447"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\manifiesto_diagnostico.toml",
+        "sha256":  "9cc2556b7ee78d928f094e4d8408ec4eaced234cbfa954382e19c7b5992089ee"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\resultados\\errores_politica_fija_malla_1.csv",
+        "sha256":  "63F91B6DE29E7C98BFAA8D6937561410F7ADB8F7EB7E9A4EDCA530F10803DD9F"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\resultados\\errores_politica_fija_malla_2.csv",
+        "sha256":  "67D07E0F1A9B155DDE15BF7B6D60BC44C85D931345A0181C07675149A1ABA453"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\resultados\\errores_politica_fija_malla_4.csv",
+        "sha256":  "E5CCE3F4D9B112A055F7C766F4B7B6C12466376610B9953D010F059C58DCDA94"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\resultados\\convergencia_politica_fija.csv",
+        "sha256":  "689B2BA1B26C6AA38D743BD5013D5D4618796F5E072D11E32550704E05E8E4F8"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\resultados\\errores_por_año.csv",
+        "sha256":  "4FC2694074801F56209CDB7F28B4E80E4CC15C7155C33CA222E67D0077F87BAC"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_20261127T230017593Z\\figuras\\errores_politica_fija.png",
+        "sha256":  "4E36E1BDAA39D416F3BC2F191E0CA75D7BD49FE23713D95274B4927E89742A7A"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\manifiesto_comparacion.json",
+        "sha256":  "eb6d5b4fa21ee608bcb0ba6e65fd8d0f3cd6285d33dfdda33e47b492cc0331b7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\manifiesto_figuras.toml",
+        "sha256":  "fbeafa2c087033a3cc9944a939b34fb76ac357afae4ed9f7bb169e9aae186f51"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\resultados\\resumen_mallas.csv",
+        "sha256":  "E6C957BA887948653BDCCB062A865F573DC1D2D86FB7906655136D6429379534"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\resultados\\diferencias_25_tasas.csv",
+        "sha256":  "0CEC8D1F56D1E611B2E75FB1538C78D4572C10A2633C36D58FF4BBFA164B0795"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\figuras\\convergencia_estados.png",
+        "sha256":  "D1E8BEC8F243CEBAF9EAB8F8B20968C3DD2AB6FC1B0954A2C790ED3F060F742D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\figuras\\convergencia_costo.png",
+        "sha256":  "7FBED3BC39DE46C3EC1E0D9B38C0384EF92414458AA8279841F05AD731926005"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\figuras\\diferencias_tasas.png",
+        "sha256":  "53C8CB304008E49F61ED5F17A04984286E0ED2AFC1BA49C5C056C61EC37E6355"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl",
+        "sha256":  "1D97E53D1B3D3DC280EA1659D82F4FDFEE9F9289AC3341C698B7945CD26CFB1D"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl",
+        "sha256":  "DD4DE04CDF42D0611D6565C8568BFF5FE03278CF8CADFBBF734E42027A4B9FE7"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    }
+]

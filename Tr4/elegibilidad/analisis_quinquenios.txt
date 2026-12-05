@@ -1,0 +1,70 @@
+Integración de las cuatro tablas quinquenales para J1, E3/E4.
+
+Procedencia y acceso
+Se ejecutan validar_estructura y validar_subtotales del módulo facilitado
+por la usuaria. Se exige además correspondencia de las ocho series
+comparables con demography.py. Las 700 celdas se exportan automáticamente
+a TOML; los 100 subtotales se conservan separados. Julia valida nuevamente
+estructura, claves únicas, enteros, no negatividad, sumas y hashes de las
+fuentes. No se transcribe ningún valor en los módulos Julia. Una segunda
+exportación debe ser binariamente idéntica. Las discrepancias se informan
+antes de bloquear la exportación; nunca se corrigen automáticamente.
+El módulo original no identifica la edición oficial de CONAPO; los hashes
+certifican correspondencia con los datos aportados, no una verificación de
+la transcripción frente a una publicación externa no suministrada.
+
+Inicialización
+Se reutiliza inicializar_completo. Para cada estado clínico X sin CC50,
+la masa en el quinquenio g es X*P_g/sum(P), repartida uniformemente entre
+sus cinco edades y los nodos interiores elegidos. La independencia clínica
+inicial es hipótesis, no observación. Los tamaños quinquenales son reales
+y diferentes. CC50 inicial se declara aparte y se descuenta del Cf que se
+distribuye entre 15 y 49. El agregado original se conserva exactamente,
+salvo redondeo numérico. Las edades elegibles siguen siendo configurables.
+Inicializar de esta forma en 2024 no reconstruye el histórico de edades de
+E3. Esa reconstrucción y el reparto histórico de vacunas siguen pendientes.
+
+Mortalidad y CC
+m_g=D_g/P_g es una tasa bruta por edad. Su media con pesos P_g/sum(P)
+reproduce la tasa bruta agregada de demography.py. No identifica por sí
+sola mortalidad de mujeres sin CC. No hay defunciones por CC desglosadas
+por edad ni población clínica por edad en estas cuatro tablas.
+Se presentan dos hipótesis candidatas, sin aplicar ninguna al modelo:
+A) mu_g=m_g-mC_F1, descontando la misma tasa poblacional de CC por edad.
+B) mu_g=m_g*(m_f-mC_F1)/m_f, conservando proporcionalmente el patrón etario.
+Ambas tienen media original m_f-mC con pesos poblacionales, pero no son
+equivalentes ni quedan identificadas por las nuevas tablas. J_d y el
+tratamiento CC50 permanecen originales. No se cambia la mortalidad masculina.
+
+Balance general
+B_g=S_g+V_g+I_g+L_g+H_g; B=sum(B_g)=Nf-Cf, incluyendo CC50 en Cf.
+Con Asf original, Of original y mu_original=m_f-mC_F1:
+ dNf/dt = Of*B-F50 + mu_original*B-sum(mu_g*B_g).
+El balance anterior Of*B-F50 solo basta cuando se conserva mortalidad
+uniforme original o cuando el último término se anula efectivamente.
+Promediar mu_g con P_g no garantiza hacerlo con B_g(t): cambian las
+distribuciones por mortalidad, envejecimiento y progresión a CC.
+Inicialmente, con independencia y uniformidad intragrupo, la frontera
+continua a los 50 coincide con P_45_49/(5*P_total)*B=Of*B. No se puede
+imponer esta igualdad para todos los tiempos mediante una reinicialización.
+Las cohortes discretas representan esa frontera como salidas puntuales;
+debe evaluarse convergencia, no exigir igualdad instantánea a los impulsos.
+
+Alternativas antes de aprobar una formulación definitiva
+1. Mantener Asf y aceptar el balance variable explícito por edad.
+2. Mantener Nf constante y usar entradas compensatorias
+   sum(mu_g*B_g)+J_d*Cf+F50: cambia la definición de Asf y requiere aprobación.
+3. Mantener el cierre agregado original, reconociendo que Of*X no es una
+   frontera etaria exacta. Las tablas nuevas no justifican tal equivalencia.
+4. Incorporar otros flujos demográficos sustentados por datos, por ejemplo
+   migración, solo después de identificarlos y aprobar su interpretación.
+Los datos quinquenales y las defunciones no determinan esos flujos ni una
+solución única compatible con todos los requisitos simultáneamente.
+No se altera Asf ni se introduce ninguna compensación, recorte o normalización.
+
+Diagnósticos
+Se prueban poblaciones reales de 2016 y parámetros F1 congelados al inicio,
+con kf fijo igual a un cuarto del límite original, mortalidad uniforme
+original y CC50 inicial cero como hipótesis. Es un diagnóstico de un año,
+no una solución E4 ni una nueva calibración. Las tasas por edad candidatas
+se estudian algebraicamente y no se adoptan en esta simulación.

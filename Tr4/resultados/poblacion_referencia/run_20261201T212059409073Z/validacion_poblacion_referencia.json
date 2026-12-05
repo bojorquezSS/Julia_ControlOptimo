@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "preexisting_files_checked": 970,
+  "all_preexisting_files_unchanged": true,
+  "new_figure_or_experiment_files": [],
+  "population_source_verified": true,
+  "decimal_precision": 60,
+  "numerical_integration_performed": false,
+  "optimization_performed": false,
+  "male_scaling_status": "Pendiente N_ref_m independiente; N_ref_f nunca se utiliza para hombres",
+  "f1_observation_denominator_difference_documented": true
+}

@@ -1,0 +1,17 @@
+backend = "manual"
+bound_relax_factor = 0.0
+independent_controls = 25
+initial_controls = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+max_iter = 1000
+reference_cost_E2 = 10.897610173031676
+subintervals_per_year = 1
+tol = 1.0e-10
+
+[derivatives]
+full_variables = 934
+gradient_directional_error = 0.0
+hessian_directional_error = 1.4399560103323106e-20
+independent_controls = 25
+jacobian_directional_error = 1.1102230246251565e-16
+reduced_variables = 934
+tests_passed = 6

@@ -1,0 +1,123 @@
+B2 = 6.0
+NLPModelsIpopt_version = "0.11.4"
+OptimalControl_version = "1.1.6"
+accepted = true
+discretization = "Gauss-Legendre 3; one constant control per annual interval"
+figure_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\epidemiological_states.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\epidemiological_states.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\optimal_control_and_vaccination_rate.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\optimal_control_and_vaccination_rate.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\cost_contributions.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\cost_contributions.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\policy_comparison.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\policy_comparison.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\cumulative_vaccinations.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T170145231Z\\cumulative_vaccinations.pdf"]
+global_optimality_claimed = false
+initial_controls = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+initial_state = [0.4660384495641281, 0.5291278965731175, 0.000666221429801198, 0.003224940062179109, 0.0001770202521675523, 0.0007654721186061622, 0.9593820458494631, 0.04061795415053822]
+julia_version = "1.13.4"
+optimal_controls = [0.05288324521798109, 0.04126157096586755, 0.03217915007156248, 0.02506535569894357, 0.01949303663403819, 0.015131098159194886, 0.011708925217059641, 0.009006483878722136, 0.006859961551736546, 0.005150286055382318, 0.0037806246773033755, 0.002680852787900364, 0.0018053023569698599, 0.0011184914900875136, 0.0005987814751922919, 0.0002390321036674866, 4.1012597150287964e-5]
+reference_threshold = 6.118284656
+terminal_state_free = true
+
+[checks]
+NLP_control_bound_definition = true
+NLP_feasible = true
+automatic_derivatives = true
+continuous_projected_gradient = true
+control_bounds = true
+cost_state_reintegration = true
+independent_policy_validation = true
+ipopt_converged = true
+no_worse_than_known_feasible_reference = true
+node_reintegration = true
+nodes_nonnegative = true
+optimizer_reproducibility = true
+repeated_ipopt_converged = true
+seventeen_annual_controls = true
+stages_nonnegative = true
+stages_populations = true
+terminal_cost_quadrature = true
+terminal_cost_state = true
+
+[derivatives]
+accepted = true
+gradient_error = 0.0
+hessian_error = 2.0679515313825692e-25
+jacobian_error = 1.734723475976807e-18
+
+[independent_policy_checks]
+accumulated_counters = true
+annual_continuity = true
+annual_controls = true
+annual_counters = true
+cost_sum = true
+counter_monotone = true
+differentiated_demography = true
+exact_penalty = true
+flow_definitions = true
+flows_nonnegative = true
+independent_cost = true
+independent_integration = true
+initial_F1_2024 = true
+initial_counters_zero = true
+populations_conserved = true
+quadrature_convergence = true
+quadrature_on_primary = true
+reproducibility = true
+single_population_weight = true
+state_integral_balances = true
+states_nonnegative = true
+vaccinated_integral_balance = true
+zero_new_vaccinations_when_u_minus1 = true
+
+[independent_policy_metrics]
+annual_balance_error = 1.0620844481668001e-14
+annual_counter_quadrature_error = 5.6621374255882984e-14
+continuity_error = 0.0
+cost_components_error = 1.6028844918025698e-15
+cost_independent_error = 2.842170943040401e-14
+counter_monotonicity_violation = 0.0
+counter_quadrature_error = 2.842170943040401e-14
+flow_formula_error = 2.0816681711721685e-17
+independent_state_error = 4.603956105242446e-14
+minimum_flow = 5.120989700448208e-5
+minimum_state = 5.374073594952373e-5
+penalty_exact_error = 7.979727989493313e-17
+population_derivative_error = 2.7755575615628914e-17
+population_f_error = 5.551115123125783e-16
+population_m_error = 1.3322676295501878e-15
+quadrature_refinement_error = 4.163336342344337e-16
+reproducibility_error = 0.0
+same_trajectory_quadrature_error = 2.1316282072803006e-14
+vaccinated_balance_error = 8.014422459012849e-16
+vaccination_direction_error = 1.3877787807814457e-17
+
+[metrics]
+collocation_objective = 6.09634181604697
+constraint_violation = 8.881784197001252e-16
+cost_acceptance_tolerance = 1.0e-7
+independent_cost = 6.096341814132072
+minimum_collocation_state = 5.374073566485781e-5
+minimum_stage_state = 5.4303466687173605e-5
+node_acceptance_tolerance = 1.0e-7
+node_cost_error = 8.563811992878811e-8
+node_state_error = 7.778316706008592e-9
+optimizer_dual_feasibility = 3.5429135753634045e-13
+optimizer_iterations = 9
+optimizer_primal_feasibility = 8.881784197001252e-16
+optimizer_repeat_control_error = 0.0
+optimizer_repeat_objective_error = 0.0
+optimizer_status = "first_order"
+projected_continuous_gradient = 2.389644038203187e-8
+reference_cost = 6.118284656386324
+reintegrated_cost = 6.096341814132043
+stage_population_f_error = 6.661338147750939e-16
+stage_population_m_error = 1.3322676295501878e-15
+terminal_quadrature_error = 1.914898462018755e-9
+variable_bound_violation = 0.0
+
+[preservation]
+J2_E2_empty = true
+accepted = true
+added_outside_authorized_paths = []
+changed_or_missing = []
+checked_files = 681
+
+[providers]
+accepted = true
+archived_provider_max_error = 0.0
+demography_interpolation_max_error = 3.469446951953614e-18
+initial_state_matches_archive = true

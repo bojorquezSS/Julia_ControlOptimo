@@ -1,0 +1,22 @@
+moves_performed = 0
+optimizations_performed = 0
+preservation_snapshot = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa1_elegibilidad_J1_20261202T004951057Z\\huellas_previas.toml"
+preservation_snapshot_sha256 = "6e9bc39ad945a0bdb65f89c834704b9f4541d6081cf618ad66812d400764ae8b"
+route_plan_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa1_elegibilidad_J1_20261202T004951057Z\\plan_rutas_j1.toml"
+scientific_family = "J1"
+scientific_files_modified = []
+stage = 1
+validation_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa1_elegibilidad_J1_20261202T004951057Z\\validacion_etapa1.toml"
+
+[new_code_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\acoplamiento_candidato.jl" = "0bb96e3c3e988ae19da1d959cfadb67576de03f0e40ebb60ea0324b63c6e9043"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\cohortes.jl" = "d2af4194eb537aebced94c31d07fe8bd8cc1d2638229edfc135b3138a9684ce1"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\formulacion_etapa1.txt" = "a63bb32ac77f27105adb5b32cc6e3084d8ecd17e3a8e4ee53be6335feb3f6e5a"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\plan_rutas_j1.jl" = "be799d94f5769b0440696cf6f9736114794baac434c7894bc0ff653b47e950d3"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\elegibilidad\\aisladas.jl" = "1f7418bc52a2cb8c294be02179264bb12f82e6c3f8bc8a43d95e728ed4a9719e"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\elegibilidad\\integracion.jl" = "06dcc74ad48423d6f50ef3f1145c1b78c640cf72a479aa8be46ea7940a2def38"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\elegibilidad\\runtests.jl" = "799d78f96a73ff6a1bd4074d158a33f9a25a57b971d3853f302dd7b15d239637"
+
+[output_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa1_elegibilidad_J1_20261202T004951057Z\\plan_rutas_j1.toml" = "fd144ceea4052e9bf3960ec28bb95b5c4f39c88b74298b40f1647b181c6d264d"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa1_elegibilidad_J1_20261202T004951057Z\\validacion_etapa1.toml" = "83cc99818bfb781d0a7c3818d367d717429da69ad4c2553c90ffc03cfda78ab3"

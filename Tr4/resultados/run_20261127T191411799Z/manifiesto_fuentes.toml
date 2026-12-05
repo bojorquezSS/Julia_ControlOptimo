@@ -1,0 +1,10 @@
+CTDirect_version = "0.17.4"
+code_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\f0_f1.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\tr4_control_directo.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\validar_solucion_control.jl"]
+code_sha256 = ["47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99", "f0953f027f4503bdee6f897edf14d3941cfdbd546df1ffba65ed9f9a9d210753", "52302f85c894e810c566073ff818a3ff91987140bd623efe8f52c29f4d9ffe54", "6e28f081144d0051554e12481c0dba4469a58e0d9e4d5b6452af20af2366bd55", "291354cefc470ff22ecf1553e1aa2d13cb95787b7a4f97d577a0baead02974bf"]
+independent_atol = 1.0e-13
+independent_integrator = "Vern9(lazy=false)"
+independent_rtol = 1.0e-11
+initial_control_fraction = 0.25
+input_snapshot_sha256 = "2ab6855a9a6b6ab192dc9c28990c469067838a87dbeb91262f235841c81238cc"
+original_sources_unchanged = true
+simpson_subintervals_per_year = 200

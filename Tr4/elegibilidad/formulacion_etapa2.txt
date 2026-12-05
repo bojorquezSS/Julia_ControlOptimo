@@ -1,0 +1,68 @@
+Etapa 2: seguimiento completo femenino por edades, familia J1.
+
+Dominio y elegibilidad
+Se sigue Y(a,t)=(S,V,I,L,H,C) para 15<=a<50. Las cohortes reutilizan la
+fecha ingreso15 de la etapa 1; su edad es 15+t-ingreso15. La selección
+edades_elegibles es configurable dentro de 15:49, incluidas combinaciones
+disjuntas. E3/E4 reservan únicamente 15:19. Ef suma S de las edades
+seleccionadas. Cumplir 20 no elimina S: cambia solo su elegibilidad.
+Los cumpleaños, los cambios anuales de control y la frontera 50 son eventos.
+
+Reacciones y CC50
+Se reutiliza matriz_reacciones de la etapa 1, con fuerza de infección común,
+vacunación kf solo en edades seleccionadas y mortalidad mu=mf-mC para los
+cinco estados sin CC. Las recuperaciones y regresiones conservan la edad.
+Al cumplir 50, S,V,I,L,H salen; C pasa a CC50. CC50 sigue sometida a J_d,
+sin Of. Cf agregado es la suma de C por edades más CC50. Nf cuenta cada
+mujer una sola vez. Los hombres conservan literalmente las derivadas F0.
+
+Clausura y decisión científica pendiente
+Asf conserva exactamente J_df*(Nf-Cf)+J_d*Cf. No se añade otra entrada.
+Para mu=mf-mC y un egreso etario F50 de los cinco estados sin CC:
+  dNf/dt = Of*(Nf-Cf)-F50.
+No es cero en general. La simulación diagnóstica registra el primer término
+integrado y los egresos reales. Su diferencia debe coincidir con Nf-Nf0.
+No aplica recortes ni renormalizaciones. El error de esa identidad es
+numérico; el defecto Nf-Nf0 es una discrepancia científica, no una tolerancia
+que deba relajarse. Con cohortes discretas, F50 es una medida de salidas en
+cumpleaños; al refinar se aproxima la frontera continua.
+Opciones antes de una formulación definitiva:
+1. Mantener Asf y estudiar la población variable explícita por edad.
+2. Usar entradas compensatorias basadas en F50 real: mu*(Nf-Cf)+J_d*Cf+F50.
+   Conserva población, pero modifica la definición aprobada de Asf.
+3. Mantener el cierre agregado y sustituir el envejecimiento real por el
+   egreso Of*X: conserva el agregado, pero no la salida literal por edad.
+Ninguna opción se adopta como E3/E4 definitiva ni se habilita para optimizar.
+
+Inicialización
+La independencia inicial entre estado clínico y edad es una hipótesis
+explícita permitida, no una observación. Se exigen siete tamaños
+quinquenales distintos; dentro de cada uno la distribución inicial es
+uniforme. La fuente demography.py utilizada por F1 contiene 15-19, 45-49 y
+el total 15-49, pero no los cinco grupos intermedios. La búsqueda en los
+scripts MATLAB no proporcionó esas cinco series. No se estima su reparto
+ni se usa un séptimo por grupo. Las pruebas completas utilizan tamaños
+sintéticos desiguales y no se presentan como simulaciones mexicanas E3/E4.
+CC50 inicial debe declararse explícitamente: los datos agregados no separan
+su edad. E3 sigue requiriendo reconstruir el reparto histórico por edad.
+
+Método numérico candidato
+Se integran reacciones con Vern9 y rtol=1e-11, atol=1e-13. Los nacimientos
+Asf del intervalo se acumulan en una cohorte receptora con fecha del inicio
+del intervalo: su error de fecha es <=paso y se estudia al refinar. No se
+pretende que esa fecha aproximada sea un cumpleaños observado. Las cohortes
+iniciales usan nodos interiores por año de edad. No hay reinicios anuales ni
+un término automático Ef/5. Las simulaciones de pruebas usan parámetros
+declarados constantes y políticas fijas; no son soluciones aceptadas E3/E4.
+
+Cobertura y control
+c_max es adimensional y puede ser 1. kf_max es una tasa finita independiente,
+o permanece sin determinar. La configuración c_max=1 no asigna kf_max=1.
+Para c<1, k=-log(1-c)/T_v; c=1 no tiene tasa continua finita y se rechaza
+como argumento de conversión. E3/E4 conservan sin cambios el optimizador
+original y J1. Una simulación de diagnóstico exige un kf_max finito explícito.
+Propuestas para una decisión futura: especificar una tasa física máxima,
+o usar c=1-epsilon con epsilon explícito. Por ejemplo epsilon=.01 y T_v=1
+dan 4.605170186/año; 70% da 1.203972804/año. No se selecciona ninguna.
+Una tasa límite no equivale a una restricción sobre integral anual kf*Ef.
+No se añade una restricción de vacunaciones acumuladas anuales.

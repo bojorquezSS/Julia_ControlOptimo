@@ -1,0 +1,18 @@
+accepted_stage1 = true
+age_transport = "Exact birthdays for supplied cohort nodes; midpoint discretization of continuous entry; explicit resolution"
+all_preexisting_files_unchanged = true
+cohort_mechanism_tested = true
+decision_pending = "Allocation of Of-related aggregate exits without attributing them to young mortality"
+demographic_counterexample_detected = true
+e3_e4_ready_to_optimize = false
+figures_generated = false
+global_age_demography_closed = false
+initial_clinical_age_distribution = "Not inferred; must be supplied or approved separately"
+integration = "Vern9(lazy=false); original rtol=1e-11 atol=1e-13; synthetic intervals only"
+julia_version = "1.13.4"
+local_epidemiological_integration_tested = true
+optimizer_used = false
+preexisting_files_verified = 592
+relative_control_implemented = false
+scientific_family = "J1"
+test_summary = "Test.TestCounts(true, 0, 0, 0, 0, 863, 0, 0, 0, \"44.4s\")"

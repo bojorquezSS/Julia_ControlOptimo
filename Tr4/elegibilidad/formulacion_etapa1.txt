@@ -1,0 +1,112 @@
+Tr4, E3/E4, etapa 1. Familia científica J1. Prototipo y decisiones pendientes.
+
+Estado de la etapa
+Se implementan mecanismos aislados y un acoplamiento local de diagnóstico.
+No se registran E3/E4 en el selector de experimentos ni se construyen NLP.
+No se implementa J2 ni un control relativo. Ninguna alternativa demográfica
+queda incorporada como formulación definitiva.
+
+Formulación continua candidata
+Sea Y(a,t)=(S,V,I,L,H,C) la densidad de etiquetas femeninas por edad,
+15<=a<20. Se propone estudiar:
+  parcial_t Y + parcial_a Y = M(t,kf,mu) Y,
+  Y(15,t)=(Asf(t),0,0,0,0,0).
+Aquí mu=m_f-m_C es la hipótesis de mortalidad proporcional, no J_df.
+La salida Y(20,t) se reclasifica en los estados no elegibles del mismo
+compartimento. No se resta del total femenino ni de Sf por cumplir 20.
+E_f=integral_15^20 S(a,t) da q_vac=kf*E_f. Las ocho ecuaciones originales
+reciben -q_vac en Sf y +q_vac en Vf; los otros términos se conservan.
+Las etiquetas no se suman otra vez a Nf. Las recuperaciones usan gamma_f*I
+de la misma cohorte; la infección residual usa (1-eV)*lambda_f*V. Las
+regresiones L->I y H->L y la progresión H->C conservan también la edad.
+
+Asf
+Se mantiene Asf=J_df*(Nf-Cf)+J_d*Cf. Se adopta como hipótesis que sus
+entradas son susceptibles de 15 años; su definición sigue siendo un
+reemplazo que equilibra los egresos, no el ingreso CONAPO P15_19/5.
+La entrada aparece una vez en Sf y como etiqueta de esas mismas mujeres.
+
+Conflicto demográfico que impide un cierre definitivo automático
+El agregado aplica J_df=Of+(m_f-m_C) a cada estado sin CC. Las etiquetas
+jóvenes con mortalidad mu no reciben Of, porque no cumplen 50 años.
+En un estado con Sf=E_f=0.1, Vf=0.9, Of=0.02, mu=0.001 y sin infección
+ni vacunación, Asf=0.021. El agregado da Sf'=0.0189; la etiqueta da
+E_f'=0.0209 antes de un cumpleaños. Por tanto (Sf-E_f)'=-0.002.
+Se conserva Nf, pero se viola el subconjunto: conservar Nf no basta.
+El estado es un contraejemplo de frontera admisible durante la evolución,
+no una condición inicial propuesta para E4.
+
+Alternativas que requieren decisión científica
+A) Mantener J_df también en todas las etiquetas jóvenes. Conserva las
+   desigualdades de subconjuntos, pero Of se convierte en pérdida agregada
+   artificial de jóvenes; no puede llamarse mortalidad ni envejecimiento
+   real a los 50. No es la hipótesis de mortalidad proporcional solicitada.
+B) Asignar el egreso Of*X de cada estado exclusivamente a su parte mayor.
+   La tasa sería Of*X/(X-X_joven) cuando esa parte es positiva. Es singular
+   si X-X_joven=0 y Of*X>0; requiere otra regla o un dominio admisible
+   demostrado. No se selecciona una regularización ni un recorte silencioso.
+C) Construir demografía por edades para las mujeres mayores y balancear
+   sus entradas/salidas. Puede requerir revisar el cierre Asf y la relación
+   con las marginales CONAPO; excede las decisiones de esta etapa.
+El código conserva explícitamente este conflicto y la prueba verifica que
+se detecta. Un intervalo sintético exitoso no certifica el cierre global.
+El acoplamiento acepta una frontera de edad de seis flujos. En las pruebas
+locales uniformes, esa frontera B satisface B'=M*B y B(t0)=Y(t0)/5 durante
+menos de un año; ninguna entrada nueva alcanza 20 años en ese intervalo.
+Esto se deduce del transporte por características, no de imponer Ef/5.
+No se vuelve a fijar B=Y/5 al evolucionar; las entradas nuevas rompen esa
+igualdad. Para horizontes largos se necesitan las cohortes y sus historias.
+
+Transporte de cohortes y tiempo continuo
+Se conserva la fecha de ingreso a los 15; el cumpleaños 20 ocurre cinco
+años después, aunque sea fracción de año calendario. No hay reinicio anual
+de elegibilidad. Las tasas kf seguirán siendo constantes por año calendario,
+con cambios de control independientes de los cumpleaños.
+El banco inicial se representa mediante nodos interiores dentro de cada
+edad. La resolución se exige como argumento; no se fija una malla definitiva.
+El ingreso continuo se aproxima con punto medio: masa Asf(t_i)*h y fecha
+t_i. El error de fecha representativa es <=h/2 y desaparece al refinar;
+con reacciones constantes, cada nodo se propaga mediante exp(M*dt).
+Este es un mecanismo de prueba, no el integrador definitivo de E3/E4.
+Con tasas y fuerzas variables habrá que integrarlo respetando los eventos
+de edad y las fronteras anuales, y estudiar convergencia de los nacimientos.
+La salida Ef/5 representa una permanencia exponencial; deja exp(-1) de una
+cohorte después de cinco años. El banco no deja remanente tras su cumpleaños.
+Un desplazamiento de todas las edades cada 1 de enero adelanta o retrasa los
+cumpleaños fraccionarios. Por eso se separan calendario de control y edad.
+
+Inicialización y datos
+Se suministran los seis totales clínicos de 15-19, no solo Ef. La uniformidad
+inicial dentro del quinquenio reparte esos totales entre las cinco edades.
+No se supone que 15-19 sea un séptimo de 15-49 ni que los otros quinquenios
+tengan igual tamaño. CONAPO da w_2016=5666681/33866746 y
+w_2024=5564987/35720978. Suponer que cada estado clínico tiene fracción w
+es una hipótesis adicional, usada solo en las pruebas sintéticas locales.
+E4 requiere aprobar o suministrar esa distribución inicial de 2016.
+E3 requiere una reconstrucción histórica por edades. No puede asignarse
+toda la vacunación histórica de J1 a 15-19: el balance 2016-2017 ya excede
+su disponibilidad máxima. Debe especificarse el reparto histórico por edad
+sin cambiar las trayectorias agregadas, o definir otra reconstrucción.
+
+Objetivo y límites
+Se reutilizará exactamente J1, con pesos A_If=A_Im=10, A_L=A_H=3,
+A_C=1 y B=6. El costo vacunal sigue siendo (B/2)*(kf/kf_max)^2.
+No se cambia a una penalización de kf*Ef, ni se recalibra el costo.
+Los límites actuales son kf_max(y)=-log(1-w_y*0.99)/T_v, T_v=1 año.
+Al aplicar kf a Ef, mantenerlos limita la probabilidad anual en una cohorte
+cerrada elegible a w_y*0.99, no a 99%. El flujo máximo disminuye respecto
+a J1 con Sf por un factor Ef/Sf. Los límites no se modifican aquí.
+
+Rutas
+El plan describe experimentos/J1/E1..E4 y figuras/J1/E1..E4; J2 solo queda
+reservado en el plan. No se mueve ni copia ningún histórico. Los manifiestos
+contienen rutas absolutas: su futura lectura requiere un mapa externo antes
+de mover, sin reescribir los manifiestos congelados ni cambiar sus hashes.
+
+Orden de preparación siguiente
+1. Resolver el cierre demográfico y las distribuciones clínicas por edad.
+2. Validar E4 con políticas fijas, transporte refinado y todo el horizonte.
+3. Reconstruir las etiquetas históricas necesarias para E3 sin reinicios.
+4. Preparar la transcripción de J1 con controles anuales y eventos de edad.
+5. Verificar el plan de rutas y la reproducción antes de efectuar movimientos.
+No optimizar E3/E4 hasta completar esas decisiones y comprobaciones.

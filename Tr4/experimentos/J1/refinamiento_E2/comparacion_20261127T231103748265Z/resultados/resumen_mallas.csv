@@ -1,0 +1,4 @@
+subintervals_per_year,integration_intervals,independent_controls,ipopt_status,iterations,mayer_terminal,independent_quadrature,maximum_state_error,calendar_year,state,female_population_error_replay,male_population_error_replay,minimum_state_replay,minimum_state_direct,coverage_violation,maximum_control_change_previous,accepted
+1,25,25,first_order,18,21.732847708877085,21.732843057441123,2.139336436224326e-06,2017.0,Sm,5.551115123125783e-16,4.440892098500626e-16,0.0,-7.032544932503097e-54,0.0,0.0,False
+2,50,25,first_order,22,21.7328431103524,21.73284305743842,4.4810627604363606e-08,2016.5,Im,4.440892098500626e-16,6.661338147750939e-16,0.0,-1.1500654684640525e-45,0.0,7.931673215444413e-08,True
+4,100,25,first_order,22,21.73284305817066,21.73284305743828,6.755503934030571e-10,2016.5,Sm,6.661338147750939e-16,4.440892098500626e-16,0.0,-6.332759790130635e-45,0.0,1.6651516205657985e-09,True

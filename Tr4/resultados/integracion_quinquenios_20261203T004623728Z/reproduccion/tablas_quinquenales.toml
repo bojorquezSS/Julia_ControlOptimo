@@ -1,0 +1,2361 @@
+schema_version = 1
+anios = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040]
+quinquenios = ["15-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49"]
+mC_F1 = 3.8224568549774696e-05
+unidades_poblacion = "personas"
+unidades_defunciones = "defunciones por año"
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5666681
+defunciones = 3301
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5595305
+defunciones = 4519
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5270719
+defunciones = 5069
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 4839056
+defunciones = 5455
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4471878
+defunciones = 6319
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4265596
+defunciones = 8250
+[[filas]]
+anio = 2016
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 3757511
+defunciones = 10657
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5670370
+defunciones = 3387
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5577115
+defunciones = 4571
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5334712
+defunciones = 5303
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 4902679
+defunciones = 5799
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4505826
+defunciones = 6644
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4308448
+defunciones = 8522
+[[filas]]
+anio = 2017
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 3854661
+defunciones = 10919
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5665627
+defunciones = 3292
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5561170
+defunciones = 4606
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5394519
+defunciones = 5546
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 4965833
+defunciones = 6106
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4555120
+defunciones = 6921
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4336383
+defunciones = 8719
+[[filas]]
+anio = 2018
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 3951283
+defunciones = 11224
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5647119
+defunciones = 3326
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5556576
+defunciones = 4743
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5442117
+defunciones = 5758
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5028763
+defunciones = 6300
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4616369
+defunciones = 7079
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4355421
+defunciones = 8801
+[[filas]]
+anio = 2019
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4042905
+defunciones = 11531
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5618427
+defunciones = 3302
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5563996
+defunciones = 5311
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5469917
+defunciones = 7429
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5093463
+defunciones = 8950
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4683563
+defunciones = 10222
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4371237
+defunciones = 13081
+[[filas]]
+anio = 2020
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4120099
+defunciones = 19180
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5589928
+defunciones = 3202
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5576853
+defunciones = 5276
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5475466
+defunciones = 7744
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5162202
+defunciones = 9763
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4750981
+defunciones = 11840
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4391928
+defunciones = 14104
+[[filas]]
+anio = 2021
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4176773
+defunciones = 20798
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5571193
+defunciones = 2957
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5586722
+defunciones = 4370
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5467669
+defunciones = 5356
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5233563
+defunciones = 6140
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4819107
+defunciones = 6913
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4428573
+defunciones = 8309
+[[filas]]
+anio = 2022
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4219707
+defunciones = 11167
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5564568
+defunciones = 2897
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5585055
+defunciones = 4279
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5459302
+defunciones = 5239
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5299979
+defunciones = 6088
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4887520
+defunciones = 6876
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4481896
+defunciones = 8266
+[[filas]]
+anio = 2023
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4252152
+defunciones = 11057
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5564987
+defunciones = 2831
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5567936
+defunciones = 4163
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5459620
+defunciones = 5120
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5352822
+defunciones = 5994
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 4954478
+defunciones = 6807
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4546015
+defunciones = 8210
+[[filas]]
+anio = 2024
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4275120
+defunciones = 10888
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5563771
+defunciones = 2774
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5540050
+defunciones = 4054
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5470611
+defunciones = 5023
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5385792
+defunciones = 5890
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5023257
+defunciones = 6758
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4616724
+defunciones = 8175
+[[filas]]
+anio = 2025
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4296374
+defunciones = 10742
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5552393
+defunciones = 2705
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5511932
+defunciones = 3945
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5486090
+defunciones = 4921
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5396425
+defunciones = 5753
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5096370
+defunciones = 6700
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4689057
+defunciones = 8121
+[[filas]]
+anio = 2026
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4324084
+defunciones = 10604
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5525315
+defunciones = 2635
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5492831
+defunciones = 3856
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5497011
+defunciones = 4824
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5391419
+defunciones = 5616
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5169607
+defunciones = 6646
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4759595
+defunciones = 8072
+[[filas]]
+anio = 2027
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4364120
+defunciones = 10511
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5483373
+defunciones = 2559
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5485488
+defunciones = 3773
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5495399
+defunciones = 4710
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5383558
+defunciones = 5481
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5235410
+defunciones = 6572
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4827383
+defunciones = 8007
+[[filas]]
+anio = 2028
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4417170
+defunciones = 10436
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5431776
+defunciones = 2484
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5485329
+defunciones = 3700
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5478246
+defunciones = 4592
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5383713
+defunciones = 5364
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5287422
+defunciones = 6484
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4893477
+defunciones = 7948
+[[filas]]
+anio = 2029
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4480686
+defunciones = 10389
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5374631
+defunciones = 2406
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5483941
+defunciones = 3625
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5450482
+defunciones = 4469
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5394218
+defunciones = 5258
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5319718
+defunciones = 6366
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 4961344
+defunciones = 7885
+[[filas]]
+anio = 2030
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4550676
+defunciones = 10347
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5312014
+defunciones = 2331
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5472950
+defunciones = 3547
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5422686
+defunciones = 4356
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5409248
+defunciones = 5159
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5330078
+defunciones = 6229
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5033617
+defunciones = 7834
+[[filas]]
+anio = 2031
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4622365
+defunciones = 10306
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5246424
+defunciones = 2259
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5446824
+defunciones = 3460
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5404045
+defunciones = 4258
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5420025
+defunciones = 5054
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5325222
+defunciones = 6080
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5106216
+defunciones = 7775
+[[filas]]
+anio = 2032
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4692434
+defunciones = 10253
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5186298
+defunciones = 2192
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5406277
+defunciones = 3368
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5397243
+defunciones = 4171
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5418718
+defunciones = 4939
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5317800
+defunciones = 5940
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5171697
+defunciones = 7705
+[[filas]]
+anio = 2033
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4759970
+defunciones = 10197
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5133152
+defunciones = 2129
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5356306
+defunciones = 3274
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5397694
+defunciones = 4088
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5402299
+defunciones = 4812
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5318515
+defunciones = 5815
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5223755
+defunciones = 7610
+[[filas]]
+anio = 2034
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4825998
+defunciones = 10133
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5085738
+defunciones = 2070
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5300830
+defunciones = 3181
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5397017
+defunciones = 4006
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5375532
+defunciones = 4683
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5329602
+defunciones = 5704
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5256483
+defunciones = 7484
+[[filas]]
+anio = 2035
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4893901
+defunciones = 10077
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5049834
+defunciones = 2020
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5239803
+defunciones = 3088
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5386862
+defunciones = 3918
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5348759
+defunciones = 4562
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5345238
+defunciones = 5595
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5267615
+defunciones = 7331
+[[filas]]
+anio = 2036
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 4966238
+defunciones = 10028
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 5021076
+defunciones = 1973
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5175645
+defunciones = 2997
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5361713
+defunciones = 3818
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5330970
+defunciones = 4454
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5356674
+defunciones = 5483
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5263730
+defunciones = 7165
+[[filas]]
+anio = 2037
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 5038932
+defunciones = 9971
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 4987097
+defunciones = 1923
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5116709
+defunciones = 2912
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5322242
+defunciones = 3711
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5324783
+defunciones = 4359
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5356115
+defunciones = 5357
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5257274
+defunciones = 7005
+[[filas]]
+anio = 2038
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 5104592
+defunciones = 9898
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 4945825
+defunciones = 1871
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5064531
+defunciones = 2831
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5273366
+defunciones = 3603
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5325673
+defunciones = 4267
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5340532
+defunciones = 5218
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5258801
+defunciones = 6863
+[[filas]]
+anio = 2039
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 5156962
+defunciones = 9796
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "15-19"
+poblacion = 4898899
+defunciones = 1819
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "20-24"
+poblacion = 5017895
+defunciones = 2756
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "25-29"
+poblacion = 5218984
+defunciones = 3494
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "30-34"
+poblacion = 5325395
+defunciones = 4175
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "35-39"
+poblacion = 5314632
+defunciones = 5076
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "40-44"
+poblacion = 5270513
+defunciones = 6736
+[[filas]]
+anio = 2040
+sexo = "femenino"
+quinquenio = "45-49"
+poblacion = 5190193
+defunciones = 9655
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5856871
+defunciones = 7559
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5717243
+defunciones = 14044
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5219451
+defunciones = 17598
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 4460883
+defunciones = 17387
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 3886550
+defunciones = 16534
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3798677
+defunciones = 18103
+[[filas]]
+anio = 2016
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3455758
+defunciones = 19845
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5847759
+defunciones = 9941
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5695497
+defunciones = 17159
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5306007
+defunciones = 20756
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 4578924
+defunciones = 19930
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 3916967
+defunciones = 18087
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3795996
+defunciones = 19203
+[[filas]]
+anio = 2017
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3520792
+defunciones = 20982
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5841073
+defunciones = 8571
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5682576
+defunciones = 16643
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5391800
+defunciones = 22038
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 4702952
+defunciones = 22022
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 3981552
+defunciones = 19695
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3784661
+defunciones = 19961
+[[filas]]
+anio = 2018
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3578399
+defunciones = 21559
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5830645
+defunciones = 8507
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5689112
+defunciones = 16638
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5466531
+defunciones = 22445
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 4822898
+defunciones = 22745
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4080232
+defunciones = 20357
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3771912
+defunciones = 20123
+[[filas]]
+anio = 2019
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3631232
+defunciones = 22181
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5800500
+defunciones = 8371
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5693496
+defunciones = 17710
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5503809
+defunciones = 28456
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 4925727
+defunciones = 31764
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4187381
+defunciones = 30597
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3756220
+defunciones = 31097
+[[filas]]
+anio = 2020
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3654698
+defunciones = 40116
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5763717
+defunciones = 8274
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5693919
+defunciones = 18070
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5503760
+defunciones = 29364
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5018364
+defunciones = 35110
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4300836
+defunciones = 33964
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3756126
+defunciones = 32334
+[[filas]]
+anio = 2021
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3660792
+defunciones = 40387
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5763955
+defunciones = 7659
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5710773
+defunciones = 16228
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5507881
+defunciones = 22619
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5120136
+defunciones = 24549
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4430204
+defunciones = 22417
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3794895
+defunciones = 20023
+[[filas]]
+anio = 2022
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3660927
+defunciones = 21606
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5768790
+defunciones = 7635
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5704248
+defunciones = 16220
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5499947
+defunciones = 22633
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5207911
+defunciones = 24950
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4552871
+defunciones = 22983
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3859698
+defunciones = 20367
+[[filas]]
+anio = 2023
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3652673
+defunciones = 21417
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5793558
+defunciones = 7603
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5691607
+defunciones = 16140
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5506338
+defunciones = 22665
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5283735
+defunciones = 25220
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4674631
+defunciones = 23463
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 3960894
+defunciones = 20791
+[[filas]]
+anio = 2024
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3650102
+defunciones = 21182
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5800343
+defunciones = 7572
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5656169
+defunciones = 16036
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5511989
+defunciones = 22723
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5327054
+defunciones = 25348
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4785031
+defunciones = 23918
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4077163
+defunciones = 21300
+[[filas]]
+anio = 2025
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3649406
+defunciones = 21025
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5813325
+defunciones = 7513
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5643860
+defunciones = 15941
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5530334
+defunciones = 22763
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5349451
+defunciones = 25321
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4892764
+defunciones = 24319
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4203009
+defunciones = 21798
+[[filas]]
+anio = 2026
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3663616
+defunciones = 20960
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5776564
+defunciones = 7423
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5619715
+defunciones = 15893
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5525401
+defunciones = 22754
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5337511
+defunciones = 25213
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 4984087
+defunciones = 24653
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4323461
+defunciones = 22270
+[[filas]]
+anio = 2027
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3699570
+defunciones = 21053
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5755849
+defunciones = 7300
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5641484
+defunciones = 15880
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5529749
+defunciones = 22662
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5335822
+defunciones = 25081
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5076539
+defunciones = 24872
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4452490
+defunciones = 22663
+[[filas]]
+anio = 2028
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3772873
+defunciones = 21270
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5692954
+defunciones = 7159
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5649132
+defunciones = 15877
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5501360
+defunciones = 22493
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5327157
+defunciones = 24985
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5137246
+defunciones = 24969
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4562674
+defunciones = 22993
+[[filas]]
+anio = 2029
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3865470
+defunciones = 21607
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5629599
+defunciones = 7008
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5659768
+defunciones = 15850
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5467789
+defunciones = 22294
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5329387
+defunciones = 24907
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5173171
+defunciones = 24912
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4662880
+defunciones = 23274
+[[filas]]
+anio = 2030
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 3971533
+defunciones = 22005
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5572848
+defunciones = 6850
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5666238
+defunciones = 15772
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5446152
+defunciones = 22127
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5338741
+defunciones = 24821
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5188275
+defunciones = 24726
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4764322
+defunciones = 23525
+[[filas]]
+anio = 2031
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4094965
+defunciones = 22418
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5505660
+defunciones = 6696
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5647273
+defunciones = 15626
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5435179
+defunciones = 22035
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5339524
+defunciones = 24684
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5179122
+defunciones = 24470
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4855805
+defunciones = 23708
+[[filas]]
+anio = 2032
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4215714
+defunciones = 22799
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5428826
+defunciones = 6546
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5597105
+defunciones = 15428
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5433348
+defunciones = 21999
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5324988
+defunciones = 24481
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5162793
+defunciones = 24224
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 4931472
+defunciones = 23809
+[[filas]]
+anio = 2033
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4327959
+defunciones = 23126
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5387709
+defunciones = 6393
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5561213
+defunciones = 15195
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5460605
+defunciones = 21981
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5314542
+defunciones = 24215
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5168066
+defunciones = 24030
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5002381
+defunciones = 23806
+[[filas]]
+anio = 2034
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4444074
+defunciones = 23394
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5336976
+defunciones = 6251
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5503217
+defunciones = 14946
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5475786
+defunciones = 21934
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5287222
+defunciones = 23947
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5173967
+defunciones = 23877
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5041937
+defunciones = 23680
+[[filas]]
+anio = 2035
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4545625
+defunciones = 23632
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5304703
+defunciones = 6138
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5449239
+defunciones = 14686
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5487063
+defunciones = 21824
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5274074
+defunciones = 23734
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5193899
+defunciones = 23729
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5064571
+defunciones = 23445
+[[filas]]
+anio = 2036
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4653829
+defunciones = 23848
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5271861
+defunciones = 6037
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5375393
+defunciones = 14429
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5464705
+defunciones = 21628
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5264793
+defunciones = 23609
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5199052
+defunciones = 23547
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5061696
+defunciones = 23162
+[[filas]]
+anio = 2037
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4746558
+defunciones = 24013
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5216848
+defunciones = 5927
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5299323
+defunciones = 14190
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5418483
+defunciones = 21369
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5267085
+defunciones = 23554
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5190274
+defunciones = 23310
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5051453
+defunciones = 22891
+[[filas]]
+anio = 2038
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4825778
+defunciones = 24101
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5185157
+defunciones = 5813
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5251769
+defunciones = 13955
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5377375
+defunciones = 21075
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5290245
+defunciones = 23514
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5177064
+defunciones = 23022
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5054681
+defunciones = 22674
+[[filas]]
+anio = 2039
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4894107
+defunciones = 24092
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "15-19"
+poblacion = 5137797
+defunciones = 5690
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "20-24"
+poblacion = 5204630
+defunciones = 13745
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "25-29"
+poblacion = 5329063
+defunciones = 20762
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "30-34"
+poblacion = 5313444
+defunciones = 23437
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "35-39"
+poblacion = 5160485
+defunciones = 22725
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "40-44"
+poblacion = 5071389
+defunciones = 22494
+[[filas]]
+anio = 2040
+sexo = "masculino"
+quinquenio = "45-49"
+poblacion = 4943240
+defunciones = 23954
+[[totales]]
+anio = 2016
+sexo = "femenino"
+poblacion = 33866746
+defunciones = 43570
+[[totales]]
+anio = 2017
+sexo = "femenino"
+poblacion = 34153811
+defunciones = 45145
+[[totales]]
+anio = 2018
+sexo = "femenino"
+poblacion = 34429935
+defunciones = 46414
+[[totales]]
+anio = 2019
+sexo = "femenino"
+poblacion = 34689270
+defunciones = 47538
+[[totales]]
+anio = 2020
+sexo = "femenino"
+poblacion = 34920702
+defunciones = 67475
+[[totales]]
+anio = 2021
+sexo = "femenino"
+poblacion = 35124131
+defunciones = 72727
+[[totales]]
+anio = 2022
+sexo = "femenino"
+poblacion = 35326534
+defunciones = 45212
+[[totales]]
+anio = 2023
+sexo = "femenino"
+poblacion = 35530472
+defunciones = 44702
+[[totales]]
+anio = 2024
+sexo = "femenino"
+poblacion = 35720978
+defunciones = 44013
+[[totales]]
+anio = 2025
+sexo = "femenino"
+poblacion = 35896579
+defunciones = 43416
+[[totales]]
+anio = 2026
+sexo = "femenino"
+poblacion = 36056351
+defunciones = 42749
+[[totales]]
+anio = 2027
+sexo = "femenino"
+poblacion = 36199898
+defunciones = 42160
+[[totales]]
+anio = 2028
+sexo = "femenino"
+poblacion = 36327781
+defunciones = 41538
+[[totales]]
+anio = 2029
+sexo = "femenino"
+poblacion = 36440649
+defunciones = 40961
+[[totales]]
+anio = 2030
+sexo = "femenino"
+poblacion = 36535010
+defunciones = 40356
+[[totales]]
+anio = 2031
+sexo = "femenino"
+poblacion = 36602958
+defunciones = 39762
+[[totales]]
+anio = 2032
+sexo = "femenino"
+poblacion = 36641190
+defunciones = 39139
+[[totales]]
+anio = 2033
+sexo = "femenino"
+poblacion = 36658003
+defunciones = 38512
+[[totales]]
+anio = 2034
+sexo = "femenino"
+poblacion = 36657719
+defunciones = 37861
+[[totales]]
+anio = 2035
+sexo = "femenino"
+poblacion = 36639103
+defunciones = 37205
+[[totales]]
+anio = 2036
+sexo = "femenino"
+poblacion = 36604349
+defunciones = 36542
+[[totales]]
+anio = 2037
+sexo = "femenino"
+poblacion = 36548740
+defunciones = 35861
+[[totales]]
+anio = 2038
+sexo = "femenino"
+poblacion = 36468812
+defunciones = 35165
+[[totales]]
+anio = 2039
+sexo = "femenino"
+poblacion = 36365690
+defunciones = 34449
+[[totales]]
+anio = 2040
+sexo = "femenino"
+poblacion = 36236511
+defunciones = 33711
+[[totales]]
+anio = 2016
+sexo = "masculino"
+poblacion = 32395433
+defunciones = 111070
+[[totales]]
+anio = 2017
+sexo = "masculino"
+poblacion = 32661942
+defunciones = 126058
+[[totales]]
+anio = 2018
+sexo = "masculino"
+poblacion = 32963013
+defunciones = 130489
+[[totales]]
+anio = 2019
+sexo = "masculino"
+poblacion = 33292562
+defunciones = 132996
+[[totales]]
+anio = 2020
+sexo = "masculino"
+poblacion = 33521831
+defunciones = 188111
+[[totales]]
+anio = 2021
+sexo = "masculino"
+poblacion = 33697514
+defunciones = 197503
+[[totales]]
+anio = 2022
+sexo = "masculino"
+poblacion = 33988771
+defunciones = 135101
+[[totales]]
+anio = 2023
+sexo = "masculino"
+poblacion = 34246138
+defunciones = 136205
+[[totales]]
+anio = 2024
+sexo = "masculino"
+poblacion = 34560865
+defunciones = 137064
+[[totales]]
+anio = 2025
+sexo = "masculino"
+poblacion = 34807155
+defunciones = 137922
+[[totales]]
+anio = 2026
+sexo = "masculino"
+poblacion = 35096359
+defunciones = 138615
+[[totales]]
+anio = 2027
+sexo = "masculino"
+poblacion = 35266309
+defunciones = 139259
+[[totales]]
+anio = 2028
+sexo = "masculino"
+poblacion = 35564806
+defunciones = 139728
+[[totales]]
+anio = 2029
+sexo = "masculino"
+poblacion = 35735993
+defunciones = 140083
+[[totales]]
+anio = 2030
+sexo = "masculino"
+poblacion = 35894127
+defunciones = 140250
+[[totales]]
+anio = 2031
+sexo = "masculino"
+poblacion = 36071541
+defunciones = 140239
+[[totales]]
+anio = 2032
+sexo = "masculino"
+poblacion = 36178277
+defunciones = 140018
+[[totales]]
+anio = 2033
+sexo = "masculino"
+poblacion = 36206491
+defunciones = 139613
+[[totales]]
+anio = 2034
+sexo = "masculino"
+poblacion = 36338590
+defunciones = 139014
+[[totales]]
+anio = 2035
+sexo = "masculino"
+poblacion = 36364730
+defunciones = 138267
+[[totales]]
+anio = 2036
+sexo = "masculino"
+poblacion = 36427378
+defunciones = 137404
+[[totales]]
+anio = 2037
+sexo = "masculino"
+poblacion = 36384058
+defunciones = 136425
+[[totales]]
+anio = 2038
+sexo = "masculino"
+poblacion = 36269244
+defunciones = 135342
+[[totales]]
+anio = 2039
+sexo = "masculino"
+poblacion = 36230398
+defunciones = 134145
+[[totales]]
+anio = 2040
+sexo = "masculino"
+poblacion = 36160048
+defunciones = 132807
+[fuentes_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\demography_quinquenios.py" = "1392fd9ea2e983df8f2d432e354e401fed2e6266acc2a41b4b1bfeb8936f292f"
+"G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\demography.py" = "e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\datos_control_f1.toml" = "1e16c113e14dcf1dc818e73add2cdd485f012d8b85b5aad848f6a364e6430306"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\exportar_quinquenios.py" = "3fde6654fc7cf08b9111fc8c7b09607a9e89c746d831bfc5ecc2c117a5508f46"

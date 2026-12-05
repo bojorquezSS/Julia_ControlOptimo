@@ -1,0 +1,16 @@
+controles_independientes = 25
+puntos_comparados = 3
+restricciones = 3710
+variables_completas = 3709
+variables_nlp = 3634
+
+[diferencias]
+gradiente = 0.0
+gradiente_direccional = 0.0
+hessiano = 0.0
+hessiano_direccional = 6.776263578034403e-21
+jacobiano = 0.0
+jacobiano_direccional = 2.7755575615628914e-16
+objetivo = 0.0
+restricciones = 0.0
+violacion_restricciones_guardadas = 2.311228985973912e-11

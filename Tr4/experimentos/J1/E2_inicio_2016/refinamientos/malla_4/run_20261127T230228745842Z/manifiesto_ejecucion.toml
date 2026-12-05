@@ -1,0 +1,226 @@
+acceptance_tolerances_unchanged = true
+accepted = true
+control_identification = "x_full=P*x_reduced; las posiciones de u del mismo año comparten exactamente una variable"
+derivative_identity = "grad=P'*grad_full; J=J_full*P; H=P'*H_full*P"
+execution_time_utc = "2026-11-27T23:03:44.818Z"
+experiment_id = "E2_inicio_2016"
+figure_paths = ["figuras\\contribuciones_costo.png", "figuras\\control_anual.png", "figuras\\estados_epidemiologicos.png"]
+figure_sha256 = ["9e39f8f0a9f7aa25a5ca21ec97456f0ee584a02fbda6f22a4719e081820963cc", "62370c7fab3609fdacbe4c383473cf722691264eb1599975bd93a7d3c81b7e71", "bba8ab9ce249c87be8aeb225d9b49f673824461399ebc2005bff882f6c5932a5"]
+figures_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\figuras"
+frozen_sources_unchanged = true
+global_optimality_claimed = false
+independent_controls = 25
+initialization = "Tasas anuales de la ejecución anterior y estados obtenidos por reintegración independiente; sin multiplicadores previos"
+integration_intervals = 100
+protected_archive_unchanged = true
+result_paths = ["resultados\\configuracion.toml", "resultados\\contribuciones_costo.csv", "resultados\\control_anual.csv", "resultados\\datos_control_f1.toml", "resultados\\diferencias_control.csv", "resultados\\entrada_runtime.toml", "resultados\\errores_por_nodo.csv", "resultados\\historico_original.csv", "resultados\\incidencias_acumuladas.csv", "resultados\\ipopt.log", "resultados\\manifiesto_fuentes.toml", "resultados\\manifiesto_pre_ejecucion.toml", "resultados\\mapa_variables.csv", "resultados\\multiplicadores_restricciones.csv", "resultados\\nodos_malla.csv", "resultados\\nodos_metodo_directo.csv", "resultados\\trayectoria_controlada.csv", "resultados\\validacion.toml", "resultados\\validacion_criterio_original.toml", "resultados\\variables_nlp_reducido.csv"]
+result_sha256 = ["490b83ffbaf43d810f0ecbded25547340275461c5701b647c37a9271f43059fe", "d73f9eacc046ed7adf7c93b8edb0ce59612c0bdd1d633b2f71aa59333db77b56", "6c42437835acdbcb6fd31ac69d4ff4c03091e33d912e341f64ba5e762291ec68", "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8", "4c3b5fefeb63e63df127382c7e527cee091ff4b8fe3e93a191ee88bc00a08c3c", "c386c206730e6470a7937af4e61e2c0a2d1f3eed0eda3893726db2ec9e3f5ab8", "2adea4e966e7016aad46e83b67794358a23b35fe6ba9aad644e983a1c9c9b23e", "1f3d4ebdffef86064e31eb04e55ca78dd43bde8a97d200ff584e446ad037830d", "a0198d4bcd42dba1fdc3ca8c9e1dee5c8bf24a2a565f8e0d9a4b969ffd5a4437", "e30e3fcfc941cb10a83deba32d1358d5f2ff8081cfc76b9e40a74b0f6990d011", "907a0ea466efc105718164858eee9928915bec6b5762f608c2416718edef40cf", "8f99d7867f2f1d0da63fe3eef0ce5fa89c6de3c39965d6c6fdcbbe4b9d7eb3d8", "5aa58c6218eba379f989d1304492910c1552f637c75dcbd61c10e62d1342976f", "b1ca8d7f17fcd8f05d4e2f05663d9f628a4e71dfdf07a05dcde6edc40d88a30b", "3c6b202fe0a799de5f3567933d4edc24346b4ccdb004527f0ee7d2142f10dae0", "ceaef23aba28b209544b55548e9165672941634624494a9514be74eeb5cde13e", "a1114e01e2c0ec666163a467dfe7a2d90abd6f17abf452161ce6f0f5c8802fdf", "e8671cb4cb2110b19744a29b8a3de2a90f6a69b3881609d6082dd1dffff3b950", "45e76e5545ea042ff8cc50e6f61225fa05578aebe81104714a3f60a27d8c67aa", "be33bf65d0984a316d69e3342e77a63bec6d33ae8611aac44f457a203a1e52be"]
+results_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados"
+run_id = "run_20261127T230228745842Z"
+scientific_formulation_unchanged = true
+
+[derivative_tests]
+full_variables = 3709
+gradient_directional_error = 0.0
+hessian_directional_error = 1.0587911840678754e-21
+independent_controls = 25
+jacobian_directional_error = 2.220446049250313e-16
+reduced_variables = 3634
+tests_passed = 6
+
+[environment]
+CTDirect = "0.17.4"
+Julia = "1.13.4"
+NLPModelsIpopt = "0.11.4"
+OptimalControl = "1.1.6"
+OrdinaryDiffEq = "6.111.0"
+Plots = "1.41.8"
+
+[frozen_sources]
+paths = ["codigo\\Manifest.toml", "codigo\\Project.toml", "codigo\\configuracion_control.jl", "codigo\\ejecutar_control.ps1", "codigo\\f0_f1.jl", "codigo\\graficar_control.jl", "codigo\\lanzador_experimento.jl", "codigo\\pruebas\\auditar_resultado_control.jl", "codigo\\pruebas\\datos_control_f1.toml", "codigo\\pruebas\\ejecutar_pruebas.ps1", "codigo\\pruebas\\generar_referencia_python.py", "codigo\\pruebas\\preparar_datos_control.py", "codigo\\pruebas\\pruebas_control.jl", "codigo\\pruebas\\regresion_e1_e2.jl", "codigo\\pruebas\\runtests.jl", "codigo\\pruebas\\validar_solucion_control.jl", "codigo\\refinar_e2.jl", "codigo\\tr4_control_directo.jl", "configuracion\\datos_control_f1_original.toml", "configuracion\\huellas_archivo.toml", "configuracion\\inicializacion\\control_anual.csv", "configuracion\\inicializacion\\validacion.toml", "configuracion\\perfil.json", "configuracion\\perfil.toml", "configuracion\\referencias\\Julia_ControlOptimo\\Manifest.toml", "configuracion\\referencias\\Julia_ControlOptimo\\Project.toml", "configuracion\\referencias\\Julia_ControlOptimo\\Tr4\\f0_f1.jl", "configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_directo.jl", "configuracion\\referencias\\Julia_ControlOptimo\\ejemplos\\goddard_indirecto.jl", "configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json", "configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\metricas.csv", "configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\parametros.csv", "configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\tasas_por_bloques.csv", "configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv", "configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\vacunacion_anual.csv", "configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\demography.py", "configuracion\\referencias\\Python_HPV\\src\\hpv\\models\\tr4\\equations.py", "configuracion\\referencias\\Python_HPV\\src\\hpv\\parameters\\demography.py", "configuracion\\refinamiento.toml", "configuracion\\rutas_fuentes.json", "configuracion\\rutas_fuentes.toml"]
+sha256 = ["8204b6603fe132bac910bfc04fcb49f8b56e4798911e140ad3fc82a4eca3a73c", "43a28f1c647d6a5f9e908033e332e5936e3e1497b2cf77a7c1ed121e3f587903", "67822876fdd5bb282108aa7b430203b76fe2b026d2870f4aa2c3a80057c9a7f5", "93b73b0e68d4335555df1afd6e8cfb375bfd779b88dca82701db6b2e999b4c82", "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99", "6e28f081144d0051554e12481c0dba4469a58e0d9e4d5b6452af20af2366bd55", "2d43d7dfe940a5338848f0216260207cba2d1bf07da7abcbab8cc0be9badfc79", "f685bfd41b53478c050653810b320967117e274cb0cfe6ca7ddd71faf75448a6", "1e16c113e14dcf1dc818e73add2cdd485f012d8b85b5aad848f6a364e6430306", "0f3f459727b7872192648f4e990ae7289da0e857aeeb3e0eee4b7d8e924fe00d", "75b2b98395dfb7797fad181411936f31aa3e92ff1da7c4836eef7f9a6c42d97b", "b1a455c925aa9010514c0cb25a711f0a4c4e673a2fcf76672763a9ab7ba1cead", "f2a396b6e694e078780067fd2dc6242b642989835f126999d1961a6e7a21506f", "4b3231322f083eb7065d7382baa55e3453c7b2268d2c5a0c557a604d395d5eec", "3e759a7f9836928427617b70f571b92dfe3d28119aed1978d17e9975e04d59b6", "291354cefc470ff22ecf1553e1aa2d13cb95787b7a4f97d577a0baead02974bf", "35ea983579842dc1a40d70f242154ce44e23578ed3f544cae769ccc1bae2bdea", "5065d9e1256fc1d3892969958d5091f551a065272e07d2bd7a9c54498424ee23", "1e16c113e14dcf1dc818e73add2cdd485f012d8b85b5aad848f6a364e6430306", "fbcc2346527679d9fed5f4e291e0a7407b4e6887d8a5603dde95c257759d0336", "855179edaeec906f37334d43a485bef89e0d47f7e742216bdf01490f853c1162", "e64d191bbdb29bf3f274c7eb9601e542ae344366ba7a9095ecc121e6f0542108", "0f2b80ab4f3e74a102b7fd20b030bce6ea4c814314036bac188aad404b9f145c", "df87ea6147b2942517732bf2b2cb65c20d0f96dd73a8bef343279b204c5c701e", "8204b6603fe132bac910bfc04fcb49f8b56e4798911e140ad3fc82a4eca3a73c", "43a28f1c647d6a5f9e908033e332e5936e3e1497b2cf77a7c1ed121e3f587903", "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99", "1d97e53d1b3d3dc280ea1659d82f4fdfee9f9289ac3341c698b7945cd26cfb1d", "dd4de04cdf42d0611d6565c8568bff5fe03278cf8cadfbbf734e42027a4b9fe7", "11ce8080550d459ac4a9d775cfb86b3bca446a165036611d2f9e872ffd415ab6", "2f5bb985d2f50f93b894e6c1ebec63656a6f95b6e150f6d3790ba14342f0bf51", "973391fed7441ad7f3efb64a18bba9774fb95e4bea1e57a88e980007005a0353", "dd6647c9dcacf064387ef27ea33e1a1438143a7293c4eb586808e876200a3904", "1f3d4ebdffef86064e31eb04e55ca78dd43bde8a97d200ff584e446ad037830d", "84b6032fa88060f2cc168a2f663a4f5f61d06364aefc38ad4267dfe419f0aaa4", "39ac187a747b13f681eadf2658680daa5ec625a1f788092a62900a792bf9b85e", "e6eeb48ab0482372a7bff2b1c6173980c9dba51ae7f9e08e23b343d4577ca0bc", "e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e", "7c4a4f050a5ac218ebbb11ea27ea42bfcbf5efbbef1f15d3d3032a97de818dd1", "cc43b030c3d006e0ba3a3fb112022b6ed3a0d0c71b431b27423edfc529bd44ac", "ec475decd344fd8f15a54e2f9492fc9161fb7dc2d1efbdcb7d46ea82f21e5054"]
+
+[profile]
+T_v = 1.0
+annual_controls = 25
+c_max = 0.99
+calibration = "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json"
+demography_mode = "constant_population_differentiated"
+epidemiology_future = "constante: último bloque F1 desde 2024"
+epidemiology_history = "bloques F1 originales hasta 2023"
+experiment_id = "E2_inicio_2016"
+history_status = "contrafactual controlado 2016–2023"
+initial_state_field = "initial_state"
+initial_state_source = "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json"
+start_year = 2016
+state_initial = [0.9937866589361608, 0.0, 4.729309105847177e-20, 0.005731222156955274, 0.0001641189068838744, 0.00031800000000000003, 0.95, 0.05]
+t0 = 0
+terminal_year = 2041
+tf = 25
+weights_status = "exploratorios; no calibrados ni definitivos"
+z_initial = 0.0
+
+    [profile.conditioning]
+    cf0 = 0.00031800000000000003
+    eV = 0.93
+    gamma_f = 0.72
+    gamma_m = 1.36
+    im0 = 0.05
+    r_I = 0.32
+    r_L = 0.22
+    vf0 = 0.0
+
+    [profile.frozen]
+    PH = 0.06500103360423169
+    PL = 1.8232793785376926
+    PrC = 0.9529065075063589
+    beta_f = 0.03240049672819272
+    beta_m = 14.491736115691408
+
+    [profile.numerical]
+    absolute_cost_tolerance = 1.0e-7
+    ad_backend = "manual"
+    disc_method = "gauss_legendre_3"
+    independent_atol = 1.0e-13
+    independent_rtol = 1.0e-11
+    initial_control_fraction = 0.25
+    ipopt_bound_relax_factor = 0.0
+    ipopt_max_iter = 1000
+    ipopt_tol = 1.0e-10
+    nonnegative_tolerance = 1.0e-10
+    population_tolerance = 1.0e-9
+    relative_cost_tolerance = 1.0e-6
+    samples_per_year = 200
+    state_tolerance = 1.0e-7
+
+    [profile.parameters]
+    H0 = 0.0001641189068838744
+    If0 = 4.729309105847177e-20
+    L0 = 0.005731222156955274
+    PH1 = 0.03812838538124897
+    PL1 = 1.069501436328598
+    PrC1 = 0.5589570586172514
+    a2 = 1.2452654848711502
+    a3 = 0.724927052796347
+    a4 = 1.2547465917632836
+    b2 = 1.2000764174329714
+    b3 = 0.9022834457599076
+    b4 = 1.7047937633414274
+    beta_f1 = 0.02582234288651114
+    beta_m1 = 11.549532161172326
+
+    [profile.source_initial_state_2016]
+    Cf = 0.00031800000000000003
+    H = 0.0001641189068838744
+    If = 4.729309105847177e-20
+    Im = 0.05
+    L = 0.005731222156955274
+    Sf = 0.9937866589361608
+    Sm = 0.95
+    Vf = 0.0
+
+    [profile.weights]
+    A_C = 1.0
+    A_H = 3.0
+    A_If = 10.0
+    A_Im = 10.0
+    A_L = 3.0
+    B = 6.0
+
+[refinement]
+independent_controls = 25
+initialization = "tasas previas reintegradas; no se inicializan multiplicadores"
+method = "gauss_legendre_3"
+previous_controls_sha256 = "855179edaeec906f37334d43a485bef89e0d47f7e742216bdf01490f853c1162"
+previous_results = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados"
+solver = "Ipopt"
+state_acceptance_tolerance = 1.0e-7
+subintervals_per_year = 4
+
+[validation]
+accepted = true
+continuity_error = 0.0
+control_values_count = 25
+historical_exact_annual_check = false
+independent_annual_controls = 25
+independent_cost_integral = 21.73284305743828
+max_control_change_from_previous = 1.6651516205657985e-9
+max_control_violation = 0.0
+max_conversion_roundtrip_error = 6.938893903907228e-18
+max_coverage_violation = 0.0
+max_direct_female_population_error = 8.881784197001252e-16
+max_direct_male_population_error = 7.771561172376096e-16
+max_female_population_error = 6.661338147750939e-16
+max_male_population_error = 4.440892098500626e-16
+max_state_error_calendar_year = 2016.5
+max_state_error_compartment = "Sm"
+max_state_error_time = 0.5
+max_state_reintegration_error = 6.755503934030571e-10
+max_state_reintegration_error_annual = 4.365134642636548e-10
+max_temporal_roundoff = 1.7763568394002505e-15
+mayer_integral_abs_error = 7.323777140300081e-10
+mayer_integral_tolerance = 2.183284305743828e-5
+mayer_terminal_z = 21.73284305817066
+minimum_direct_state = -6.332759790130635e-45
+minimum_direct_state_all_nodes = -6.332759790130635e-45
+minimum_epidemiological_state = 0.0
+optimizer_constraint_violation = 1.8994543227222394e-11
+optimizer_dual_feasibility = 9.585002645909887e-13
+optimizer_iterations = 22
+optimizer_message = "Ipopt/generic"
+optimizer_status = "first_order"
+provider_stage_error = 0.0
+reintegrated_terminal_z = 21.732843057438465
+requested_mesh_exact_check = false
+shared_control_error = 0.0
+state_reintegration_tolerance = 1.0e-7
+subintervals_per_year = 4
+temporal_roundoff_tolerance = 4.440892098500626e-14
+temporal_tolerance_explanation = "8*eps(Float64)*max(1,abs(t0),abs(tf)); solo reconocimiento de nodos, nunca tolerancia epidemiológica"
+weights_interpretation = "Contribuciones calculadas; no se presupone la jerarquía deseada."
+z_initial = 0.0
+zero_vaccination_cost = 35.364425965860484
+
+    [validation.checks]
+    accumulator_initial_zero = true
+    annual_control = true
+    annual_provider_stages = true
+    annual_state_continuity = true
+    control_bounds = true
+    coverage_bounds = true
+    coverage_rate_roundtrip = true
+    historical_sources_unchanged = true
+    initial_state_continuous = true
+    mayer_matches_independent_integral = true
+    no_worse_than_zero_vaccination = true
+    optimizer_converged = true
+    optimizer_feasible = true
+    populations_conserved = true
+    reintegrated_z_matches_quadrature = true
+    states_match_reintegration = true
+    states_nonnegative = true
+
+    [validation.cost_components]
+    CC = 0.004510150591363397
+    HPV_f = 0.245761689963024
+    HPV_m = 16.800872379163415
+    HSIL = 0.01757871057645836
+    LSIL = 0.11439877192865719
+    vacunacion = 4.549721355215361
+
+    [validation.original_checks]
+    accumulator_initial_zero = true
+    annual_control = false
+    control_bounds = true
+    coverage_bounds = true
+    coverage_rate_roundtrip = true
+    historical_sources_unchanged = true
+    initial_state_continuous = true
+    mayer_matches_independent_integral = true
+    no_worse_than_zero_vaccination = true
+    optimizer_converged = true
+    optimizer_feasible = true
+    populations_conserved = true
+    reintegrated_z_matches_quadrature = true
+    states_match_reintegration = true
+    states_nonnegative = true

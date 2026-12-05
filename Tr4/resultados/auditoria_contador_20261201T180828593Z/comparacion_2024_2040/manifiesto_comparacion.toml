@@ -1,0 +1,25 @@
+absolute_difference_per_100000 = 7419.906379388447
+different_initial_epidemiological_states_2024 = true
+e1_normalized = 0.07990678247411734
+e1_per_100000 = 7990.6782474117335
+e2_normalized = 0.1541058462680018
+e2_per_100000 = 15410.58462680018
+initial_year = 2024
+interpretation = "Own trajectories and distinct states at 2024; not policies applied to a common 2024 initial condition"
+last_year = 2040
+new_figures_generated = false
+optimizer_used = false
+percentage_relative_to_e1 = 92.85702852310233
+signed_difference_e2_minus_e1_normalized = 0.07419906379388447
+source_manifests = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\manifiesto_auditoria.toml", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E2_inicio_2016\\manifiesto_auditoria.toml"]
+t0 = 8.0
+tf = 25.0
+
+[output_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\comparacion_2024_2040\\estados_inicio_2024.csv" = "7b83ecd9bc3699a5d36c10fc639979cb1b5903a9c52bb3e30e82dee7cf1336d1"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\comparacion_2024_2040\\totales_periodo_comun.csv" = "40e78eb8c1d7b24b0963ef9d497743cd5e33aa41e83d940358c764bc9247402e"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\comparacion_2024_2040\\vacunaciones_periodo_comun.csv" = "f521791db0b8d0bf5ac1049f094f8ed1fe09b9340c2d9d7514962101cf9dd5d7"
+
+[source_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\vacunaciones_anuales.csv" = "36f99ab0d6027008be86be52e69f26929d9fd87b433d01f3c6350e7c00c4f937"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E2_inicio_2016\\vacunaciones_anuales.csv" = "74faa446df4d64f3eecc4b2b7e5160d86a7f957be0b3a9648dab81ec1e984ae6"

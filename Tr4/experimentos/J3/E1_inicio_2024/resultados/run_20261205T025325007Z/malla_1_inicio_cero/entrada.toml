@@ -1,0 +1,13 @@
+backend = "manual"
+bound_relax_factor = 0.0
+capacity_bounds_relaxed = false
+capacity_tolerance_for_validation = 1.0e-8
+independent_controls = 17
+initial_controls = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+max_iter = 1000
+seed_bound_violation = 0.0
+seed_capacity_violation = 0.0
+seed_constraint_violation = 9.037215420448774e-14
+seed_newton_residual = 9.048317650695026e-14
+subintervals_per_year = 1
+tol = 1.0e-10

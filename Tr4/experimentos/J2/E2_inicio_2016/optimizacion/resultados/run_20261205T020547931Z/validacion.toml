@@ -1,0 +1,113 @@
+B2 = 6.0
+accepted = true
+accepted_subintervals_per_year = 4
+bound_relax_factor = 0.0
+continuous_projected_gradient = 7.194245199571014e-10
+discretization = "Gauss-Legendre 3; backend manual; 25 independent annual controls"
+figure_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\epidemiological_states.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\epidemiological_states.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\optimal_control_and_vaccination_rate.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\optimal_control_and_vaccination_rate.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cost_contributions.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cost_contributions.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\policy_comparison.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\policy_comparison.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cumulative_vaccinations.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cumulative_vaccinations.pdf"]
+fixed_results = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E2_inicio_2016\\controles_fijos\\run_20261205T020050877Z"
+global_optimality_claimed = false
+initial_controls = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+initial_state = [0.9937866589361608, 0.0, 4.729309105847177e-20, 0.005731222156955274, 0.0001641189068838744, 0.00031800000000000003, 0.95, 0.05]
+intermediate_state_constraint = false
+max_iter = 1000
+optimal_controls = [0.16093847931310698, 0.13612882433114695, 0.11571592145888607, 0.09593690268975605, 0.009033574328449156, 0.00033863894638309173, 0.03355740166234706, 0.033018816867056634, 0.046671388065204975, 0.0365167474444972, 0.02856734578703355, 0.022327366936903976, 0.017425947674106834, 0.01357636219681812, 0.010544459493130393, 0.008139783612937415, 0.006220842674885128, 0.004685121589089424, 0.0034489702432460695, 0.002451891717895869, 0.0016547979229319817, 0.0010272113417358246, 0.0005507994551085318, 0.00022016227860262666, 3.7802891094283914e-5]
+optimizer_repeat_control_error = 0.0
+optimizer_repeat_cost_error = 0.0
+state_2024_endogenous = [0.4335139291106958, 0.5618228697573727, 0.000629120523341889, 0.0031066911509750974, 0.00017156465693150407, 0.0007558248006828177, 0.9607453860621019, 0.03925461393789771]
+terminal_state_free = true
+tol = 1.0e-10
+
+[checks]
+NLP_feasible = true
+continuous_projected_gradient = true
+control_bounds = true
+cost_state_reintegration = true
+independent_policy = true
+ipopt_converged = true
+mesh_convergence = true
+no_worse_than_E2_reference = true
+node_reintegration = true
+nodes_nonnegative = true
+optimizer_reproducibility = true
+stages_nonnegative = true
+stages_populations = true
+terminal_mayer = true
+terminal_quadrature = true
+twenty_five_annual_controls = true
+
+[independent_checks]
+accumulated_counters = true
+annual_continuity = true
+annual_controls = true
+annual_counters = true
+cost_sum = true
+counter_monotone = true
+differentiated_demography = true
+exact_penalty = true
+flow_definitions = true
+flows_nonnegative = true
+independent_cost = true
+independent_integration = true
+initial_F1_2016 = true
+initial_counters_zero = true
+populations_conserved = true
+quadrature_convergence = true
+quadrature_on_primary = true
+reproducibility = true
+single_population_weight = true
+state_integral_balances = true
+states_nonnegative = true
+vaccinated_integral_balance = true
+zero_new_vaccinations_when_u_minus1 = true
+
+[independent_metrics]
+annual_balance_error = 3.572142581731441e-14
+annual_counter_quadrature_error = 1.2989609388114332e-13
+continuity_error = 0.0
+cost_components_error = 1.7763568394002505e-15
+cost_independent_error = 1.474376176702208e-13
+counter_monotonicity_violation = 0.0
+counter_quadrature_error = 1.474376176702208e-13
+flow_formula_error = 5.551115123125783e-17
+independent_state_error = 8.16915979306998e-14
+minimum_flow = 5.0580028815454737e-20
+minimum_state = 0.0
+penalty_exact_error = 3.3306690738754696e-16
+population_derivative_error = 3.065581642702764e-17
+population_f_error = 6.661338147750939e-16
+population_m_error = 9.992007221626409e-16
+quadrature_refinement_error = 4.796163466380676e-14
+reproducibility_error = 0.0
+same_trajectory_quadrature_error = 2.3092638912203256e-14
+vaccinated_balance_error = 7.667477763817487e-16
+vaccination_direction_error = 2.7755575615628914e-17
+
+[metrics]
+collocation_objective = 10.640441573119968
+constraint_violation = 1.7763568394002505e-15
+cost_acceptance_tolerance = 1.0e-7
+independent_cost = 10.640441572454838
+minimum_node_state = -1.2859719992222337e-48
+minimum_stage_state = 5.0010951399048055e-5
+node_cost_error = 2.7732366958410637e-9
+node_state_error = 6.864445678544939e-10
+optimizer_dual_feasibility = 4.057417880684036e-13
+optimizer_iterations = 16
+optimizer_primal_feasibility = 1.7763568394002505e-15
+optimizer_status = "first_order"
+reference_cost_E2 = 10.897610173031676
+reintegrated_cost = 10.640441572454986
+shared_control_error = 0.0
+stage_population_f_error = 3.3306690738754696e-16
+stage_population_m_error = 6.661338147750939e-16
+state_acceptance_tolerance = 1.0e-7
+subintervals_per_year = 4
+terminal_quadrature_error = 6.651301731608328e-10
+variable_bound_violation = 1.2859719992222337e-48
+
+[preservation]
+accepted = true
+added_outside_E2 = []
+changed_or_missing = []
+checked_files = 819

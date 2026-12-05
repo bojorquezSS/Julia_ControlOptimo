@@ -1,0 +1,48 @@
+accepted = false
+control_values_count = 25
+independent_cost_integral = 21.732843057441123
+max_control_violation = 0.0
+max_conversion_roundtrip_error = 6.938893903907228e-18
+max_coverage_violation = 0.0
+max_female_population_error = 5.551115123125783e-16
+max_male_population_error = 4.440892098500626e-16
+max_state_reintegration_error = 2.139336436224326e-6
+mayer_integral_abs_error = 4.651435961733341e-6
+mayer_integral_tolerance = 2.1832843057441122e-5
+mayer_terminal_z = 21.732847708877085
+minimum_direct_state = -7.032544932503097e-54
+minimum_epidemiological_state = 0.0
+optimizer_constraint_violation = 4.950484466803573e-13
+optimizer_iterations = 18
+optimizer_message = "Ipopt/generic"
+optimizer_status = "first_order"
+reintegrated_terminal_z = 21.732843057441364
+state_reintegration_tolerance = 1.0e-7
+weights_interpretation = "Contribuciones calculadas; no se presupone la jerarquía deseada."
+z_initial = 0.0
+zero_vaccination_cost = 35.364425965860484
+
+[checks]
+accumulator_initial_zero = true
+annual_control = false
+control_bounds = true
+coverage_bounds = true
+coverage_rate_roundtrip = true
+historical_sources_unchanged = true
+initial_state_continuous = true
+mayer_matches_independent_integral = true
+no_worse_than_zero_vaccination = true
+optimizer_converged = true
+optimizer_feasible = true
+populations_conserved = true
+reintegrated_z_matches_quadrature = true
+states_match_reintegration = false
+states_nonnegative = true
+
+[cost_components]
+CC = 0.004510150494200496
+HPV_f = 0.24576168023618505
+HPV_m = 16.80087200500239
+HSIL = 0.01757871016838011
+LSIL = 0.11439876858248721
+vacunacion = 4.5497217429574786

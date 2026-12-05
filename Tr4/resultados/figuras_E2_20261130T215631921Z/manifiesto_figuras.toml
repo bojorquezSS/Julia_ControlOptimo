@@ -1,0 +1,66 @@
+control_style = "steppost; annual constants"
+control_xlabels = ["", "Year"]
+cost_scale = "linear; detail panel uses the original objective units"
+cost_total = 21.73284305743828
+experiment = "E2_inicio_2016"
+figures_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T215631921Z"
+font_family = "DejaVu Sans"
+graphic_code_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl"
+graphic_code_sha256 = "54334eb8219d40aba6f6c69088a2615219fd3597accea3cd89ba3dccc67a5c1f"
+language = "English"
+numerical_integration_used = false
+optimizer_used = false
+source_accepted = true
+source_result_id = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados"
+state_reference = "sex-specific reference population"
+state_scale = 100000
+state_titles = ["A) Susceptible women", "B) Vaccinated women", "C) Women with HPV", "D) Women with LSIL", "E) Women with HSIL", "F) Women with CC", "G) Susceptible men", "H) Men with HPV"]
+state_unit = "Individuals per 100,000"
+state_xlabels = ["", "", "", "", "", "", "Year", "Year"]
+
+[cost_percentages]
+CC = 0.020752694801335497
+HPV_f = 1.130830831996965
+HPV_m = 77.3063714432574
+HSIL = 0.08088546229317141
+LSIL = 0.5263865920639549
+Vaccination = 20.934772975587165
+
+[cost_values]
+CC = 0.004510150591363397
+HPV_f = 0.245761689963024
+HPV_m = 16.800872379163415
+HSIL = 0.01757871057645836
+LSIL = 0.11439877192865719
+Vaccination = 4.549721355215361
+
+[images_sha256]
+"contribuciones_costo.png" = "764ae124cf34f1689820afc01b6fc507e9298f2a1a54509a03d5ee5dcfdf75a6"
+"control_anual.png" = "4345d481abbcbb8f252007e8aaae1cdd66048ab6835b32794bf273c8afea34b5"
+"estados_epidemiologicos.png" = "e9c64ec8a0cbf62171bf624fe4632d7b9c89c1577cf7674a08329454b7576a4f"
+
+[inputs_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\configuracion.toml" = "490b83ffbaf43d810f0ecbded25547340275461c5701b647c37a9271f43059fe"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\contribuciones_costo.csv" = "d73f9eacc046ed7adf7c93b8edb0ce59612c0bdd1d633b2f71aa59333db77b56"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\control_anual.csv" = "6c42437835acdbcb6fd31ac69d4ff4c03091e33d912e341f64ba5e762291ec68"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\trayectoria_controlada.csv" = "a1114e01e2c0ec666163a467dfe7a2d90abd6f17abf452161ce6f0f5c8802fdf"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados\\validacion.toml" = "e8671cb4cb2110b19744a29b8a3de2a90f6a69b3881609d6082dd1dffff3b950"
+
+[palette]
+CC = "#9467BD"
+HSIL = "#6B4423"
+LSIL = "#8C1D40"
+infectado = "#D62728"
+limite = "#E69F00"
+susceptible = "#009BFA"
+vacunado = "#7CB342"
+
+[state_colors]
+Cf = "#9467BD"
+H = "#6B4423"
+If = "#D62728"
+Im = "#D62728"
+L = "#8C1D40"
+Sf = "#009BFA"
+Sm = "#009BFA"
+Vf = "#7CB342"

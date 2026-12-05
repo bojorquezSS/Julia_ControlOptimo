@@ -1,0 +1,16 @@
+{
+  "experiment_id": "E2_inicio_2016",
+  "accepted": true,
+  "subintervals_per_year": 4,
+  "selected_run": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z",
+  "results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados",
+  "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\figuras",
+  "reason": "Mallas 2 y 4 aceptadas; malla 4 ofrece menor error con las mismas 25 decisiones",
+  "scientific_formulation_changed": false,
+  "acceptance_tolerances_changed": false,
+  "exact_historical_test_retained": true,
+  "original_candidate_retained": true,
+  "exact_historical_test_result": false,
+  "exact_test_result_preserved": true,
+  "source_manifest_sha256": "f6f7dac6944c52ac89a8ebba119bcba2cf656dd9a12f20a72f0890a5c2a1a1b3"
+}

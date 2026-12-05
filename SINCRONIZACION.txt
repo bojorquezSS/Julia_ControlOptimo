@@ -1,0 +1,43 @@
+Sincronizacion con GitHub
+========================
+
+Repositorio: https://github.com/bojorquezSS/Julia_ControlOptimo
+Rama: main
+
+Abre una terminal nueva despues de instalar Git y entra en esta carpeta.
+
+Antes de empezar a trabajar, con el directorio de trabajo limpio:
+    git status
+    git pull --ff-only
+
+Para guardar una version local y subirla:
+    git add .
+    git diff --cached --stat
+    git commit -m "Describe los cambios realizados"
+    git push
+
+Para comprobar la sincronizacion:
+    git fetch origin
+    git status -sb
+    git rev-parse HEAD
+    git rev-parse origin/main
+
+Los dos identificadores deben coincidir despues de subir los cambios.
+Guardar un archivo no lo sube automaticamente: requiere commit y push.
+Los patrones de .gitignore excluyen entornos, caches, credenciales locales,
+temporales y determinadas copias de auditorias. Esos archivos siguen en disco.
+Project.toml y Manifest.toml se conservan para reproducir el entorno de Julia.
+La configuracion local de Git usa el correo privado de GitHub y permite
+actualizar con pull solo cuando basta un avance directo, sin crear una fusion.
+
+Para usar ambos proyectos en otro equipo, clona los repositorios como carpetas
+hermanas llamadas Python_HPV y Julia_ControlOptimo. Hay referencias entre
+proyectos y algunos registros historicos conservan rutas de este equipo.
+
+Comprobacion de la cuenta:
+    gh auth status
+Para conectar otra instalacion:
+    gh auth login --hostname github.com --git-protocol https --web
+
+Documentacion oficial:
+https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository

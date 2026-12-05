@@ -1,0 +1,9 @@
+{
+  "added_after_optimization": true,
+  "purpose": "Clonar exactamente esta malla a una carpeta nueva; nunca sobrescribirla",
+  "source_run_manifest_sha256": "3a5bf75fa3101aa52f3af6b956ffef5015082dfa514ae6c5d2fdd350db2a255e",
+  "files": {
+    "reproducir_malla.py": "02c3b4f74dc277cca51835b9c3fc6e3ef9dd70aa8ab81ee9e63c93cf9fad5337",
+    "reproducir.ps1": "bb2f096ded5b09ab73274327a0f08df9eef563f44461e29caf23a54a6f964415"
+  }
+}

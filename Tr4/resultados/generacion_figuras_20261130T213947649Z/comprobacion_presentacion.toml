@@ -1,0 +1,50 @@
+integration_used = false
+optimizer_used = false
+passed = true
+test_counts = "Test.TestCounts(true, 152, 0, 0, 0, 0, 0, 0, 0, \"3.1s\")"
+
+[E1]
+annual_controls = 17
+cost_total = 9.113930311734087
+displayed_percentage_sum = 99.999
+percentage_sum = 100.00000000000001
+reference = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+
+    [E1.percentages]
+    CC = 0.02782905153841614
+    HPV_f = 1.2234423272157857
+    HPV_m = 94.58783371263267
+    HSIL = 0.10416622821997863
+    LSIL = 0.6252464122354081
+    Vaccination = 3.431482268157732
+
+    [E1.values]
+    CC = 0.00253632036362781
+    HPV_f = 0.11150368110670444
+    HPV_m = 8.620669247948262
+    HSIL = 0.00949363744833074
+    LSIL = 0.056984522287752734
+    Vaccination = 0.3127429025794079
+
+[E2]
+annual_controls = 25
+cost_total = 21.73284305743828
+displayed_percentage_sum = 100.0
+percentage_sum = 99.99999999999999
+reference = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados"
+
+    [E2.percentages]
+    CC = 0.020752694801335497
+    HPV_f = 1.130830831996965
+    HPV_m = 77.3063714432574
+    HSIL = 0.08088546229317141
+    LSIL = 0.5263865920639549
+    Vaccination = 20.934772975587165
+
+    [E2.values]
+    CC = 0.004510150591363397
+    HPV_f = 0.245761689963024
+    HPV_m = 16.800872379163415
+    HSIL = 0.01757871057645836
+    LSIL = 0.11439877192865719
+    Vaccination = 4.549721355215361

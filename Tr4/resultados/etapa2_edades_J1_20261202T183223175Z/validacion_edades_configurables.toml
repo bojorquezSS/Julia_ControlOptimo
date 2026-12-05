@@ -1,0 +1,8 @@
+cases = ["20–24", "15–19 y 25–29", "salida a los 20", "CC50 retenido", "Asf solo a 15"]
+max_error_analytic_reference = 2.7755575615628914e-17
+optimizer_called = false
+test_summary = "Test.TestCounts(true, 21, 0, 0, 0, 0, 0, 0, 0, \"3.8s\")"
+tests_passed = true
+
+[source_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\elegibilidad\\etapa2_configurables.jl" = "3bb1da5975efacad5e6aa54487c5ab3e46957b8035bba4579efb3eac27d04644"

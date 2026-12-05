@@ -1,0 +1,46 @@
+accepted = true
+comparison_tolerance = 1.0e-10
+optimizer_used = false
+reference_cost = 6.118284656386324
+reference_threshold = 6.118284656
+reference_tolerance = 1.0e-7
+saved_reference = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E1_inicio_2024\\resultados\\run_20261204T030659601Z"
+
+[policies.u_cero]
+J2 = 6.118284656386324
+accepted = true
+vaccinations = 0.6463525269678304
+
+    [policies.u_cero.errors]
+    component_error = 0.0
+    cost_error = 0.0
+    event_error = 0.0
+    penalty_error = 0.0
+    terminal_state_error = 0.0
+    vaccination_error = 0.0
+
+[policies.u_mas1]
+J2 = 56.23616793106965
+accepted = true
+vaccinations = 0.7740340446637302
+
+    [policies.u_mas1.errors]
+    component_error = 0.0
+    cost_error = 0.0
+    event_error = 0.0
+    penalty_error = 0.0
+    terminal_state_error = 0.0
+    vaccination_error = 0.0
+
+[policies.u_menos1]
+J2 = 60.496091548489744
+accepted = true
+vaccinations = 0.0
+
+    [policies.u_menos1.errors]
+    component_error = 0.0
+    cost_error = 0.0
+    event_error = 0.0
+    penalty_error = 0.0
+    terminal_state_error = 0.0
+    vaccination_error = 0.0

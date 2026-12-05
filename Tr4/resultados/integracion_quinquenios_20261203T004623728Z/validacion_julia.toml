@@ -1,0 +1,20 @@
+atol = 1.0e-13
+data_export_sha256 = "4b4021a09f5b27d90c4337f029a139582bd36a9d5cc95ef4d3940fd6a9dc15fd"
+diagnostic_policy = "0.25*original_kmax_2016; fixed parameters F1 at 2016; one year only"
+initial_CC50_for_diagnostic = 0.0
+initial_independence_is_hypothesis = true
+optimizer_used = false
+rtol = 1.0e-11
+scientific_closure_adopted = false
+test_summary = "Test.TestCounts(true, 1209, 0, 0, 0, 0, 0, 0, 0, \"16.3s\")"
+tests_passed = true
+
+[measurements]
+defecto_mortalidad_con_todo_B_en_45_49 = -0.0015496732408872402
+defectos_Nf_diagnostico_F1_congelado = [1.4930845178385416e-5, 1.4560542751413524e-5, 1.44682550547795e-5]
+error_balance_inicial_independencia = 2.168404344971009e-19
+max_error_identidad_balance = 2.6402491304367004e-15
+mortalidad_bruta_f_2016 = [0.0005825279383116854, 0.0008076414065006286, 0.0009617283714043568, 0.0011272859830512398, 0.0014130528605655163, 0.0019340790829698827, 0.002836185975237331]
+mu_original_2016 = 0.0012482881658003161
+resoluciones_por_edad = [1, 2, 4]
+tasas_etarias_adoptadas = false

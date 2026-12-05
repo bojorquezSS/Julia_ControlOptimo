@@ -1,0 +1,130 @@
+{
+  "passes": [
+    {
+      "iteration": 0,
+      "hash_transitions": 4,
+      "changed_files": 24
+    },
+    {
+      "iteration": 1,
+      "hash_transitions": 20,
+      "changed_files": 30
+    },
+    {
+      "iteration": 2,
+      "hash_transitions": 30,
+      "changed_files": 26
+    },
+    {
+      "iteration": 3,
+      "hash_transitions": 26,
+      "changed_files": 21
+    },
+    {
+      "iteration": 4,
+      "hash_transitions": 21,
+      "changed_files": 19
+    },
+    {
+      "iteration": 5,
+      "hash_transitions": 19,
+      "changed_files": 18
+    },
+    {
+      "iteration": 6,
+      "hash_transitions": 18,
+      "changed_files": 17
+    },
+    {
+      "iteration": 7,
+      "hash_transitions": 17,
+      "changed_files": 16
+    },
+    {
+      "iteration": 8,
+      "hash_transitions": 16,
+      "changed_files": 15
+    },
+    {
+      "iteration": 9,
+      "hash_transitions": 15,
+      "changed_files": 14
+    },
+    {
+      "iteration": 10,
+      "hash_transitions": 14,
+      "changed_files": 13
+    },
+    {
+      "iteration": 11,
+      "hash_transitions": 13,
+      "changed_files": 12
+    },
+    {
+      "iteration": 12,
+      "hash_transitions": 12,
+      "changed_files": 11
+    },
+    {
+      "iteration": 13,
+      "hash_transitions": 11,
+      "changed_files": 10
+    },
+    {
+      "iteration": 14,
+      "hash_transitions": 10,
+      "changed_files": 9
+    },
+    {
+      "iteration": 15,
+      "hash_transitions": 9,
+      "changed_files": 8
+    },
+    {
+      "iteration": 16,
+      "hash_transitions": 8,
+      "changed_files": 7
+    },
+    {
+      "iteration": 17,
+      "hash_transitions": 7,
+      "changed_files": 6
+    },
+    {
+      "iteration": 18,
+      "hash_transitions": 6,
+      "changed_files": 5
+    },
+    {
+      "iteration": 19,
+      "hash_transitions": 5,
+      "changed_files": 4
+    },
+    {
+      "iteration": 20,
+      "hash_transitions": 4,
+      "changed_files": 3
+    },
+    {
+      "iteration": 21,
+      "hash_transitions": 3,
+      "changed_files": 2
+    },
+    {
+      "iteration": 22,
+      "hash_transitions": 2,
+      "changed_files": 0
+    }
+  ],
+  "ambiguous": {
+    "6b59bb870092238562523129b15a6c2791b7424d01c14753e377b9efd2b54040": [
+      "0ad6cf5f9bc32647a73fcd6885bc6a36e97351536cfb57d204dcd5eae8de9c00",
+      "4b3231322f083eb7065d7382baa55e3453c7b2268d2c5a0c557a604d395d5eec",
+      "6b59bb870092238562523129b15a6c2791b7424d01c14753e377b9efd2b54040"
+    ],
+    "06cd22c069ae7f8cc154baaaed8d163ae713ae33af845ef4370b7f1008e17ae2": [
+      "b93ad9aea0deff518d117165645d95ab43626d4b7faa50a1f424b0a004c7f52f",
+      "fbcc2346527679d9fed5f4e291e0a7407b4e6887d8a5603dde95c257759d0336"
+    ]
+  }
+}

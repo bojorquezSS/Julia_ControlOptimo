@@ -1,0 +1,53 @@
+OrdinaryDiffEq_version = "6.111.0"
+accepted_control_reference = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+accepted_control_sha256 = "5840f8d2cb9dde1bd5679aef7d7abe8213ec070f6bf4b9b450d43933f73b98c0"
+annual_controls = 17
+count_units = "vaccinated-compartment entry events per female reference population"
+counterfactual_manifest = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\manifiesto_contrafactual.toml"
+counterfactual_reused = true
+display_scale = 100000
+display_units = "entry events per 100,000 reference women"
+experiment = "E1"
+figures_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261201T160239491Z"
+flow = "q_vac(t)=u_y*Sf(t)"
+initial_counter = 0.0
+initial_vf_excluded = 0.5291278965731175
+initial_year = 2024
+integrator = "Vern9(lazy=false); original annual reintegrar; separate scalar postprocessing only"
+interpretation = "Entry events; neither administered doses nor identified unique women"
+julia_version = "1.13.4"
+method = "Composite Simpson on accepted saved Sf, independently checked with scalar Vern9 on fixed-policy dense replay and Vf stock balance"
+optimizer_used = false
+rate_units = "year^-1; demographic weighting already included; no additional w_f factor"
+regenerate_command = "julia --project=. Tr4/graficar_control.jl E1"
+state_units = "normalized female reference population"
+subintervals_per_year = 1
+terminal_year = 2041
+time_convention = "t=year-2016; annual [y-2016,y-2015]; fixed u_y at both quadrature endpoints"
+
+[output_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contador_E1_20261201T160239491Z\\comprobacion_integrales.csv" = "d8766eca0c5828a87ecc1a46b58ca9e4bb5d40dfd78d43a57daafaa080857b79"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contador_E1_20261201T160239491Z\\vacunaciones_anuales.csv" = "36f99ab0d6027008be86be52e69f26929d9fd87b433d01f3c6350e7c00c4f937"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contador_E1_20261201T160239491Z\\vacunaciones_contrafactual.csv" = "dc3cbe9b3eb7cf3ab8c7267f9ca63804cbcae4b9b1df4f752283d5fca32ef128"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contador_E1_20261201T160239491Z\\validacion_contador.toml" = "ae72304190425bfef70bd27f3ef4cc36209357e4e2408ed9a23693fa273bbbef"
+
+[source_and_code_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\..\\Manifest.toml" = "8204b6603fe132bac910bfc04fcb49f8b56e4798911e140ad3fc82a4eca3a73c"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\..\\Project.toml" = "43a28f1c647d6a5f9e908033e332e5936e3e1497b2cf77a7c1ed121e3f587903"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control.jl" = "a393cd0950c260bb8e732a31aae9089857f328e6ba30eb191b608e5b52096674"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\contador_vacunacion.jl" = "93e8cf487c9d7a219a3d76b51746385cd17601bb745f749ef38cdd37e94204f4"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\discretizacion_control.jl" = "8ef91e3ec2ead180ab149969bc76074db46ed6a2c4e6b0ad039ea71201739109"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\datos_control_f1_original.toml" = "2ab6855a9a6b6ab192dc9c28990c469067838a87dbeb91262f235841c81238cc"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\configuracion\\perfil.toml" = "72c76d958752b8afbb48d6128bbfbf44f9b3ca05d90e97c60568467185c27944"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\configuracion.toml" = "640fa87d402c91553524fc89b3c0214e4432c87d3352d95dfa9f580ac77cd0fc"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\contribuciones_costo.csv" = "a6f37a38a48fe6c6205fd9a730240e8d6d53e2789ccaf9c57e31e4ec0881a28e"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\control_anual.csv" = "5840f8d2cb9dde1bd5679aef7d7abe8213ec070f6bf4b9b450d43933f73b98c0"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\trayectoria_controlada.csv" = "6ae842e563f94bcbed31b8e3fa893c7a180bf29855227104a19e1ed9c17097a8"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\validacion.toml" = "d045c4578bd84390f5918b79c6b754098315cbeaaaf98d8efd04b4862c48127a"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\f0_f1.jl" = "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl" = "8ae99f373cb553788305126c054b39938c1c0ed8802244d26fb38f9a1583e7cc"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\manifiesto_contrafactual.toml" = "ee756fd16d70590e4dd98598a4af1b412da24ad4b86c00a111c3325ac91dba96"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\trayectoria_sin_vacunacion.csv" = "2240913aff37452c4b25ead0611aaf0758fe55d7481a2a1fcd0ad3691c8941c6"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados_control.jl" = "1cb953660775a782a80d88533743dd2843c835ec30cf8170b8b99adc43eaa8bb"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\tr4_control_directo.jl" = "2f2b1ca1595dece2b8afb71645d13f174260a896386f38800da159c1735feeb0"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\validacion_control.jl" = "52f8b02dc8c3db2dc9fbb5497523e15a0484add5f9473a1094148561e3b1c69b"

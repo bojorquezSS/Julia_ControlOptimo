@@ -1,0 +1,78 @@
+﻿[
+    {
+        "ruta":  "Tr4\\f0_f1.jl",
+        "sha256":  "47477AF74B091868028395C203A4F0073F1AD920C771A914E3341A9235175C99"
+    },
+    {
+        "ruta":  "Tr4\\configuracion_control.jl",
+        "sha256":  "67822876FDD5BB282108AA7B430203B76FE2B026D2870F4AA2C3A80057C9A7F5"
+    },
+    {
+        "ruta":  "Tr4\\tr4_control_directo.jl",
+        "sha256":  "5065D9E1256FC1D3892969958D5091F551A065272E07D2BD7A9C54498424EE23"
+    },
+    {
+        "ruta":  "Tr4\\graficar_control.jl",
+        "sha256":  "6E28F081144D0051554E12481C0DBA4469A58E0D9E4D5B6452AF20AF2366BD55"
+    },
+    {
+        "ruta":  "Tr4\\ejecutar_control.ps1",
+        "sha256":  "93B73B0E68D4335555DF1AFD6E8CFB375BFD779B88DCA82701DB6B2E999B4C82"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\generar_referencia_python.py",
+        "sha256":  "75B2B98395DFB7797FAD181411936F31AA3E92FF1DA7C4836EEF7F9A6C42D97B"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\runtests.jl",
+        "sha256":  "3E759A7F9836928427617B70F571B92DFE3D28119AED1978D17E9975E04D59B6"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\ejecutar_pruebas.ps1",
+        "sha256":  "0F3F459727B7872192648F4E990AE7289DA0E857AEEB3E0EEE4B7D8E924FE00D"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\referencia_python.toml",
+        "sha256":  "83B668FAF87BF0C9D8589DE41596E84CFDD441E12820461D4D8CA95129444D78"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\comparaciones_python_julia.csv",
+        "sha256":  "F81D8E49FF70EDE141EF639BFAE2979EB37625089BC1641FAF61296C5447C098"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\resumen_validacion.toml",
+        "sha256":  "4790D5A8CFFE92CD11273ACBE85EACAA58335DBF91A01AD56E510F191D67E3CE"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\preparar_datos_control.py",
+        "sha256":  "B1A455C925AA9010514C0CB25A711F0A4C4E673A2FCF76672763A9AB7BA1CEAD"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\datos_control_f1.toml",
+        "sha256":  "1E16C113E14DCF1DC818E73ADD2CDD485F012D8B85B5AAD848F6A364E6430306"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\validar_solucion_control.jl",
+        "sha256":  "291354CEFC470FF22ECF1553E1AA2D13CB95787B7A4F97D577A0BAEAD02974BF"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\pruebas_control.jl",
+        "sha256":  "F2A396B6E694E078780067FD2DC6242B642989835F126999D1961A6E7A21506F"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\auditar_resultado_control.jl",
+        "sha256":  "F685BFD41B53478C050653810B320967117E274CB0CFE6CA7DDD71FAF75448A6"
+    },
+    {
+        "ruta":  "Tr4\\pruebas\\regresion_e1_e2.jl",
+        "sha256":  "01F76FE60F7ED46C37578E418E97F9946E143135D5A75D8A36DBB66F4560992E"
+    },
+    {
+        "ruta":  "Project.toml",
+        "sha256":  "43A28F1C647D6A5F9E908033E332E5936E3E1497B2CF77A7C1ED121E3F587903"
+    },
+    {
+        "ruta":  "Manifest.toml",
+        "sha256":  "8204B6603FE132BAC910BFC04FCB49F8B56E4798911E140AD3FC82A4ECA3A73C"
+    }
+]

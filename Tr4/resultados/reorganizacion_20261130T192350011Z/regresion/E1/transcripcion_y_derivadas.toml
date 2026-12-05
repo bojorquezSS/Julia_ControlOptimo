@@ -1,0 +1,12 @@
+controles_independientes = 17
+puntos_comparados = 2
+restricciones = 639
+variables_completas = 638
+variables_nlp = 638
+
+[diferencias]
+gradiente = 0.0
+hessiano = 0.0
+jacobiano = 0.0
+objetivo = 0.0
+restricciones = 0.0

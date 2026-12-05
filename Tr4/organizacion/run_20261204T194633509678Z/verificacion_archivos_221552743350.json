@@ -1,0 +1,80 @@
+{
+  "accepted": true,
+  "original_files": 737,
+  "unchanged_bytes": 577,
+  "moved_files": 347,
+  "checked_scientific_files": 282,
+  "J2_paths_preserved": 109,
+  "metadata_or_code_changed": 160,
+  "syntax_files_checked": 310,
+  "math_definitions": [
+    {
+      "function": "flujos_nuevos",
+      "canonical": "J1/problema_control.jl",
+      "identical": true
+    },
+    {
+      "function": "componentes_costo",
+      "canonical": "J1/problema_control.jl",
+      "identical": true
+    },
+    {
+      "function": "dinamica_mayer",
+      "canonical": "J1/problema_control.jl",
+      "identical": true
+    },
+    {
+      "function": "construir_problema",
+      "canonical": "J1/problema_control.jl",
+      "identical": true
+    },
+    {
+      "function": "referencia_anual",
+      "canonical": "J2/configuracion_control.jl",
+      "identical": true
+    },
+    {
+      "function": "tasa_aplicada",
+      "canonical": "J2/configuracion_control.jl",
+      "identical": true
+    },
+    {
+      "function": "validar_controles",
+      "canonical": "J2/configuracion_control.jl",
+      "identical": true
+    },
+    {
+      "function": "flujos_j2",
+      "canonical": "J2/configuracion_control.jl",
+      "identical": true
+    },
+    {
+      "function": "dinamica_diagnostica!",
+      "canonical": "J2/configuracion_control.jl",
+      "identical": true
+    },
+    {
+      "function": "dinamica_mayer",
+      "canonical": "J2/problema_optimo.jl",
+      "identical": true
+    },
+    {
+      "function": "construir_problema",
+      "canonical": "J2/problema_optimo.jl",
+      "identical": true
+    },
+    {
+      "function": "preparar_nlp",
+      "canonical": "J2/discretizacion_optimizacion.jl",
+      "identical": true
+    },
+    {
+      "function": "resolver",
+      "canonical": "J2/discretizacion_optimizacion.jl",
+      "identical": true
+    }
+  ],
+  "failures": [],
+  "simulations_executed": false,
+  "optimizers_executed": false
+}

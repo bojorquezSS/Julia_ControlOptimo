@@ -1,0 +1,42 @@
+accepted = true
+counterfactual_total = 0.0
+final_sum_error = 1.1102230246251565e-16
+max_adaptive_quadrature_error = 1.6653345369377348e-15
+max_conversion_error = 2.7755575615628914e-17
+max_coverage_roundtrip_error = 0.0
+max_refined_quadrature_error = 1.4988010832439613e-15
+max_saved_trajectory_error = 0.0
+max_vf_balance_error = 7.230327447871332e-15
+normalized_total = 0.5788237152682234
+optimizer_used = false
+total_per_100000 = 57882.37152682234
+
+[checks]
+accepted_sources = true
+annual_constant_controls = true
+annual_integral_matches_adaptive_quadrature = true
+annual_integral_matches_vf_balance = true
+conversion_per_100000 = true
+coverage_and_units_verified = true
+final_equals_annual_sum = true
+historical_sources_unchanged = true
+initial_counter_zero = true
+initial_state_identical = true
+mayer_still_nine_states = true
+nonnegative_and_nondecreasing = true
+quadrature_refinement_reproducible = true
+saved_trajectory_reproduced = true
+sources_and_code_unchanged = true
+zero_control_counter_exactly_zero = true
+
+[tolerances]
+conversion_atol = 1.4210854715202004e-14
+counter_atol = 1.0e-10
+counter_rtol = 1.0e-8
+coverage_atol = 1.0e-13
+integration_atol = 1.0e-13
+integration_rtol = 1.0e-11
+refined_samples_per_year = 400
+rule = "abs(error_y) <= counter_atol + counter_rtol*abs(adaptive_integral_y)"
+samples_per_year = 200
+state_tolerance = 1.0e-7

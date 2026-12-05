@@ -1,0 +1,27 @@
+E1_saved_cost_difference = 0.0
+E1_source = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+E2_accepted = false
+E2_quadrature_accumulator_error = 1.2789769243681803e-13
+E2_saved_accumulator_increment = 12.8697558151261
+E2_source = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z"
+comparison_status = "Comparación diagnóstica: E2 NO aceptado"
+cost_E1_common = 9.113930311734087
+cost_E2_common = 12.869755815126227
+cost_reduction_percent_vs_E1 = -41.209723740772475
+different_2024_states = true
+figures_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z\\figuras"
+full_horizon_objectives_compared = false
+global_optimality_claimed = false
+historical_E2_label = "2016–2023 contrafactual; no histórico observado"
+period = "2024–2040; t=[8,25]"
+quadrature = "Simpson sobre CSV guardados; 200 subintervalos/año; proveedores fijados por intervalo"
+source_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\control_anual.csv", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\trayectoria_controlada.csv", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z\\validacion.toml", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\control_anual.csv", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\trayectoria_controlada.csv", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\validacion.toml", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z\\datos_control_f1.toml", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\comparar_experimentos.jl"]
+source_sha256 = ["5840f8d2cb9dde1bd5679aef7d7abe8213ec070f6bf4b9b450d43933f73b98c0", "6ae842e563f94bcbed31b8e3fa893c7a180bf29855227104a19e1ed9c17097a8", "d045c4578bd84390f5918b79c6b754098315cbeaaaf98d8efd04b4862c48127a", "9f0fcc356ace6d21486b40160bb6c3a2a98813a442a3f0b6da44d35c2fa11d1c", "46072cb31896d6529c1000d83e1cc48609cffca353c3abf0f51390347f832198", "b3acf8b5cf48dd4dcbbf5015b0f67511169c1a445d8d2c856bdad1b9ec438ba0", "8b8c44e5ad3a7c64f5a2026477c69735845e1d2ced00d64d59b721aa65eb1b26", "861db052cc2462b629ca60fd8a37997a5a88d9088a826692eaeec39c2009891d"]
+
+[weights]
+A_C = 1.0
+A_H = 3.0
+A_If = 10.0
+A_Im = 10.0
+A_L = 3.0
+B = 6.0

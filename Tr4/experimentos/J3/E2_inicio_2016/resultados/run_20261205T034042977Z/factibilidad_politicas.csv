@@ -1,0 +1,6 @@
+policy,feasible_for_J3,violation_years,maximum_excess
+u_menos1,true,,0.0
+u_cero,true,,0.0
+u_mas1,false,2016;2017,0.13321923835379657
+J2_aceptada,false,2016,0.020018065681079222
+J3_optimizada,true,,0.0

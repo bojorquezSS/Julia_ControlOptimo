@@ -1,0 +1,132 @@
+julia_version = "1.13.4"
+optimizer_used = false
+passed = true
+test_counts = "Test.TestCounts(true, 0, 0, 0, 0, 26774, 0, 0, 0, \"2m20.5s\")"
+
+[E1]
+error_reintegracion_entre_versiones = 0.0
+referencia = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+
+    [E1.transcripcion]
+    controles_independientes = 17
+    puntos_comparados = 2
+    restricciones = 639
+    variables_completas = 638
+    variables_nlp = 638
+
+        [E1.transcripcion.diferencias]
+        gradiente = 0.0
+        hessiano = 0.0
+        jacobiano = 0.0
+        objetivo = 0.0
+        restricciones = 0.0
+
+    [E1.validacion]
+    accepted = true
+    cost_tolerance = 9.213930311734088e-6
+    independent_annual_controls = 17
+    independent_cost_integral = 9.113930311734087
+    max_control_violation = 0.0
+    max_cost_component_error = 0.0
+    max_population_error = 1.7763568394002505e-15
+    max_saved_trajectory_error = 0.0
+    max_state_reintegration_error = 4.706406753207659e-8
+    mayer_terminal_z = 9.113930313476336
+    optimizer_used = false
+    reference_results = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+    saved_optimizer_status = "first_order"
+    state_tolerance = 1.0e-7
+    subintervals_per_year = 1
+    temporal_roundoff_tolerance = 0.0
+
+        [E1.validacion.checks]
+        accepted_reference = true
+        accumulator_initial_zero = true
+        annual_controls = true
+        control_bounds = true
+        direct_nodes = true
+        initial_state = true
+        mayer_matches_integral = true
+        populations_conserved = true
+        protected_sources = true
+        reintegrated_mayer = true
+        requested_mesh = true
+        saved_components = true
+        saved_cost = true
+        saved_trajectory = true
+        states_nonnegative = true
+        trajectory_times = true
+
+        [E1.validacion.cost_components]
+        CC = 0.00253632036362781
+        HPV_f = 0.11150368110670444
+        HPV_m = 8.620669247948262
+        HSIL = 0.00949363744833074
+        LSIL = 0.056984522287752734
+        vacunacion = 0.3127429025794079
+
+[E2]
+error_reintegracion_entre_versiones = 0.0
+referencia = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados"
+
+    [E2.transcripcion]
+    controles_independientes = 25
+    puntos_comparados = 3
+    restricciones = 3710
+    variables_completas = 3709
+    variables_nlp = 3634
+
+        [E2.transcripcion.diferencias]
+        gradiente = 0.0
+        gradiente_direccional = 0.0
+        hessiano = 0.0
+        hessiano_direccional = 6.776263578034403e-21
+        jacobiano = 0.0
+        jacobiano_direccional = 2.7755575615628914e-16
+        objetivo = 0.0
+        restricciones = 0.0
+        violacion_restricciones_guardadas = 2.311228985973912e-11
+
+    [E2.validacion]
+    accepted = true
+    cost_tolerance = 2.183284305743828e-5
+    independent_annual_controls = 25
+    independent_cost_integral = 21.73284305743828
+    max_control_violation = 0.0
+    max_cost_component_error = 0.0
+    max_population_error = 8.881784197001252e-16
+    max_saved_trajectory_error = 0.0
+    max_state_reintegration_error = 6.755503934030571e-10
+    mayer_terminal_z = 21.73284305817066
+    optimizer_used = false
+    reference_results = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados"
+    saved_optimizer_status = "first_order"
+    state_tolerance = 1.0e-7
+    subintervals_per_year = 4
+    temporal_roundoff_tolerance = 4.440892098500626e-14
+
+        [E2.validacion.checks]
+        accepted_reference = true
+        accumulator_initial_zero = true
+        annual_controls = true
+        control_bounds = true
+        direct_nodes = true
+        initial_state = true
+        mayer_matches_integral = true
+        populations_conserved = true
+        protected_sources = true
+        reintegrated_mayer = true
+        requested_mesh = true
+        saved_components = true
+        saved_cost = true
+        saved_trajectory = true
+        states_nonnegative = true
+        trajectory_times = true
+
+        [E2.validacion.cost_components]
+        CC = 0.004510150591363397
+        HPV_f = 0.245761689963024
+        HPV_m = 16.800872379163415
+        HSIL = 0.01757871057645836
+        LSIL = 0.11439877192865719
+        vacunacion = 4.549721355215361

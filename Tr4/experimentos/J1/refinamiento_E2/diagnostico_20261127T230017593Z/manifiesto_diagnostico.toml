@@ -1,0 +1,14 @@
+acceptance_tolerances_changed = false
+controls_sha256 = "9f0fcc356ace6d21486b40160bb6c3a2a98813a442a3f0b6da44d35c2fa11d1c"
+controls_unchanged = true
+core_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\refinar_e2.jl"
+core_sha256 = "35ea983579842dc1a40d70f242154ce44e23578ed3f544cae769ccc1bae2bdea"
+fixed_control_errors = [2.139336436224326e-6, 4.4810628097025074e-8, 6.755505044253596e-10]
+maximum_difference_GL3_and_original_collocation = 1.1102230246251565e-15
+newton_stage_residual_tolerance = 1.0e-13
+observed_orders = [5.577178622705643, 6.051633508187069]
+optimizer_used = false
+original_candidate = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\..\\E2_inicio_2016\\resultados\\run_20261127T214752670Z"
+script_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\diagnostico_malla.jl"
+script_sha256 = "ce2deb007b7eeca79408bf8d2b672317dd0ab8d20529a561f7fd98c3ab24561b"
+source_hashes_unchanged = true

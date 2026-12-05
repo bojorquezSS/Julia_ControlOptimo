@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "protected_files_unchanged": 445,
+  "historical_original_hashes_verified": 21,
+  "original_figures_experiment": "E1_inicio_2024",
+  "original_figures_run": "run_20261127T191411799Z",
+  "optimizer_used": false,
+  "numerical_integration_used": false,
+  "modified_active_code": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl"
+  ],
+  "previous_graphic_code_sha256": "6e28f081144d0051554e12481c0dba4469a58e0d9e4d5b6452af20af2366bd55",
+  "current_graphic_code_sha256": "54334eb8219d40aba6f6c69088a2615219fd3597accea3cd89ba3dccc67a5c1f",
+  "presentation_tests": {
+    "integration_used": false,
+    "optimizer_used": false,
+    "passed": true,
+    "test_counts": "Test.TestCounts(true, 152, 0, 0, 0, 0, 0, 0, 0, \"3.1s\")",
+    "E1": {
+      "annual_controls": 17,
+      "cost_total": 9.113930311734087,
+      "displayed_percentage_sum": 99.999,
+      "percentage_sum": 100.00000000000001,
+      "reference": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z",
+      "percentages": {
+        "CC": 0.02782905153841614,
+        "HPV_f": 1.2234423272157857,
+        "HPV_m": 94.58783371263267,
+        "HSIL": 0.10416622821997863,
+        "LSIL": 0.6252464122354081,
+        "Vaccination": 3.431482268157732
+      },
+      "values": {
+        "CC": 0.00253632036362781,
+        "HPV_f": 0.11150368110670444,
+        "HPV_m": 8.620669247948262,
+        "HSIL": 0.00949363744833074,
+        "LSIL": 0.056984522287752734,
+        "Vaccination": 0.3127429025794079
+      }
+    },
+    "E2": {
+      "annual_controls": 25,
+      "cost_total": 21.73284305743828,
+      "displayed_percentage_sum": 100.0,
+      "percentage_sum": 99.99999999999999,
+      "reference": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\resultados",
+      "percentages": {
+        "CC": 0.020752694801335497,
+        "HPV_f": 1.130830831996965,
+        "HPV_m": 77.3063714432574,
+        "HSIL": 0.08088546229317141,
+        "LSIL": 0.5263865920639549,
+        "Vaccination": 20.934772975587165
+      },
+      "values": {
+        "CC": 0.004510150591363397,
+        "HPV_f": 0.245761689963024,
+        "HPV_m": 16.800872379163415,
+        "HSIL": 0.01757871057645836,
+        "LSIL": 0.11439877192865719,
+        "Vaccination": 4.549721355215361
+      }
+    }
+  },
+  "visual_review": {
+    "all_six_images_reviewed": true,
+    "english_text_and_eight_titles": true,
+    "state_scale_per_100000": true,
+    "year_only_on_bottom_axes": true,
+    "legends_outside_curves_and_not_clipped": true,
+    "font_and_superscript_units_complete": true,
+    "linear_cost_scale_and_detail_panel": true,
+    "cost_values_and_percentages_readable": true
+  },
+  "experiments": {
+    "E1": {
+      "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T215631187Z",
+      "manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E1_20261130T215631187Z\\manifiesto_figuras.toml",
+      "dimensions": {
+        "estados_epidemiologicos.png": [
+          2400,
+          2400
+        ],
+        "control_anual.png": [
+          2100,
+          1424
+        ],
+        "contribuciones_costo.png": [
+          2700,
+          1200
+        ]
+      },
+      "image_hashes": {
+        "contribuciones_costo.png": "afd8457c73990ed6de5075691c3fff3363820ae9c3b86badcf6c1c9c0123647f",
+        "control_anual.png": "4c4dc44a771f06ab5321f7f55beae3db84fd5e081f9f7b908b754aa9c1cc4cc6",
+        "estados_epidemiologicos.png": "dae39e774568a893217384160059032974ef8d94b37b9293fc8108dcf0edfbc2"
+      },
+      "cost_total": 9.113930311734087,
+      "percentage_sum": 100.0,
+      "displayed_percentage_sum": 99.999
+    },
+    "E2": {
+      "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T215631921Z",
+      "manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E2_20261130T215631921Z\\manifiesto_figuras.toml",
+      "dimensions": {
+        "estados_epidemiologicos.png": [
+          2400,
+          2400
+        ],
+        "control_anual.png": [
+          2100,
+          1424
+        ],
+        "contribuciones_costo.png": [
+          2700,
+          1200
+        ]
+      },
+      "image_hashes": {
+        "contribuciones_costo.png": "764ae124cf34f1689820afc01b6fc507e9298f2a1a54509a03d5ee5dcfdf75a6",
+        "control_anual.png": "4345d481abbcbb8f252007e8aaae1cdd66048ab6835b32794bf273c8afea34b5",
+        "estados_epidemiologicos.png": "e9c64ec8a0cbf62171bf624fe4632d7b9c89c1577cf7674a08329454b7576a4f"
+      },
+      "cost_total": 21.73284305743828,
+      "percentage_sum": 100.0,
+      "displayed_percentage_sum": 100.0
+    }
+  },
+  "pixel_color_checks": {
+    "original_blue_rgb": [
+      0,
+      155,
+      250
+    ],
+    "vaccinated_green_rgb": [
+      124,
+      179,
+      66
+    ],
+    "passed": true
+  }
+}

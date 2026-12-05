@@ -1,0 +1,3 @@
+subintervals_per_year,intervals,independent_controls,iterations,mayer_cost,reintegrated_cost,state_error,cost_state_error,counter_error,independent_capacity_violation,control_change,cost_change,numerically_accepted
+4.0,100.0,25.0,24.0,10.698306373626771,10.69830637291711,6.840041866240654e-10,2.7677346525756263e-9,4.431718880759661e-12,0.0,Inf,Inf,1.0
+8.0,200.0,25.0,32.0,10.69830637292145,10.698306372910526,1.0592478283388829e-11,4.288575050637178e-11,7.001343949042393e-14,0.0,6.337931568456412e-11,6.583178446817328e-12,1.0

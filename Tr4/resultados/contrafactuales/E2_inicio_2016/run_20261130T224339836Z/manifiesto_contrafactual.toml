@@ -1,0 +1,42 @@
+annual_rates = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+definition = "u(t)=0; same optimal initial state and temporal providers"
+experiment = "E2"
+fingerprint = "be6f67c13e55b9f1fae02043559beca9a57bb562edda0fc9256435cbd07c667c"
+initial_state = [0.9937866589361608, 0.0, 4.729309105847177e-20, 0.005731222156955274, 0.0001641189068838744, 0.00031800000000000003, 0.95, 0.05]
+integrator = "Vern9(lazy=false); annual segments"
+optimizer_used = false
+saved_zero_vaccination_cost = 35.364425965860484
+trajectory_sha256 = "99aa520eed8022d4e11633e2991f5988aa4b3545c3a218821c0bf73b0bfaaa21"
+zero_vaccination_cost = 35.36442596586011
+
+[checks]
+initial_state_identical = true
+matches_saved_zero_vaccination_cost = true
+original_sources_unchanged = true
+populations_conserved = true
+states_finite = true
+states_nonnegative = true
+zero_annual_rates = true
+
+[signature]
+atol = 1.0e-13
+initial_state = [0.9937866589361608, 0.0, 4.729309105847177e-20, 0.005731222156955274, 0.0001641189068838744, 0.00031800000000000003, 0.95, 0.05]
+rtol = 1.0e-11
+samples_per_year = 200
+snapshot_sha256 = "1e16c113e14dcf1dc818e73add2cdd485f012d8b85b5aad848f6a364e6430306"
+start_year = 2016
+terminal_year = 2041
+
+    [signature.scientific_code_sha256]
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control.jl" = "a393cd0950c260bb8e732a31aae9089857f328e6ba30eb191b608e5b52096674"
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\f0_f1.jl" = "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99"
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\tr4_control_directo.jl" = "2f2b1ca1595dece2b8afb71645d13f174260a896386f38800da159c1735feeb0"
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\validacion_control.jl" = "52f8b02dc8c3db2dc9fbb5497523e15a0484add5f9473a1094148561e3b1c69b"
+
+    [signature.weights]
+    A_C = 1.0
+    A_H = 3.0
+    A_If = 10.0
+    A_Im = 10.0
+    A_L = 3.0
+    B = 6.0

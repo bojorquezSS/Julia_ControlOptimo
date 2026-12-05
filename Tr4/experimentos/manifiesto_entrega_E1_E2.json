@@ -1,0 +1,69 @@
+{
+  "verified_time_utc": "2026-11-27T21:59:27.015955+00:00",
+  "protected_originals": 21,
+  "protected_originals_unchanged": true,
+  "archives": {
+    "E1_inicio_2024": {
+      "verified_copies": 42,
+      "immutable_runtime_inputs": 36,
+      "all_hashes_match": true
+    },
+    "E2_inicio_2016": {
+      "verified_copies": 31,
+      "immutable_runtime_inputs": 37,
+      "all_hashes_match": true
+    }
+  },
+  "regression_tests": {
+    "E1_unchanged": 567,
+    "E2_calendar_and_initial_state": 128,
+    "additional_audit": 7
+  },
+  "regression_optimizer_used": false,
+  "E1_reoptimized": false,
+  "E2_optimizations_performed": 1,
+  "E2_accepted": false,
+  "E2_status": "first_order",
+  "E2_failed_original_checks": [
+    "annual_control",
+    "states_match_reintegration"
+  ],
+  "E2_grid_roundoff": 1.7763568394002505e-15,
+  "E2_state_error": 2.139336436224326e-06,
+  "E2_state_tolerance": 1e-07,
+  "E2_annual_degrees_of_freedom": 25,
+  "code_identity_E1": "Coincide con manifiesto añadido después de ejecutar; no certifica los bytes en el instante de resolución",
+  "code_identity_E2": "Código y fuentes congelados y verificados antes y después de la ejecución",
+  "scientific_parameters_changed": false,
+  "objective_changed": false,
+  "validation_tolerances_changed": false,
+  "helper_paths": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\preservar_experimentos.py",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\preparar_e2.py",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\instalar_reproduccion.py",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\lanzador_experimento.jl",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\comparar_experimentos.jl",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\auditar_e2_sin_optimizar.jl",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\graficas_comparacion_agrupadas.jl",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\resumir_resultados.py",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\verificacion_final.py",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\regresion_e1_e2.jl"
+  ],
+  "helper_sha256": [
+    "208260298023062678ad75d223a7133343d8ffd2231a214f1ee9f802ef39bdc2",
+    "206edeffb8e3e55ed0ced8ef4964bac5c268aea71a7b7c89b85683647b2f8619",
+    "022ebba1c6868439535a041fa1bcf7d710ef8ee73f02fa20f3692020bcb79bb0",
+    "2d43d7dfe940a5338848f0216260207cba2d1bf07da7abcbab8cc0be9badfc79",
+    "861db052cc2462b629ca60fd8a37997a5a88d9088a826692eaeec39c2009891d",
+    "202d9a4d9e366b6c80c2fb3a9e4c26e40871bf8e2bb4164fb1f831a1c4fa77a4",
+    "e7af0d8f92e8141a5750c0e7af4b7d4fcf01da9f8dca520396f9f9262040c292",
+    "f5c757f401c5388e17ea1e3f9e88ed85fb53cfdc2cf53b6fc00eb79e1b9cc33d",
+    "917960821683ea7637bd5c2997eff636975c10e17b392e6f55ea37f9d8ea1799",
+    "01f76fe60f7ed46c37578e418e97f9946e143135d5a75d8a36dbb66f4560992e"
+  ],
+  "E1_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z",
+  "E2_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z",
+  "comparison": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040\\run_20261127T215101531Z",
+  "comparison_status": "diagnóstica; E2 no aceptado",
+  "global_optimality_claimed": false
+}

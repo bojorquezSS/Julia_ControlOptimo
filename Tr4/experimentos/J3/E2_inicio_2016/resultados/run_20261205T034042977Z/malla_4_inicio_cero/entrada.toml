@@ -1,0 +1,27 @@
+backend = "manual"
+bound_relax_factor = 0.0
+capacity_bounds_relaxed = false
+capacity_tolerance_for_validation = 1.0e-8
+independent_controls = 25
+initial_controls = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+max_iter = 1000
+seed_bound_violation = 0.0
+seed_capacity_violation = 0.0
+seed_constraint_violation = 8.881784197001252e-16
+seed_newton_residual = 4.440892098500626e-16
+subintervals_per_year = 4
+tol = 1.0e-10
+
+[derivatives]
+accepted = true
+annual_capacity_constraints = 25
+constraints = 4035
+independent_controls = 25
+variables = 4035
+
+    [derivatives.metrics]
+    capacity_hessian_error = 0.0
+    capacity_jacobian_error = 0.0
+    gradient_error = 0.0
+    hessian_error = 1.0339757656912846e-24
+    jacobian_error = 2.168404344971009e-18

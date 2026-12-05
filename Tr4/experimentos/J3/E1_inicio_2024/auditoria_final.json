@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "protected_files": 896,
+  "changed_or_missing": [],
+  "optimization_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J3\\E1_inicio_2024\\resultados\\run_20261205T025325007Z",
+  "figure_paths": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\epidemiological_states.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\epidemiological_states.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\optimal_control_and_vaccination_rate.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\optimal_control_and_vaccination_rate.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\cost_contributions.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\cost_contributions.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\policy_comparison.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\policy_comparison.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\cumulative_vaccinations.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\cumulative_vaccinations.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\annual_vaccinations_vs_capacity.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E1_inicio_2024\\run_20261205T025325007Z\\annual_vaccinations_vs_capacity.pdf"
+  ],
+  "minimum_counter_increment_including_stages": 0.0014046080496206148,
+  "minimum_capacity_multiplier": 8.117038019777648e-11,
+  "maximum_capacity_multiplier": 1.1579996714209804e-10,
+  "capacity_tolerance": 1e-08,
+  "capacity_bounds_relaxed": false,
+  "J3_E2_implemented": false
+}

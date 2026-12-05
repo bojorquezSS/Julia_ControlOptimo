@@ -1,0 +1,24 @@
+{
+  "accepted_sources_verified": true,
+  "original_rates_and_coverages_preserved": true,
+  "exact_decimal_conversion_and_inverse": true,
+  "population_reference_fixed": true,
+  "annual_sum_matches_cumulative_with_original_tolerance": true,
+  "max_cumulative_difference_normalized": "2.039E-16",
+  "max_cumulative_difference_mx": "6.9054295094E-9",
+  "female_states_preserved_and_scaled": true,
+  "male_results_not_scaled": true,
+  "counterfactual_initial_state_identical": true,
+  "original_counter_tolerances": {
+    "conversion_atol": 1.4210854715202004e-14,
+    "counter_atol": 1e-10,
+    "counter_rtol": 1e-08,
+    "coverage_atol": 1e-13,
+    "integration_atol": 1e-13,
+    "integration_rtol": 1e-11,
+    "refined_samples_per_year": 400,
+    "rule": "abs(error_y) <= counter_atol + counter_rtol*abs(adaptive_integral_y)",
+    "samples_per_year": 200,
+    "state_tolerance": 1e-07
+  }
+}

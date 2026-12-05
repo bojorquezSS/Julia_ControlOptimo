@@ -1,0 +1,8 @@
+subintervals_per_year = 4
+previous_results = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z\\resultados"
+previous_controls_sha256 = "855179edaeec906f37334d43a485bef89e0d47f7e742216bdf01490f853c1162"
+solver = "Ipopt"
+method = "gauss_legendre_3"
+independent_controls = 25
+state_acceptance_tolerance = 1e-7
+initialization = "tasas previas reintegradas; no se inicializan multiplicadores"

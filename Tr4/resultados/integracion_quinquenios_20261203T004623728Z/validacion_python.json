@@ -1,0 +1,22 @@
+{
+  "estructura_valida": true,
+  "tablas": 4,
+  "anios": 25,
+  "quinquenios": 7,
+  "valores": 700,
+  "sumas_coinciden": true,
+  "series_comparables_coinciden": true,
+  "comparaciones": 200,
+  "fuentes_sha256": {
+    "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\demography_quinquenios.py": "1392fd9ea2e983df8f2d432e354e401fed2e6266acc2a41b4b1bfeb8936f292f",
+    "G:\\Mi unidad\\4 - Simulación\\Python_HPV\\src\\hpv\\parameters\\demography.py": "e96b76e3c60fc6ab87471792f53c62fd319438d562ac3e857c2f590758db087e",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\datos_control_f1.toml": "1e16c113e14dcf1dc818e73add2cdd485f012d8b85b5aad848f6a364e6430306",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\exportar_quinquenios.py": "3fde6654fc7cf08b9111fc8c7b09607a9e89c746d831bfc5ecc2c117a5508f46"
+  },
+  "discrepancias": {
+    "('femenino', 'poblacion')": [],
+    "('masculino', 'poblacion')": [],
+    "('femenino', 'defunciones')": [],
+    "('masculino', 'defunciones')": []
+  }
+}

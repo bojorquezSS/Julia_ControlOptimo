@@ -1,0 +1,15 @@
+accepted = true
+cost_reproduction_error = 0.0
+figure_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\epidemiological_states.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\epidemiological_states.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\optimal_control_and_vaccination_rate.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\optimal_control_and_vaccination_rate.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\cost_contributions.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\cost_contributions.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\policy_comparison.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\policy_comparison.pdf", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\cumulative_vaccinations.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E1_inicio_2024\\run_20261204T172208796Z\\cumulative_vaccinations.pdf"]
+optimizer_used = false
+source_accepted_run = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E1_inicio_2024\\optimizacion\\resultados\\run_20261204T170145231Z"
+source_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E1_inicio_2024\\optimizacion\\regenerar_figuras.jl", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E1_inicio_2024\\optimizacion\\figuras_j2.jl"]
+source_sha256 = ["da33f89ee17850c14c3b44c0021978f0a72e4a4cb3e90387f7df0cfa5110bb1b", "2c0b29edc685c464cc21205ceb40350e32a4d62c79cc9a10a4ff34fb1383f233"]
+source_validation_sha256 = "3b9c7d61a7ae963048b11e6d9e1d6b2f04233e2470afbe9b9f35aa366de7362f"
+
+[preservation]
+J2_E2_empty = true
+accepted = true
+added_outside_authorized_paths = []
+changed_or_missing = []
+checked_files = 681

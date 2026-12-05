@@ -1,0 +1,49 @@
+accepted = true
+cost_tolerance_original = 2.183284305743828e-5
+counterfactual_vaccination_total = 0.0
+max_counter_integral_error = 0.0
+max_counterfactual_trajectory_error = 0.0
+max_cumulative_error = 0.0
+max_independent_integral_error = 1.89306903486397e-13
+max_optimal_trajectory_error = 0.0
+new_figures_generated = false
+optimizer_used = false
+quadrature_note = "Both original tolerances preserved; annual endpoints use fixed u_y and annual_year=y"
+state_tolerance_original = 1.0e-7
+stored_normalized_total = 0.5788237152682234
+stored_total_per_100000 = 57882.37152682234
+sum_annual_normalized = 0.5788237152682233
+sum_vs_stored_roundoff = -1.1102230246251565e-16
+
+[checks]
+accepted_incidence_components = true
+accepted_sources = true
+annual_constant_controls = true
+annual_controls_exact = true
+annual_flow_integral = true
+counterfactual_cost = true
+counterfactual_zero = true
+cumulative_sum = true
+e2_mesh_four = true
+exact_original_csv_integrals = true
+figure_sources_consistent = true
+independent_quadrature_counterfactual = true
+independent_quadrature_optimal = true
+initial_states_identical = true
+nondecreasing_counter = true
+nonnegative_flows = true
+original_sources_unchanged = true
+saved_trajectories_reproduced = true
+scale_100000 = true
+
+[counter_tolerances_unchanged]
+conversion_atol = 1.4210854715202004e-14
+counter_atol = 1.0e-10
+counter_rtol = 1.0e-8
+coverage_atol = 1.0e-13
+integration_atol = 1.0e-13
+integration_rtol = 1.0e-11
+refined_samples_per_year = 400
+rule = "abs(error_y) <= counter_atol + counter_rtol*abs(adaptive_integral_y)"
+samples_per_year = 200
+state_tolerance = 1.0e-7

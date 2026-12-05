@@ -1,0 +1,27 @@
+{
+  "experiment": "E1",
+  "N_ref_f": 33866746,
+  "audit_source": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\manifiesto_auditoria.toml",
+  "optimal_reference": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z",
+  "counterfactual_manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\manifiesto_contrafactual.toml",
+  "source_sha256": {
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\vacunaciones_anuales.csv": "36f99ab0d6027008be86be52e69f26929d9fd87b433d01f3c6350e7c00c4f937",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\flujos_anuales.csv": "a569faabd756bed57e01b9252ab8105f82b49f0bec400606c8acd5afce199256",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\comparacion_flujos.csv": "97a12b0826031bdb287f503e7afcc967d55f9de1dba8f5acf92ec74320bdba2f",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\cuadratura_independiente.csv": "d815ce0a80d97d7c499be5e0efe2b45bed95374018355a2facc488fda6764153",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\indicadores_derivados.csv": "54386e5073429bda97c1205b880eaf68b78bdd11ea88a3ffcc4889d3a50ceb21",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\validacion_auditoria.toml": "50ff75a063ad0af6438e72e3833691e84ab70e273e0bdcb0b1ca6a08fbb390c3",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\parametros_y_metodo.toml": "40e02178f302ff1c600a7d7e5fad8d01e2995fcc91d226d2e3980546a1267460",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\manifiesto_auditoria.toml": "49165f6bd884325daa7a643593f2e245724cd585c049c64f7d67b53f4f8c3172"
+  },
+  "conversion": "MX_equivalent=N_ref_f*normalized; no additional w_y",
+  "trajectories_reintegrated": false,
+  "optimizer_called": false,
+  "figures_generated": false,
+  "output_sha256": {
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\poblacion_referencia\\run_20261201T212059409073Z\\E1_inicio_2024\\vacunaciones_mexico.csv": "de0e2d31bede5020582ff2fd707d2b67c16ad3790206f13926f161c0e3ae16ac",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\poblacion_referencia\\run_20261201T212059409073Z\\E1_inicio_2024\\flujos_femeninos_mexico.csv": "48fc460f57e04507b455de79cff3205f7625837223cca7351ae21482c22f9bac",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\poblacion_referencia\\run_20261201T212059409073Z\\E1_inicio_2024\\estados_femeninos_mexico.csv": "cc7d3fe2da6c390600ab251dc6bdb9baaac62a28ace992384e464fff9e2c11d4",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\poblacion_referencia\\run_20261201T212059409073Z\\E1_inicio_2024\\validacion_conversion.json": "c2422fbc8f71aa5866b1fb16ff9f831ee2d9629a9f3ac50f6b4db8e2b5720f84"
+  }
+}

@@ -1,0 +1,6 @@
+optimizer_used = false
+runtime_input_sha256 = "c628703b67007c1160fcbd2eebef332294f7448141fd3b41f2b902e86429ff93"
+script_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comprobar_reproduccion.jl"
+script_sha256 = "e77961196f69c768bc9bdd4c47a43383dcf13e07a974324ae169a6ca92b75447"
+source = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\preparacion_reproduccion_20261127T231206104894Z"
+tests_passed = 6

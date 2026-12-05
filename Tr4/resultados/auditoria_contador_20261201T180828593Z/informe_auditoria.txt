@@ -1,0 +1,90 @@
+Auditoría numérica Tr4: contador e incidencias acumuladas
+Sin nuevas optimizaciones ni figuras; todos los archivos previos permanecen intactos.
+
+E1_inicio_2024
+year | coverage_percent | u_per_year | annual_normalized | annual_per_100000 | cumulative_per_100000
+2024 | 16.733619 | 0.026415209 | 0.0123241237 | 1232.412374 | 1232.412374
+2025 | 15.072256 | 0.023638360 | 0.0110671785 | 1106.717854 | 2339.130228
+2026 | 13.455186 | 0.020937592 | 0.0098619125 | 986.191246 | 3325.321475
+2027 | 11.880953 | 0.018300750 | 0.0086928818 | 869.288184 | 4194.609658
+2028 | 10.363600 | 0.015766625 | 0.0075698100 | 756.980999 | 4951.590657
+2029 | 8.923297 | 0.013390151 | 0.0065117090 | 651.170905 | 5602.761562
+2030 | 7.573520 | 0.011203864 | 0.0055290299 | 552.902988 | 6155.664550
+2031 | 6.318720 | 0.009212363 | 0.0046207968 | 462.079684 | 6617.744234
+2032 | 5.165046 | 0.007422990 | 0.0037893422 | 378.934216 | 6996.678449
+2033 | 4.121053 | 0.005847443 | 0.0030411957 | 304.119574 | 7300.798024
+2034 | 3.186311 | 0.004471750 | 0.0023713317 | 237.133165 | 7537.931189
+2035 | 2.360712 | 0.003282198 | 0.0017756812 | 177.568121 | 7715.499310
+2036 | 1.649267 | 0.002277875 | 0.0012577126 | 125.771261 | 7841.270571
+2037 | 1.053599 | 0.001448486 | 0.0008163937 | 81.639374 | 7922.909945
+2038 | 0.578644 | 0.000791606 | 0.0004554318 | 45.543183 | 7968.453128
+2039 | 0.236250 | 0.000321357 | 0.0001886823 | 18.868234 | 7987.321362
+2040 | 0.041458 | 0.000056050 | 0.0000335689 | 3.356886 | 7990.678247
+
+flow | sex | optimal_per_100000 | counterfactual_per_100000 | avoided_per_100000
+vacunacion | female | 7990.678247412 | 0.000000000 | -7990.678247412
+If | female | 1115.036811067 | 1295.881894518 | 180.845083451
+Im | male | 86206.692479482 | 92905.437315733 | 6698.744836251
+LSIL | female | 1899.484076258 | 2101.394251971 | 201.910175712
+HSIL | female | 316.454581611 | 340.425333718 | 23.970752107
+CC | female | 253.632036363 | 270.503989424 | 16.871953061
+
+Razones normalizadas con referencia femenina común del modelo:
+{"avoided_flow": "If", "vaccination_normalized": "0.07990678247411734", "avoided_normalized": "0.0018084508345143704", "normalized_ratio": "44.18521142465838", "reference_status": "defined_same_female_model_reference", "absolute_interpretation": "absolute_population_mapping_not_available"}
+{"avoided_flow": "CC", "vaccination_normalized": "0.07990678247411734", "avoided_normalized": "0.00016871953061370652", "normalized_ratio": "473.6071881154572", "reference_status": "defined_same_female_model_reference", "absolute_interpretation": "absolute_population_mapping_not_available"}
+{"accepted": true, "cost_tolerance_original": 9.213930311734088e-06, "counterfactual_vaccination_total": 0.0, "max_counter_integral_error": 0.0, "max_counterfactual_trajectory_error": 0.0, "max_cumulative_error": 0.0, "max_independent_integral_error": 2.8657631823136853e-15, "max_optimal_trajectory_error": 0.0, "new_figures_generated": false, "optimizer_used": false, "quadrature_note": "Both original tolerances preserved; annual endpoints use fixed u_y and annual_year=y", "state_tolerance_original": 1e-07, "stored_normalized_total": 0.07990678247411735, "stored_total_per_100000": 7990.678247411735, "sum_annual_normalized": 0.07990678247411734, "sum_vs_stored_roundoff": -1.3877787807814457e-17, "checks": {"accepted_incidence_components": true, "accepted_sources": true, "annual_constant_controls": true, "annual_controls_exact": true, "annual_flow_integral": true, "counterfactual_cost": true, "counterfactual_zero": true, "cumulative_sum": true, "e2_mesh_four": true, "exact_original_csv_integrals": true, "figure_sources_consistent": true, "independent_quadrature_counterfactual": true, "independent_quadrature_optimal": true, "initial_states_identical": true, "nondecreasing_counter": true, "nonnegative_flows": true, "original_sources_unchanged": true, "saved_trajectories_reproduced": true, "scale_100000": true}, "counter_tolerances_unchanged": {"conversion_atol": 1.4210854715202004e-14, "counter_atol": 1e-10, "counter_rtol": 1e-08, "coverage_atol": 1e-13, "integration_atol": 1e-13, "integration_rtol": 1e-11, "refined_samples_per_year": 400, "rule": "abs(error_y) <= counter_atol + counter_rtol*abs(adaptive_integral_y)", "samples_per_year": 200, "state_tolerance": 1e-07}}
+
+E2_inicio_2016
+year | coverage_percent | u_per_year | annual_normalized | annual_per_100000 | cumulative_per_100000
+2016 | 52.575789 | 0.092083839 | 0.0874310629 | 8743.106287 | 8743.106287
+2017 | 48.341487 | 0.083662867 | 0.0729047333 | 7290.473331 | 16033.579618
+2018 | 44.565486 | 0.076163000 | 0.0615554827 | 6155.548268 | 22189.127885
+2019 | 40.465167 | 0.068143796 | 0.0515872208 | 5158.722084 | 27347.849969
+2020 | 37.267151 | 0.061832314 | 0.0442675056 | 4426.750561 | 31774.600530
+2021 | 35.958681 | 0.058930222 | 0.0401843066 | 4018.430657 | 35793.031187
+2022 | 33.934915 | 0.055002554 | 0.0358908094 | 3589.080935 | 39382.112123
+2023 | 30.653004 | 0.049197476 | 0.0308967478 | 3089.674777 | 42471.786900
+2024 | 27.444982 | 0.043697646 | 0.0265968638 | 2659.686378 | 45131.473278
+2025 | 24.437604 | 0.038612908 | 0.0229250554 | 2292.505538 | 47423.978816
+2026 | 21.603850 | 0.033834196 | 0.0197107359 | 1971.073588 | 49395.052404
+2027 | 18.919137 | 0.029302073 | 0.0168415881 | 1684.158810 | 51079.211214
+2028 | 16.388373 | 0.025047968 | 0.0142751149 | 1427.511494 | 52506.722708
+2029 | 14.028857 | 0.021132891 | 0.0119969308 | 1199.693082 | 53706.415790
+2030 | 11.849618 | 0.017585586 | 0.0099846121 | 998.461209 | 54704.876999
+2031 | 9.847700 | 0.014394608 | 0.0082029647 | 820.296470 | 55525.173469
+2032 | 8.024645 | 0.011556510 | 0.0066299249 | 662.992486 | 56188.165955
+2033 | 6.387271 | 0.009077655 | 0.0052561392 | 525.613917 | 56713.779873
+2034 | 4.929849 | 0.006927167 | 0.0040565983 | 405.659830 | 57119.439702
+2035 | 3.648314 | 0.005076956 | 0.0030119823 | 301.198228 | 57420.637930
+2036 | 2.547453 | 0.003520586 | 0.0021187566 | 211.875658 | 57632.513588
+2037 | 1.627600 | 0.002238505 | 0.0013679440 | 136.794397 | 57769.307985
+2038 | 0.894789 | 0.001224371 | 0.0007602380 | 76.023797 | 57845.331782
+2039 | 0.366211 | 0.000498180 | 0.0003144010 | 31.440100 | 57876.771882
+2040 | 0.064574 | 0.000087304 | 0.0000559964 | 5.599645 | 57882.371527
+
+flow | sex | optimal_per_100000 | counterfactual_per_100000 | avoided_per_100000
+vacunacion | female | 57882.371526822 | 0.000000000 | -57882.371526822
+If | female | 2457.616899630 | 7356.070026908 | 4898.453127277
+Im | male | 168008.723791634 | 342945.800501205 | 174937.076709571
+LSIL | female | 3813.292397622 | 9523.760200820 | 5710.467803198
+HSIL | female | 585.957019215 | 1296.774956792 | 710.817937577
+CC | female | 451.015059136 | 962.285832082 | 511.270772946
+
+Razones normalizadas con referencia femenina común del modelo:
+{"avoided_flow": "If", "vaccination_normalized": "0.5788237152682233", "avoided_normalized": "0.048984531272773184", "normalized_ratio": "11.816459201069213", "reference_status": "defined_same_female_model_reference", "absolute_interpretation": "absolute_population_mapping_not_available"}
+{"avoided_flow": "CC", "vaccination_normalized": "0.5788237152682233", "avoided_normalized": "0.0051127077294569195", "normalized_ratio": "113.21275259552279", "reference_status": "defined_same_female_model_reference", "absolute_interpretation": "absolute_population_mapping_not_available"}
+{"accepted": true, "cost_tolerance_original": 2.183284305743828e-05, "counterfactual_vaccination_total": 0.0, "max_counter_integral_error": 0.0, "max_counterfactual_trajectory_error": 0.0, "max_cumulative_error": 0.0, "max_independent_integral_error": 1.89306903486397e-13, "max_optimal_trajectory_error": 0.0, "new_figures_generated": false, "optimizer_used": false, "quadrature_note": "Both original tolerances preserved; annual endpoints use fixed u_y and annual_year=y", "state_tolerance_original": 1e-07, "stored_normalized_total": 0.5788237152682234, "stored_total_per_100000": 57882.37152682234, "sum_annual_normalized": 0.5788237152682233, "sum_vs_stored_roundoff": -1.1102230246251565e-16, "checks": {"accepted_incidence_components": true, "accepted_sources": true, "annual_constant_controls": true, "annual_controls_exact": true, "annual_flow_integral": true, "counterfactual_cost": true, "counterfactual_zero": true, "cumulative_sum": true, "e2_mesh_four": true, "exact_original_csv_integrals": true, "figure_sources_consistent": true, "independent_quadrature_counterfactual": true, "independent_quadrature_optimal": true, "initial_states_identical": true, "nondecreasing_counter": true, "nonnegative_flows": true, "original_sources_unchanged": true, "saved_trajectories_reproduced": true, "scale_100000": true}, "counter_tolerances_unchanged": {"conversion_atol": 1.4210854715202004e-14, "counter_atol": 1e-10, "counter_rtol": 1e-08, "coverage_atol": 1e-13, "integration_atol": 1e-13, "integration_rtol": 1e-11, "refined_samples_per_year": 400, "rule": "abs(error_y) <= counter_atol + counter_rtol*abs(adaptive_integral_y)", "samples_per_year": 200, "state_tolerance": 1e-07}}
+
+Comparación 2024–2040
+{"absolute_difference_per_100000": 7419.906379388447, "different_initial_epidemiological_states_2024": true, "e1_normalized": 0.07990678247411734, "e1_per_100000": 7990.6782474117335, "e2_normalized": 0.1541058462680018, "e2_per_100000": 15410.58462680018, "initial_year": 2024, "interpretation": "Own trajectories and distinct states at 2024; not policies applied to a common 2024 initial condition", "last_year": 2040, "new_figures_generated": false, "optimizer_used": false, "percentage_relative_to_e1": 92.85702852310233, "signed_difference_e2_minus_e1_normalized": 0.07419906379388447, "source_manifests": ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\manifiesto_auditoria.toml", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E2_inicio_2016\\manifiesto_auditoria.toml"], "t0": 8.0, "tf": 25.0, "output_sha256": {"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\comparacion_2024_2040\\estados_inicio_2024.csv": "7b83ecd9bc3699a5d36c10fc639979cb1b5903a9c52bb3e30e82dee7cf1336d1", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\comparacion_2024_2040\\totales_periodo_comun.csv": "40e78eb8c1d7b24b0963ef9d497743cd5e33aa41e83d940358c764bc9247402e", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\comparacion_2024_2040\\vacunaciones_periodo_comun.csv": "f521791db0b8d0bf5ac1049f094f8ed1fe09b9340c2d9d7514962101cf9dd5d7"}, "source_sha256": {"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E1_inicio_2024\\vacunaciones_anuales.csv": "36f99ab0d6027008be86be52e69f26929d9fd87b433d01f3c6350e7c00c4f937", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\auditoria_contador_20261201T180828593Z\\E2_inicio_2016\\vacunaciones_anuales.csv": "74faa446df4d64f3eecc4b2b7e5160d86a7f957be0b3a9648dab81ec1e984ae6"}}
+
+Estados al inicio de 2024
+experiment,Sf,Vf,If,L,H,Cf,Sm,Im
+E1,0.4660384495641281,0.5291278965731175,0.000666221429801198,0.003224940062179109,0.0001770202521675523,0.0007654721186061622,0.9593820458494631,0.04061795415053822
+E2,0.617256433735583,0.3771043572127052,0.0008474530225255117,0.0037800114139478107,0.0002024823456451211,0.0008092622695933279,0.9530378683263315,0.0469621316736683
+
+
+Limitaciones: eventos de transición; no personas únicas ni diagnósticos clínicamente confirmados.
+Las razones femeninas son cocientes del modelo con normalización común; la correspondencia absoluta requiere N_f de referencia.
+La incidencia masculina tiene su propia referencia; no se suma directamente con la femenina.
+No se interpreta ningún cociente como eficacia clínica ni costo económico.

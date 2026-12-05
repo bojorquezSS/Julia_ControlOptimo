@@ -1,0 +1,4 @@
+source_run = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z"
+source_manifest_sha256 = "f6f7dac6944c52ac89a8ebba119bcba2cf656dd9a12f20a72f0890a5c2a1a1b3"
+reproducer_sha256 = "02c3b4f74dc277cca51835b9c3fc6e3ef9dd70aa8ab81ee9e63c93cf9fad5337"
+scientific_inputs_changed = false

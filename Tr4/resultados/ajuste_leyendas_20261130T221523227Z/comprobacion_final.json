@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "protected_files_unchanged": 497,
+  "optimizer_used": false,
+  "integration_used": false,
+  "visual_review_all_six_images": true,
+  "modified_active_code": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl",
+  "experiments": {
+    "E1": {
+      "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T221727970Z",
+      "manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E1_20261130T221727970Z\\manifiesto_figuras.toml",
+      "state_legend_positions": [
+        "topleft",
+        "topright",
+        "topright",
+        "topright",
+        "topright",
+        "bottomright",
+        "bottomright",
+        "topright"
+      ],
+      "control_legend_positions": [
+        "right",
+        "topright"
+      ],
+      "cost_image_byte_identical": true,
+      "inputs_unchanged": true,
+      "remaining_colors_unchanged": true
+    },
+    "E2": {
+      "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T221728102Z",
+      "manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_E2_20261130T221728102Z\\manifiesto_figuras.toml",
+      "state_legend_positions": [
+        "topright",
+        "bottomright",
+        "topright",
+        "topright",
+        "bottomright",
+        "bottomright",
+        "topright",
+        "bottomright"
+      ],
+      "control_legend_positions": [
+        "right",
+        "topright"
+      ],
+      "cost_image_byte_identical": true,
+      "inputs_unchanged": true,
+      "remaining_colors_unchanged": true
+    }
+  }
+}

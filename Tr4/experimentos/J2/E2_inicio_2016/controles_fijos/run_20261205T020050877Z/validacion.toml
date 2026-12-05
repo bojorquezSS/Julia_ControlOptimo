@@ -1,0 +1,189 @@
+abstol = 1.0e-13
+accepted = true
+independent_method = "Tsit5 + Simpson 400/800 per year"
+initial_state = [0.9937866589361608, 0.0, 4.729309105847177e-20, 0.005731222156955274, 0.0001641189068838744, 0.00031800000000000003, 0.95, 0.05]
+optimizer_used = false
+primary_method = "Vern9"
+reference_cost = 10.897610173031676
+reltol = 1.0e-11
+
+[F1_validation]
+accepted = true
+future_reference_error = 0.0
+historical_rate_error = 5.551115123125783e-17
+historical_tolerance = 1.0e-8
+historical_trajectory_error = 1.071587263368201e-12
+intermediate_state_constraint = false
+provider_error = 0.0
+reference_state_2024_error = 1.0039191700172978e-13
+
+    [F1_validation.checks]
+    future_reference_matches_E1 = true
+    historical_2017_unclipped = true
+    historical_trajectory_F1 = true
+    historical_weighted_coverage = true
+    initial_F1_2016 = true
+    provider_matches_archive = true
+    reference_state_2024 = true
+
+[policies.u_cero]
+J2 = 10.897610173031676
+accepted = true
+vaccinations = 1.2524920666098225
+
+    [policies.u_cero.checks]
+    accumulated_counters = true
+    annual_continuity = true
+    annual_controls = true
+    annual_counters = true
+    cost_sum = true
+    counter_monotone = true
+    differentiated_demography = true
+    exact_penalty = true
+    flow_definitions = true
+    flows_nonnegative = true
+    independent_cost = true
+    independent_integration = true
+    initial_F1_2016 = true
+    initial_counters_zero = true
+    populations_conserved = true
+    quadrature_convergence = true
+    quadrature_on_primary = true
+    reproducibility = true
+    single_population_weight = true
+    state_integral_balances = true
+    states_nonnegative = true
+    vaccinated_integral_balance = true
+    zero_new_vaccinations_when_u_minus1 = true
+
+    [policies.u_cero.metrics]
+    annual_balance_error = 3.601632880823047e-14
+    annual_counter_quadrature_error = 1.3322676295501878e-13
+    continuity_error = 0.0
+    cost_components_error = 3.552713678800501e-15
+    cost_independent_error = 1.2967404927621828e-13
+    counter_monotonicity_violation = 0.0
+    counter_quadrature_error = 1.2967404927621828e-13
+    flow_formula_error = 5.551115123125783e-17
+    independent_state_error = 8.377326610187197e-14
+    minimum_flow = 5.0580028815454737e-20
+    minimum_state = 0.0
+    penalty_exact_error = 0.0
+    population_derivative_error = 3.0682921481339775e-17
+    population_f_error = 9.992007221626409e-16
+    population_m_error = 5.551115123125783e-16
+    quadrature_refinement_error = 4.085620730620576e-14
+    reproducibility_error = 0.0
+    same_trajectory_quadrature_error = 1.7763568394002505e-14
+    vaccinated_balance_error = 4.926614671774132e-16
+    vaccination_direction_error = 2.7755575615628914e-17
+
+[policies.u_mas1]
+J2 = 83.0153636264067
+accepted = true
+vaccinations = 1.438780717804992
+
+    [policies.u_mas1.checks]
+    accumulated_counters = true
+    annual_continuity = true
+    annual_controls = true
+    annual_counters = true
+    cost_sum = true
+    counter_monotone = true
+    differentiated_demography = true
+    exact_penalty = true
+    flow_definitions = true
+    flows_nonnegative = true
+    independent_cost = true
+    independent_integration = true
+    initial_F1_2016 = true
+    initial_counters_zero = true
+    populations_conserved = true
+    quadrature_convergence = true
+    quadrature_on_primary = true
+    reproducibility = true
+    single_population_weight = true
+    state_integral_balances = true
+    states_nonnegative = true
+    vaccinated_integral_balance = true
+    zero_new_vaccinations_when_u_minus1 = true
+
+    [policies.u_mas1.metrics]
+    annual_balance_error = 3.396588565962588e-14
+    annual_counter_quadrature_error = 1.0835776720341528e-13
+    continuity_error = 0.0
+    cost_components_error = 3.126388037344441e-13
+    cost_independent_error = 1.7053025658242404e-13
+    counter_monotonicity_violation = 0.0
+    counter_quadrature_error = 5.542233338928781e-13
+    flow_formula_error = 1.1102230246251565e-16
+    independent_state_error = 1.699196339188802e-13
+    minimum_flow = 5.0580028815454737e-20
+    minimum_state = 0.0
+    penalty_exact_error = 5.684341886080801e-13
+    population_derivative_error = 5.767955557622884e-17
+    population_f_error = 8.881784197001252e-16
+    population_m_error = 6.661338147750939e-16
+    quadrature_refinement_error = 4.405364961712621e-13
+    reproducibility_error = 0.0
+    same_trajectory_quadrature_error = 5.542233338928781e-13
+    vaccinated_balance_error = 7.268491364342822e-16
+    vaccination_direction_error = 5.551115123125783e-17
+
+[policies.u_menos1]
+J2 = 110.36442596585991
+accepted = true
+vaccinations = 0.0
+
+    [policies.u_menos1.checks]
+    accumulated_counters = true
+    annual_continuity = true
+    annual_controls = true
+    annual_counters = true
+    cost_sum = true
+    counter_monotone = true
+    differentiated_demography = true
+    exact_penalty = true
+    flow_definitions = true
+    flows_nonnegative = true
+    independent_cost = true
+    independent_integration = true
+    initial_F1_2016 = true
+    initial_counters_zero = true
+    populations_conserved = true
+    quadrature_convergence = true
+    quadrature_on_primary = true
+    reproducibility = true
+    single_population_weight = true
+    state_integral_balances = true
+    states_nonnegative = true
+    vaccinated_integral_balance = true
+    zero_new_vaccinations_when_u_minus1 = true
+
+    [policies.u_menos1.metrics]
+    annual_balance_error = 4.015537902191113e-14
+    annual_counter_quadrature_error = 1.616484723854228e-13
+    continuity_error = 0.0
+    cost_components_error = 2.8421709430404007e-13
+    cost_independent_error = 2.842170943040401e-14
+    counter_monotonicity_violation = 0.0
+    counter_quadrature_error = 6.110667527536862e-13
+    flow_formula_error = 0.0
+    independent_state_error = 1.8798851364465463e-13
+    minimum_flow = 0.0
+    minimum_state = 0.0
+    penalty_exact_error = 5.115907697472721e-13
+    population_derivative_error = 8.326672684688674e-17
+    population_f_error = 7.771561172376096e-16
+    population_m_error = 8.881784197001252e-16
+    quadrature_refinement_error = 4.405364961712621e-13
+    reproducibility_error = 0.0
+    same_trajectory_quadrature_error = 6.110667527536862e-13
+    vaccinated_balance_error = 0.0
+    vaccination_direction_error = 0.0
+
+[preservation]
+accepted = true
+added_outside_E2 = []
+changed_or_missing = []
+checked_files = 819

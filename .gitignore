@@ -1,0 +1,29 @@
+# Entornos, caches y archivos locales.
+.venv/
+__pycache__/
+.pytest_cache/
+/.julia/
+*.ji
+*.cov
+*.mem
+*.tmp
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Credenciales locales.
+.env
+.env.*
+!.env.example
+!.env.sample
+/.aws/
+/.codex/
+/.agents/
+
+# Copias de auditoria y salidas temporales de pruebas.
+/Tr4/organizacion/run_*/originales.zip
+/Tr4/organizacion/run_*/originales/
+/Tr4/pruebas/salidas_exportacion/
+/Tr4/pruebas/salidas_datos_f1/

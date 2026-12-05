@@ -1,0 +1,110 @@
+accepted = true
+global_optimality_claimed = false
+initial_controls = [0.05288324521798109, 0.04126157096586755, 0.03217915007156248, 0.02506535569894357, 0.01949303663403819, 0.015131098159194886, 0.011708925217059641, 0.009006483878722136, 0.006859961551736546, 0.005150286055382318, 0.0037806246773033755, 0.002680852787900364, 0.0018053023569698599, 0.0011184914900875136, 0.0005987814751922919, 0.0002390321036674866, 4.1012597150287964e-5]
+
+[checks]
+J2_J3_identical_policy = true
+NLP_feasible = true
+Q_initial_zero = true
+Q_monotone_nodes = true
+accumulated_counters = true
+annual_continuity = true
+annual_controls = true
+annual_counter_reintegration = true
+annual_counters = true
+capacity_collocation = true
+capacity_complementarity = true
+capacity_counter_reintegration = true
+capacity_independent = true
+capacity_reintegrated = true
+cost_state_reintegration = true
+cost_sum = true
+counter_monotone = true
+differentiated_demography = true
+exact_penalty = true
+flow_definitions = true
+flows_nonnegative = true
+independent_cost = true
+independent_integration = true
+initial_F1_2024 = true
+initial_counters_zero = true
+ipopt_converged = true
+mayer_independent_quadrature = true
+no_worse_than_feasible_J2 = true
+node_reintegration = true
+node_states_nonnegative = true
+populations_conserved = true
+quadrature_convergence = true
+quadrature_on_primary = true
+reproducibility = true
+seventeen_controls = true
+single_population_weight = true
+stage_populations = true
+stage_states_nonnegative = true
+state_integral_balances = true
+states_nonnegative = true
+terminal_mayer = true
+vaccinated_integral_balance = true
+zero_new_vaccinations_when_u_minus1 = true
+
+[derivatives]
+accepted = true
+annual_capacity_constraints = 17
+constraints = 707
+independent_controls = 17
+variables = 707
+
+    [derivatives.metrics]
+    capacity_hessian_error = 0.0
+    capacity_jacobian_error = 0.0
+    gradient_error = 0.0
+    hessian_error = 4.976008372389307e-25
+    jacobian_error = 1.3010426069826053e-18
+
+[independent_metrics]
+annual_balance_error = 1.0598293076480303e-14
+annual_counter_quadrature_error = 5.6066262743570405e-14
+continuity_error = 0.0
+cost_components_error = 4.8433479449272454e-15
+cost_independent_error = 3.4638958368304884e-14
+counter_monotonicity_violation = 0.0
+counter_quadrature_error = 3.4638958368304884e-14
+flow_formula_error = 2.0816681711721685e-17
+independent_state_error = 4.6074255521943996e-14
+minimum_flow = 5.120989700448935e-5
+minimum_state = 5.3740735949531355e-5
+penalty_exact_error = 6.938893903907228e-17
+population_derivative_error = 2.7755575615628914e-17
+population_f_error = 6.661338147750939e-16
+population_m_error = 1.7763568394002505e-15
+quadrature_refinement_error = 3.552713678800501e-15
+reproducibility_error = 0.0
+same_trajectory_quadrature_error = 2.5757174171303632e-14
+vaccinated_balance_error = 4.544975507059235e-16
+vaccination_direction_error = 1.3877787807814457e-17
+
+[metrics]
+active_capacity_count = 0
+annual_counter_error = 1.396314175394764e-10
+capacity_complementarity = 9.090907186311573e-12
+capacity_violation_collocation = 0.0
+capacity_violation_independent = 0.0
+capacity_violation_reintegration = 0.0
+collocation_objective = 6.096341816046971
+constraint_violation = 8.881784197001252e-16
+independent_cost = 6.096341814132074
+maximum_capacity_multiplier_absolute = 1.1579990751447918e-10
+mayer_quadrature_error = 1.9148966856619154e-9
+minimum_capacity_slack = 0.07850530610462603
+minimum_node_state = 5.3740735664865394e-5
+minimum_stage_state = 5.4303466687181214e-5
+node_cost_error = 8.563811970674351e-8
+node_counter_error = 1.396314175394764e-10
+node_state_error = 7.778316768458637e-9
+optimizer_dual_feasibility = 2.6989261774226043e-13
+optimizer_iterations = 9
+optimizer_primal_feasibility = 8.881784197001252e-16
+optimizer_status = "first_order"
+reintegrated_cost = 6.09634181413204
+subintervals_per_year = 1
+variable_bound_violation = 0.0

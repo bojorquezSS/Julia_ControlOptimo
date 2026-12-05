@@ -1,0 +1,44 @@
+[
+    {
+        "target":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024",
+        "files":  54,
+        "directories":  23,
+        "source":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\E1_inicio_2024",
+        "hashes_verified":  true
+    },
+    {
+        "target":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016",
+        "files":  249,
+        "directories":  96,
+        "source":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\E2_inicio_2016",
+        "hashes_verified":  true
+    },
+    {
+        "target":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\comparacion_E1_E2_2024_2040",
+        "files":  12,
+        "directories":  3,
+        "source":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\comparacion_E1_E2_2024_2040",
+        "hashes_verified":  true
+    },
+    {
+        "target":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2",
+        "files":  22,
+        "directories":  6,
+        "source":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\refinamiento_E2",
+        "hashes_verified":  true
+    },
+    {
+        "target":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024",
+        "files":  5,
+        "directories":  1,
+        "source":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\E1_inicio_2024",
+        "hashes_verified":  true
+    },
+    {
+        "target":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016",
+        "files":  5,
+        "directories":  1,
+        "source":  "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\E2_inicio_2016",
+        "hashes_verified":  true
+    }
+]

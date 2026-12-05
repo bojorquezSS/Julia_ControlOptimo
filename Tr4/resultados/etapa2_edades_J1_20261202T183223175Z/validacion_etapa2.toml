@@ -1,0 +1,22 @@
+age_domain = [15, 49]
+annual_accumulated_constraint_added = false
+atol = 1.0e-13
+eligible_ages_default = [15, 16, 17, 18, 19]
+family = "J1"
+finite_kf_max_default = "not_decided"
+initial_CC50 = "explicit hypothesis required"
+missing_conapo_quinquennia = [20, 25, 30, 35, 40]
+optimization_performed = false
+original_files_checked = 603
+original_optimizer_bounds_modified = false
+population_closure_approved = false
+rtol = 1.0e-11
+test_summary = "Test.TestCounts(true, 0, 0, 0, 0, 928, 0, 0, 0, \"1m27.7s\")"
+tests_passed = true
+theoretical_c_max = 1.0
+
+[measurements]
+defectos_Nf_por_malla = [-0.019242158912529766, -0.019242851478517477, -0.01924302493666116]
+diferencias_Sf_entre_mallas = [1.40726624436871e-5, 3.5124688145815597e-6]
+max_error_identidad_balance = 2.617697725249002e-15
+minimo_estado = 0.0

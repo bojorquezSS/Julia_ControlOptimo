@@ -1,0 +1,122 @@
+{
+  "comparison_time_utc": "2026-11-27T23:11:05.113827+00:00",
+  "original_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\resultados\\run_20261127T214752670Z",
+  "refined_runs": {
+    "2": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_2\\run_20261127T225523725682Z",
+    "4": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z"
+  },
+  "selected_run": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z",
+  "protected_previous_files": 137,
+  "protected_previous_files_unchanged": true,
+  "number_of_new_optimizations": 2,
+  "original_candidate_reoptimized": false,
+  "scientific_formulation_changed": false,
+  "acceptance_tolerances_changed": false,
+  "global_optimality_claimed": false,
+  "refinement_derivative_tests": {
+    "2": {
+      "full_variables": 1859,
+      "gradient_directional_error": 0.0,
+      "hessian_directional_error": 3.3881317890172014e-21,
+      "independent_controls": 25,
+      "jacobian_directional_error": 2.220446049250313e-16,
+      "reduced_variables": 1834,
+      "tests_passed": 6
+    },
+    "4": {
+      "full_variables": 3709,
+      "gradient_directional_error": 0.0,
+      "hessian_directional_error": 1.0587911840678754e-21,
+      "independent_controls": 25,
+      "jacobian_directional_error": 2.220446049250313e-16,
+      "reduced_variables": 3634,
+      "tests_passed": 6
+    }
+  },
+  "annual_grid_checks": [
+    {
+      "mesh": 2,
+      "annual_nodes_exact": false,
+      "max_annual_roundoff": 1.7763568394002505e-15,
+      "new_machine_roundoff_check": true,
+      "original_annual_check": false,
+      "all_nodal_error": 4.4810627604363606e-08,
+      "annual_nodal_error": 2.8979153486596854e-08
+    },
+    {
+      "mesh": 4,
+      "annual_nodes_exact": false,
+      "max_annual_roundoff": 1.7763568394002505e-15,
+      "new_machine_roundoff_check": true,
+      "original_annual_check": false,
+      "all_nodal_error": 6.755503934030571e-10,
+      "annual_nodal_error": 4.365134642636548e-10
+    }
+  ],
+  "summary": [
+    {
+      "subintervals_per_year": 1,
+      "integration_intervals": 25,
+      "independent_controls": 25,
+      "ipopt_status": "first_order",
+      "iterations": 18,
+      "mayer_terminal": 21.732847708877085,
+      "independent_quadrature": 21.732843057441123,
+      "maximum_state_error": 2.139336436224326e-06,
+      "calendar_year": 2017.0,
+      "state": "Sm",
+      "female_population_error_replay": 5.551115123125783e-16,
+      "male_population_error_replay": 4.440892098500626e-16,
+      "minimum_state_replay": 0.0,
+      "minimum_state_direct": -7.032544932503097e-54,
+      "coverage_violation": 0.0,
+      "maximum_control_change_previous": 0.0,
+      "accepted": false
+    },
+    {
+      "subintervals_per_year": 2,
+      "integration_intervals": 50,
+      "independent_controls": 25,
+      "ipopt_status": "first_order",
+      "iterations": 22,
+      "mayer_terminal": 21.7328431103524,
+      "independent_quadrature": 21.73284305743842,
+      "maximum_state_error": 4.4810627604363606e-08,
+      "calendar_year": 2016.5,
+      "state": "Im",
+      "female_population_error_replay": 4.440892098500626e-16,
+      "male_population_error_replay": 6.661338147750939e-16,
+      "minimum_state_replay": 0.0,
+      "minimum_state_direct": -1.1500654684640525e-45,
+      "coverage_violation": 0.0,
+      "maximum_control_change_previous": 7.931673215444413e-08,
+      "accepted": true
+    },
+    {
+      "subintervals_per_year": 4,
+      "integration_intervals": 100,
+      "independent_controls": 25,
+      "ipopt_status": "first_order",
+      "iterations": 22,
+      "mayer_terminal": 21.73284305817066,
+      "independent_quadrature": 21.73284305743828,
+      "maximum_state_error": 6.755503934030571e-10,
+      "calendar_year": 2016.5,
+      "state": "Sm",
+      "female_population_error_replay": 6.661338147750939e-16,
+      "male_population_error_replay": 4.440892098500626e-16,
+      "minimum_state_replay": 0.0,
+      "minimum_state_direct": -6.332759790130635e-45,
+      "coverage_violation": 0.0,
+      "maximum_control_change_previous": 1.6651516205657985e-09,
+      "accepted": true
+    }
+  ],
+  "max_rate_difference_2_minus_1": 7.931673215444413e-08,
+  "max_rate_difference_4_minus_2": 1.6651516205657985e-09,
+  "quadrature_difference_4_minus_2": -1.3855583347321954e-13,
+  "reproducer_did_not_modify_frozen_code": true,
+  "script_path": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\consolidar_refinamientos.py",
+  "script_sha256": "97d98fce9ab4edda16669e8b560b48ec5961560b0ca1be1b3aedf40104b994ab",
+  "reproducer_sha256": "02c3b4f74dc277cca51835b9c3fc6e3ef9dd70aa8ab81ee9e63c93cf9fad5337"
+}

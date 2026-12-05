@@ -1,0 +1,38 @@
+{
+  "accepted": true,
+  "preexisting_files_checked": 516,
+  "unchanged_preexisting_files": 515,
+  "authorized_modified_files": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl"
+  ],
+  "missing_files": [],
+  "new_files_in_experimentos": [],
+  "experiments": {
+    "E1": {
+      "folder": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contador_E1_20261201T160239491Z",
+      "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261201T160239491Z",
+      "images_count": 5,
+      "csv_identical_between_executions": true,
+      "all_validation_checks_passed": true,
+      "final_code_and_source_hashes_verified": true,
+      "normalized_total": 0.07990678247411735,
+      "total_per_100000": 7990.678247411735,
+      "max_adaptive_quadrature_error": 1.9081958235744878e-17,
+      "max_vf_balance_error": 1.8643940558060734e-15,
+      "counterfactual_total": 0.0
+    },
+    "E2": {
+      "folder": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contador_E2_20261201T160312502Z",
+      "figures": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261201T160312502Z",
+      "images_count": 5,
+      "csv_identical_between_executions": true,
+      "all_validation_checks_passed": true,
+      "final_code_and_source_hashes_verified": true,
+      "normalized_total": 0.5788237152682234,
+      "total_per_100000": 57882.37152682234,
+      "max_adaptive_quadrature_error": 1.6653345369377348e-15,
+      "max_vf_balance_error": 7.230327447871332e-15,
+      "counterfactual_total": 0.0
+    }
+  }
+}

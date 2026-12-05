@@ -1,0 +1,42 @@
+OptimalControl_version = "1.1.6"
+T_v = 1.0
+ad_backend = "manual"
+annual_demography_interpolation = "lineal; nodo 2040 constante hasta cerrar 2040"
+"año_inicio" = 2016
+"año_terminal" = 2041
+c_max = 0.99
+control_degrees_of_freedom = 25
+control_interpolation = "constante por año; nunca lineal"
+demography_mode = "constant_population_differentiated"
+demography_policy = "CONAPO anual; constantes mC/mCAs/muC de F1"
+disc_method = "gauss_legendre_3"
+epidemiology_policy = "bloques históricos F1 hasta 2023; último bloque constante desde 2024"
+initial_state_source = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json"
+ipopt_bound_relax_factor = 0.0
+ipopt_max_iter = 1000
+ipopt_tol = 1.0e-10
+julia_version = "1.13.4"
+solver = "Ipopt/adnlp"
+source_configuration = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\configuracion.json"
+source_history = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E2_inicio_2016\\refinamientos\\malla_4\\run_20261127T230228745842Z\\configuracion\\referencias\\Python_HPV\\results\\Tr4\\calibracion\\F1\\run_20261113_181039\\trayectorias.csv"
+state_initial = [0.9937866589361608, 0.0, 4.729309105847177e-20, 0.005731222156955274, 0.0001641189068838744, 0.00031800000000000003, 0.95, 0.05]
+t0 = 0.0
+tf = 25.0
+trajectory_status = "contrafactual controlado; no histórico observado"
+weights_status = "exploratorios; no calibrados estadística, económica ni clínicamente"
+z_initial = 0.0
+
+[frozen]
+PH = 0.06500103360423169
+PL = 1.8232793785376926
+PrC = 0.9529065075063589
+beta_f = 0.03240049672819272
+beta_m = 14.491736115691408
+
+[weights]
+A_C = 1.0
+A_H = 3.0
+A_If = 10.0
+A_Im = 10.0
+A_L = 3.0
+B = 6.0

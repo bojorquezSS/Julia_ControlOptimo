@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "protected_files_unchanged": 510,
+  "optimizer_used": false,
+  "original_three_png_unchanged": true,
+  "figure_run_directories_unchanged": true,
+  "visual_review_both_figures": true,
+  "active_code_modified": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\graficar_control.jl"
+  ],
+  "new_default_figure_count": 4,
+  "tests": {
+    "optimizer_used": false,
+    "passed": true,
+    "test_counts": "Test.TestCounts(true, 219, 0, 0, 0, 0, 0, 0, 0, \"6.1s\")",
+    "E1": {
+      "baseline_cost": 9.49609154848993,
+      "cache_recovery_verified": true,
+      "counterfactual_manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\manifiesto_contrafactual.toml",
+      "legend_positions": [
+        "topleft",
+        "topright",
+        "topleft",
+        "top",
+        "bottomleft",
+        "topleft",
+        "topleft",
+        "bottomleft"
+      ],
+      "same_initial_state": true,
+      "saved_baseline_cost": 9.496091548490053,
+      "zero_annual_controls": true,
+      "checks": {
+        "initial_state_identical": true,
+        "matches_saved_zero_vaccination_cost": true,
+        "original_sources_unchanged": true,
+        "populations_conserved": true,
+        "states_finite": true,
+        "states_nonnegative": true,
+        "zero_annual_rates": true
+      }
+    },
+    "E2": {
+      "baseline_cost": 35.36442596586011,
+      "cache_recovery_verified": true,
+      "counterfactual_manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E2_inicio_2016\\run_20261130T224339836Z\\manifiesto_contrafactual.toml",
+      "legend_positions": [
+        "right",
+        "right",
+        "topleft",
+        "topleft",
+        "topleft",
+        "topleft",
+        "bottomleft",
+        "topleft"
+      ],
+      "same_initial_state": true,
+      "saved_baseline_cost": 35.364425965860484,
+      "zero_annual_controls": true,
+      "checks": {
+        "initial_state_identical": true,
+        "matches_saved_zero_vaccination_cost": true,
+        "original_sources_unchanged": true,
+        "populations_conserved": true,
+        "states_finite": true,
+        "states_nonnegative": true,
+        "zero_annual_rates": true
+      }
+    }
+  },
+  "experiments": {
+    "E1": {
+      "figure": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E1_inicio_2024\\run_20261130T221727970Z\\estados_epidemiologicos_contrafactual.png",
+      "manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_contrafactual_E1_20261130T224346848Z\\manifiesto_figuras.toml",
+      "counterfactual_manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E1_inicio_2024\\run_20261130T224339836Z\\manifiesto_contrafactual.toml",
+      "same_existing_folder": true,
+      "four_png_only": true,
+      "initial_state_identical": true,
+      "zero_annual_controls": 17,
+      "checks": {
+        "initial_state_identical": true,
+        "matches_saved_zero_vaccination_cost": true,
+        "original_sources_unchanged": true,
+        "populations_conserved": true,
+        "states_finite": true,
+        "states_nonnegative": true,
+        "zero_annual_rates": true
+      }
+    },
+    "E2": {
+      "figure": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J1\\E2_inicio_2016\\run_20261130T221728102Z\\estados_epidemiologicos_contrafactual.png",
+      "manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\figuras_contrafactual_E2_20261130T224346858Z\\manifiesto_figuras.toml",
+      "counterfactual_manifest": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\contrafactuales\\E2_inicio_2016\\run_20261130T224339836Z\\manifiesto_contrafactual.toml",
+      "same_existing_folder": true,
+      "four_png_only": true,
+      "initial_state_identical": true,
+      "zero_annual_controls": 25,
+      "checks": {
+        "initial_state_identical": true,
+        "matches_saved_zero_vaccination_cost": true,
+        "original_sources_unchanged": true,
+        "populations_conserved": true,
+        "states_finite": true,
+        "states_nonnegative": true,
+        "zero_annual_rates": true
+      }
+    }
+  }
+}

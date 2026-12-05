@@ -1,0 +1,19 @@
+data_export = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\tablas_quinquenales.toml"
+existing_files_modified = []
+
+[new_sources_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\analisis_quinquenios.txt" = "45a79bd24535799b18eb77c02892d9ca654d7fe9963300524e348ecc0c61f2fc"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\datos_quinquenios.jl" = "5b0f58371c2a6cc3ef3508b7838c359d86aa364a206b1d0bcc13b95a7e19fc04"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\exportar_quinquenios.py" = "3fde6654fc7cf08b9111fc8c7b09607a9e89c746d831bfc5ecc2c117a5508f46"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\elegibilidad\\quinquenios.jl" = "e0013eda0f229840aa0d7b5d1a828b6a05bcb08f3d3699c9c0207ea4b03af70a"
+
+[outputs_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\comparacion_demography.csv" = "52d38b7357fd5f62364fe35e582438f7e26cd2a57724432d2d9d535a8680fb0d"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\diagnostico_balance.csv" = "39eaf71c979a9826a65dcdf79817130edc4aafbc3357ffc8dc6440004488ac68"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\huellas_previas.toml" = "21627b24747b67f245c3adcc329d3722fd95231172fa4380ad4187eb4e6aed28"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\manifiesto_exportacion.json" = "a044184b3c9182e210a77e0ca8e6eb3266777f1d9fb79f8360956d412c312537"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\mortalidad_bruta_quinquenios.csv" = "4a99d63172006bae481f31627fa2e543d2c5b7b209dd5e692204fcb04ed37418"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\tablas_quinquenales.toml" = "4b4021a09f5b27d90c4337f029a139582bd36a9d5cc95ef4d3940fd6a9dc15fd"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\validacion_julia.toml" = "e60d28d0ab1ca3d97ebd115830a126d0fc18db809f5c90debac78947b3e2a24e"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\validacion_python.json" = "58988e173f7c1315781b9209821efc63bf1b386ef140fbfcd2ff1f8310cdc8f6"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\integracion_quinquenios_20261203T004623728Z\\validacion_tablas.csv" = "398dcb3a63b47f747b53cb17db434b7f37070c60637bf55d8f4acde8634e8e63"

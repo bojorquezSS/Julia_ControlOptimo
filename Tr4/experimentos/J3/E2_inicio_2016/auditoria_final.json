@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "protected_files": 960,
+  "changed_or_missing": [],
+  "optimization_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J3\\E2_inicio_2016\\resultados\\run_20261205T034042977Z",
+  "figure_paths": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\epidemiological_states.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\epidemiological_states.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\optimal_control_and_vaccination_rate.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\optimal_control_and_vaccination_rate.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\cost_contributions.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\cost_contributions.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\policy_comparison.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\policy_comparison.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\cumulative_vaccinations.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\cumulative_vaccinations.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\annual_vaccinations_vs_capacity.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J3\\E2_inicio_2016\\run_20261205T034042977Z\\annual_vaccinations_vs_capacity.pdf"
+  ],
+  "physical_capacity_bounds_unchanged": true,
+  "minimum_counter_increment_including_stages": 4.892038013015743e-06,
+  "active_capacity_years": [
+    2016
+  ],
+  "cost_change_vs_J2": 0.05786480045554043,
+  "cost_change_percent_vs_J2": 0.5438195403970392,
+  "cost_reduction_percent_vs_reference": 1.8288762119089919,
+  "vaccination_change_per100k_vs_J2": -324.86572531431614,
+  "later_vaccination_compensation_per100k": 1676.9408429573973
+}

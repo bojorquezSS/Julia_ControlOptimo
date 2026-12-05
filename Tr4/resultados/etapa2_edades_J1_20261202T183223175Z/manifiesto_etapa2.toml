@@ -1,0 +1,15 @@
+allowed_extension = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\cohortes.jl"
+historical_experiments_moved = false
+optimizer_called = false
+preservation_snapshot = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa2_edades_J1_20261202T183223175Z\\huellas_previas.toml"
+
+[outputs_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa2_edades_J1_20261202T183223175Z\\balance_poblacional.csv" = "bc0d33ea2e53cf19aa42ca12ee718308369520541af349c7a7bb4b09d3918ab7"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\resultados\\etapa2_edades_J1_20261202T183223175Z\\validacion_etapa2.toml" = "e6031397ad4338de1dd97981ffb790e9efac157174b84bab62f753b8bbdf857f"
+
+[source_sha256]
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\cohortes.jl" = "2378e5da2ebc1a5ee0382354ce570fa1e2c7976362f0f117623fd41b75819ae8"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\edades_completas.jl" = "a8909aa1f2ca8f763c0d856d8ee5c1d1a99294048da749b51d0495ab6037ba70"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\extension_edades.jl" = "7ed9faf65e2f2f13e66b670f605ed56e0a95f75345e36ded3595a2e40ffc79ed"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\elegibilidad\\formulacion_etapa2.txt" = "ecac95687c50e72d817f29cfff5dfc3487962684e8a518bbcdee8f1213c8b50c"
+"G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\pruebas\\elegibilidad\\etapa2.jl" = "1bc24a947b33c9e036a8131defb21c2944700f4b51a8a5d044887a0becf1926f"

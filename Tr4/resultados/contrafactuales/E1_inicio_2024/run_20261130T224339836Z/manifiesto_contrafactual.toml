@@ -1,0 +1,42 @@
+annual_rates = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+definition = "u(t)=0; same optimal initial state and temporal providers"
+experiment = "E1"
+fingerprint = "0bcda636924a7a8f4b9cdc7d27f3571ecb2fa4c1f335d5b9db97e49819710f16"
+initial_state = [0.4660384495641281, 0.5291278965731175, 0.000666221429801198, 0.003224940062179109, 0.0001770202521675523, 0.0007654721186061622, 0.9593820458494631, 0.04061795415053822]
+integrator = "Vern9(lazy=false); annual segments"
+optimizer_used = false
+saved_zero_vaccination_cost = 9.496091548490053
+trajectory_sha256 = "2240913aff37452c4b25ead0611aaf0758fe55d7481a2a1fcd0ad3691c8941c6"
+zero_vaccination_cost = 9.49609154848993
+
+[checks]
+initial_state_identical = true
+matches_saved_zero_vaccination_cost = true
+original_sources_unchanged = true
+populations_conserved = true
+states_finite = true
+states_nonnegative = true
+zero_annual_rates = true
+
+[signature]
+atol = 1.0e-13
+initial_state = [0.4660384495641281, 0.5291278965731175, 0.000666221429801198, 0.003224940062179109, 0.0001770202521675523, 0.0007654721186061622, 0.9593820458494631, 0.04061795415053822]
+rtol = 1.0e-11
+samples_per_year = 200
+snapshot_sha256 = "2ab6855a9a6b6ab192dc9c28990c469067838a87dbeb91262f235841c81238cc"
+start_year = 2024
+terminal_year = 2041
+
+    [signature.scientific_code_sha256]
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control.jl" = "a393cd0950c260bb8e732a31aae9089857f328e6ba30eb191b608e5b52096674"
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\f0_f1.jl" = "47477af74b091868028395c203a4f0073f1ad920c771a914e3341a9235175c99"
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\tr4_control_directo.jl" = "2f2b1ca1595dece2b8afb71645d13f174260a896386f38800da159c1735feeb0"
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\validacion_control.jl" = "52f8b02dc8c3db2dc9fbb5497523e15a0484add5f9473a1094148561e3b1c69b"
+
+    [signature.weights]
+    A_C = 1.0
+    A_H = 3.0
+    A_If = 10.0
+    A_Im = 10.0
+    A_L = 3.0
+    B = 6.0

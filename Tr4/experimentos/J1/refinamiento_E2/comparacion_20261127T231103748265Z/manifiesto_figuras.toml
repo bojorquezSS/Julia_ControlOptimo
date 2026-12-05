@@ -1,0 +1,8 @@
+input_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\resultados\\resumen_mallas.csv", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\resultados\\diferencias_25_tasas.csv"]
+input_sha256 = ["e6c957ba887948653bdccb062a865f573dc1d2d86fb7906655136d6429379534", "0cec8d1f56d1e611b2e75fb1538c78d4572c10a2633c36d58ff4bbfa164b0795"]
+numeric_inputs_changed = false
+optimizer_used = false
+output_paths = ["G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\figuras\\convergencia_costo.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\figuras\\convergencia_estados.png", "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\comparacion_20261127T231103748265Z\\figuras\\diferencias_tasas.png"]
+output_sha256 = ["7fbed3bc39de46c3ec1e0d9b38c0384ef92414458aa8279841f05ad731926005", "d1e8bec8f243cebaf9eab8f8b20968c3dd2ab6fc1b0954a2c790ed3f060f742d", "53c8cb304008e49f61ed5f17a04984286e0ed2afc1ba49c5c056c61ec37e6355"]
+script_path = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\refinamiento_E2\\graficar_convergencia.jl"
+script_sha256 = "71b003e383816c915bde0f5d6c1a3cda3b63d50b6c5aa2fd114f89401f2f3888"

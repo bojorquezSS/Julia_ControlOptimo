@@ -1,0 +1,198 @@
+Referencia fija: mujeres de 15–49 años de México en 2016; N_ref_f=33866746
+Extrapolación de cantidades normalizadas a esa escala; no proyección demográfica de 2016–2040.
+Entradas a Vf: eventos modelados; no necesariamente personas únicas ni dosis administradas.
+El modelo no distingue edades de Sf; la cobertura nominal ya incorpora la ponderación de 15–19 años.
+No se vuelven a multiplicar w_y; tasas; coberturas ni pesos del costo.
+Los denominadores observacionales de F1 son distintos; esta escala no reproduce sus conteos históricos.
+Los resultados masculinos requieren N_ref_m independiente.
+
+Totales de vacunación:
+[{"experiment": "E1", "initial_year": 2024, "last_year": 2040, "N_ref_f": 33866746, "cumulative_normalized": "0.07990678247411735", "cumulative_per_100000": "7990.678247411735", "cumulative_mx_equivalent": "2706182.70572818386664310", "sum_annual_mx_equivalent": "2706182.70572818318795351016", "sum_vs_cumulative_mx_equivalent": "-6.7868958984E-10"}, {"experiment": "E2", "initial_year": 2016, "last_year": 2040, "N_ref_f": 33866746, "cumulative_normalized": "0.5788237152682234", "cumulative_per_100000": "57882.37152682234", "cumulative_mx_equivalent": "19602875.7437652437590564", "sum_annual_mx_equivalent": "19602875.7437652387230712698", "sum_vs_cumulative_mx_equivalent": "-5.0359851302E-9"}]
+
+E1_inicio_2024
+year | annual_mx_equivalent_rounded | cumulative_mx_equivalent_rounded
+2024 | 417,378 | 417,378
+2025 | 374,809 | 792,187
+2026 | 333,991 | 1,126,178
+2027 | 294,400 | 1,420,578
+2028 | 256,365 | 1,676,943
+2029 | 220,530 | 1,897,473
+2030 | 187,250 | 2,084,723
+2031 | 156,491 | 2,241,215
+2032 | 128,333 | 2,369,547
+2033 | 102,995 | 2,472,543
+2034 | 80,309 | 2,552,852
+2035 | 60,137 | 2,612,989
+2036 | 42,595 | 2,655,583
+2037 | 27,649 | 2,683,232
+2038 | 15,424 | 2,698,656
+2039 | 6,390 | 2,705,046
+2040 | 1,137 | 2,706,183
+
+E2_inicio_2016
+year | annual_mx_equivalent_rounded | cumulative_mx_equivalent_rounded
+2016 | 2,961,006 | 2,961,006
+2017 | 2,469,046 | 5,430,052
+2018 | 2,084,684 | 7,514,736
+2019 | 1,747,091 | 9,261,827
+2020 | 1,499,196 | 10,761,023
+2021 | 1,360,912 | 12,121,935
+2022 | 1,215,505 | 13,337,440
+2023 | 1,046,372 | 14,383,812
+2024 | 900,749 | 15,284,561
+2025 | 776,397 | 16,060,958
+2026 | 667,538 | 16,728,497
+2027 | 570,370 | 17,298,867
+2028 | 483,452 | 17,782,318
+2029 | 406,297 | 18,188,615
+2030 | 338,146 | 18,526,762
+2031 | 277,808 | 18,804,569
+2032 | 224,534 | 19,029,103
+2033 | 178,008 | 19,207,112
+2034 | 137,384 | 19,344,496
+2035 | 102,006 | 19,446,502
+2036 | 71,755 | 19,518,257
+2037 | 46,328 | 19,564,585
+2038 | 25,747 | 19,590,332
+2039 | 10,648 | 19,600,979
+2040 | 1,896 | 19,602,876
+
+Eventos femeninos evitados:
+[
+  {
+    "experiment": "E1",
+    "initial_year": 2024,
+    "last_year": 2040,
+    "flow": "If",
+    "sex_reference": "female",
+    "optimal_normalized": "0.011150368110670432",
+    "counterfactual_normalized": "0.012958818945184802",
+    "avoided_normalized": "0.0018084508345143704",
+    "optimal_per_100000": "1115.0368110670431",
+    "counterfactual_per_100000": "1295.8818945184803",
+    "avoided_per_100000": "180.84508345143703",
+    "optimal_mx_equivalent": "377626.684610575410254272",
+    "counterfactual_mx_equivalent": "438873.029676561612394292",
+    "avoided_mx_equivalent": "61246.3450659862156867184",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E1",
+    "initial_year": 2024,
+    "last_year": 2040,
+    "flow": "LSIL",
+    "sex_reference": "female",
+    "optimal_normalized": "0.01899484076258423",
+    "counterfactual_normalized": "0.02101394251970636",
+    "avoided_normalized": "0.0020191017571221277",
+    "optimal_per_100000": "1899.484076258423",
+    "counterfactual_per_100000": "2101.3942519706357",
+    "avoided_per_100000": "201.91017571221278",
+    "optimal_mx_equivalent": "643293.44741688642101558",
+    "counterfactual_mx_equivalent": "711673.85377349528870456",
+    "avoided_mx_equivalent": "68380.4063566087897954642",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E1",
+    "initial_year": 2024,
+    "last_year": 2040,
+    "flow": "HSIL",
+    "sex_reference": "female",
+    "optimal_normalized": "0.0031645458161102444",
+    "counterfactual_normalized": "0.0034042533371780458",
+    "avoided_normalized": "0.00023970752106780135",
+    "optimal_per_100000": "316.4545816110244",
+    "counterfactual_per_100000": "340.42533371780456",
+    "avoided_per_100000": "23.970752106780136",
+    "optimal_mx_equivalent": "107172.8693595683550927224",
+    "counterfactual_mx_equivalent": "115290.9830898612338849668",
+    "avoided_mx_equivalent": "8118.11373029287709890710",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E1",
+    "initial_year": 2024,
+    "last_year": 2040,
+    "flow": "CC",
+    "sex_reference": "female",
+    "optimal_normalized": "0.0025363203636278087",
+    "counterfactual_normalized": "0.0027050398942415153",
+    "avoided_normalized": "0.00016871953061370652",
+    "optimal_per_100000": "253.63203636278087",
+    "counterfactual_per_100000": "270.50398942415154",
+    "avoided_per_100000": "16.87195306137065",
+    "optimal_mx_equivalent": "85896.9175296106357794902",
+    "counterfactual_mx_equivalent": "91610.8990181442613202138",
+    "avoided_mx_equivalent": "5713.98148853362283138392",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E2",
+    "initial_year": 2016,
+    "last_year": 2040,
+    "flow": "If",
+    "sex_reference": "female",
+    "optimal_normalized": "0.02457616899630239",
+    "counterfactual_normalized": "0.07356070026907557",
+    "avoided_normalized": "0.048984531272773184",
+    "optimal_per_100000": "2457.616899630239",
+    "counterfactual_per_100000": "7356.070026907558",
+    "avoided_per_100000": "4898.453127277318",
+    "optimal_mx_equivalent": "832314.87305084798132294",
+    "counterfactual_mx_equivalent": "2491261.55159491398399522",
+    "avoided_mx_equivalent": "1658946.678544066138139264",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E2",
+    "initial_year": 2016,
+    "last_year": 2040,
+    "flow": "LSIL",
+    "sex_reference": "female",
+    "optimal_normalized": "0.03813292397621912",
+    "counterfactual_normalized": "0.09523760200819717",
+    "avoided_normalized": "0.05710467803197805",
+    "optimal_per_100000": "3813.2923976219117",
+    "counterfactual_per_100000": "9523.760200819717",
+    "avoided_per_100000": "5710.467803197806",
+    "optimal_mx_equivalent": "1291438.05053992297738352",
+    "counterfactual_mx_equivalent": "3225387.67686070347430882",
+    "avoided_mx_equivalent": "1933949.62632078049692530",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E2",
+    "initial_year": 2016,
+    "last_year": 2040,
+    "flow": "HSIL",
+    "sex_reference": "female",
+    "optimal_normalized": "0.005859570192152793",
+    "counterfactual_normalized": "0.012967749567919266",
+    "avoided_normalized": "0.007108179375766473",
+    "optimal_per_100000": "585.9570192152794",
+    "counterfactual_per_100000": "1296.7749567919266",
+    "avoided_per_100000": "710.8179375766473",
+    "optimal_mx_equivalent": "198444.575366809833721578",
+    "counterfactual_mx_equivalent": "439175.480808331530128436",
+    "avoided_mx_equivalent": "240730.905441521696406858",
+    "N_ref_f": 33866746
+  },
+  {
+    "experiment": "E2",
+    "initial_year": 2016,
+    "last_year": 2040,
+    "flow": "CC",
+    "sex_reference": "female",
+    "optimal_normalized": "0.004510150591363397",
+    "counterfactual_normalized": "0.009622858320820316",
+    "avoided_normalized": "0.0051127077294569195",
+    "optimal_per_100000": "451.0150591363397",
+    "counterfactual_per_100000": "962.2858320820317",
+    "avoided_per_100000": "511.27077294569193",
+    "optimal_mx_equivalent": "152744.124499453959896162",
+    "counterfactual_mx_equivalent": "325894.898545208153611736",
+    "avoided_mx_equivalent": "173150.7740457542106489470",
+    "N_ref_f": 33866746
+  }
+]

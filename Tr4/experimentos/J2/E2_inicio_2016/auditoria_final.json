@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "protected_Tr4_files": 819,
+  "changed_or_missing": [],
+  "protected_F1_sources": 14,
+  "changed_F1_sources": [],
+  "objective_reduction_percent": 2.359862359667686,
+  "vaccination_increase_normalized": 0.014954919823065405,
+  "fixed_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E2_inicio_2016\\controles_fijos\\run_20261205T020050877Z",
+  "optimization_results": "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J2\\E2_inicio_2016\\optimizacion\\resultados\\run_20261205T020547931Z",
+  "figure_paths": [
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\epidemiological_states.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\epidemiological_states.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\optimal_control_and_vaccination_rate.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\optimal_control_and_vaccination_rate.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cost_contributions.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cost_contributions.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\policy_comparison.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\policy_comparison.pdf",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cumulative_vaccinations.png",
+    "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\figuras\\J2\\E2_inicio_2016\\run_20261205T020547931Z\\cumulative_vaccinations.pdf"
+  ]
+}

@@ -1,0 +1,42 @@
+accepted = true
+cost_tolerance = 9.213930311734088e-6
+independent_annual_controls = 17
+independent_cost_integral = 9.113930311734087
+max_control_violation = 0.0
+max_cost_component_error = 0.0
+max_population_error = 1.7763568394002505e-15
+max_saved_trajectory_error = 0.0
+max_state_reintegration_error = 4.706406753207659e-8
+mayer_terminal_z = 9.113930313476336
+optimizer_used = false
+reference_results = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\experimentos\\J1\\E1_inicio_2024\\resultados\\run_20261127T191411799Z"
+saved_optimizer_status = "first_order"
+state_tolerance = 1.0e-7
+subintervals_per_year = 1
+temporal_roundoff_tolerance = 0.0
+
+[checks]
+accepted_reference = true
+accumulator_initial_zero = true
+annual_controls = true
+control_bounds = true
+direct_nodes = true
+initial_state = true
+mayer_matches_integral = true
+populations_conserved = true
+protected_sources = true
+reintegrated_mayer = true
+requested_mesh = true
+saved_components = true
+saved_cost = true
+saved_trajectory = true
+states_nonnegative = true
+trajectory_times = true
+
+[cost_components]
+CC = 0.00253632036362781
+HPV_f = 0.11150368110670444
+HPV_m = 8.620669247948262
+HSIL = 0.00949363744833074
+LSIL = 0.056984522287752734
+vacunacion = 0.3127429025794079

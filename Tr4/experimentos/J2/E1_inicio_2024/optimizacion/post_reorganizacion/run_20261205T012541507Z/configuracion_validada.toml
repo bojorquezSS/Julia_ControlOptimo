@@ -1,0 +1,21 @@
+Julia_files_parsed = 135
+accepted = true
+canonical_J1 = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control\\J1"
+canonical_J2 = "G:\\Mi unidad\\4 - Simulación\\Julia_ControlOptimo\\Tr4\\configuracion_control\\J2"
+optimizers_executed = false
+simulations_executed = false
+transcriptions_executed = false
+
+[J2_fixed_preservation]
+accepted = true
+added_outside_J2 = []
+changed_or_missing = []
+checked_files = 689
+removed = []
+
+[J2_optimization_preservation]
+J2_E2_empty = true
+accepted = true
+added_outside_authorized_paths = []
+changed_or_missing = []
+checked_files = 724
